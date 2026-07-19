@@ -1,0 +1,100 @@
+import type { IconType } from 'react-icons';
+import {
+  PiBank,
+  PiBooks,
+  PiBowlFood,
+  PiBrain,
+  PiBrowser,
+  PiChartLineUp,
+  PiCrown,
+  PiDatabase,
+  PiDevices,
+  PiFileText,
+  PiGithubLogo,
+  PiHeadphones,
+  PiImage,
+  PiInstagramLogo,
+  PiMagnifyingGlass,
+  PiMapTrifold,
+  PiMicrophone,
+  PiMusicNotes,
+  PiNewspaper,
+  PiPalette,
+  PiPlanet,
+  PiPlugs,
+  PiPuzzlePiece,
+  PiRobot,
+  PiSoccerBall,
+  PiTable,
+  PiTag,
+  PiToolbox,
+  PiTranslate,
+  PiWatch,
+  PiYoutubeLogo,
+} from 'react-icons/pi';
+
+export type ProjectSection =
+  'Companion' | 'Data Science' | 'Developer Tools' | 'Showcase' | 'Utilities';
+
+export interface Project {
+  slug: string;
+  title: string;
+  icon: IconType;
+  description: string;
+  url: string;
+  repo: string;
+  section: ProjectSection;
+}
+
+export interface ProjectRow {
+  slug: string;
+  title: string;
+  description: string;
+  url: string;
+  repo: string;
+  section: ProjectSection;
+}
+
+export const PROJECT_ICONS: Record<string, IconType> = {
+  ploras: PiBrain,
+  'awesome-neuroscience': PiBrain,
+  linguae: PiTranslate,
+  mars: PiPlanet,
+  'neuro.imagers': PiBrain,
+  soccers: PiSoccerBall,
+  api: PiPlugs,
+  backers: PiDatabase,
+  browsers: PiBrowser,
+  chess: PiCrown,
+  colors: PiPalette,
+  markers: PiTag,
+  omni: PiToolbox,
+  'open.deck': PiDevices,
+  resume: PiFileText,
+  tracers: PiMagnifyingGlass,
+  vectors: PiImage,
+  tablebase: PiTable,
+  docslite: PiBooks,
+  'brain.three.js': PiBrain,
+  'design.system.design': PiPuzzlePiece,
+  disco: PiMusicNotes,
+  'svg.maps': PiMapTrifold,
+  'open.bank': PiBank,
+  'companion.grab.food': PiBowlFood,
+  'companion.chess.com': PiChartLineUp,
+  'companion.claude.ai': PiRobot,
+  'companion.github.com': PiGithubLogo,
+  'companion.garmin.com': PiWatch,
+  'companion.hacker.news': PiNewspaper,
+  'companion.instagram.com': PiInstagramLogo,
+  'companion.spotify.com': PiHeadphones,
+  'companion.youtube.com': PiYoutubeLogo,
+};
+
+export const PROJECT_SECTIONS: ProjectSection[] = [
+  'Companion',
+  'Data Science',
+  'Developer Tools',
+  'Showcase',
+  'Utilities',
+];

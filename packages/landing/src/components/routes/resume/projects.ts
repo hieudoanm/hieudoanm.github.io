@@ -1,0 +1,70 @@
+import type { ResumeProject } from './types';
+
+export const RESUME_PROJECTS: ResumeProject[] = [
+  {
+    name: 'Backers',
+    description:
+      'Back-end as a Service in a single Rust binary — auth, document DB on SQLite, realtime, webhooks, cron, secrets and an MCP server.',
+    highlights: [
+      'Auth, document DB, realtime, webhooks, cron and secrets in one Rust binary',
+      'MCP server exposes the platform to LLM tooling',
+      'Self-contained deployment with no external services required',
+    ],
+    url: 'https://github.com/hieudoanm/backers',
+  },
+  {
+    name: 'Linguae',
+    description:
+      'Language detection with a local character-level model — CLI and desktop app, no cloud, no pretrained weights.',
+    highlights: [
+      'Character-level language detection model running fully on-device',
+      'Ships as both a CLI and a Tauri desktop app',
+      'No cloud calls and no pretrained weights',
+    ],
+    url: 'https://github.com/hieudoanm/linguae',
+  },
+  {
+    name: 'Mars',
+    description:
+      'Interactive computing platform — notebook and machine-learning studio in Rust with a Tauri desktop app.',
+    highlights: [
+      'Combines a notebook and machine-learning studio in a single desktop app',
+      'Rust core packaged through Tauri for native performance',
+      'TypeScript frontend for interactive data exploration',
+    ],
+    url: 'https://github.com/hieudoanm/mars',
+  },
+  {
+    name: 'Neuro Imagers',
+    description:
+      'Local-first desktop workspace for EEG, MEG and MRI research data — deterministic parsing, provenance and checksums.',
+    highlights: [
+      'Local-first desktop workspace for EEG, MEG and MRI research data',
+      'Deterministic parsing with full provenance tracking',
+      'Checksums guarantee data integrity across sessions',
+    ],
+    url: 'https://github.com/hieudoanm/neuro.imagers',
+  },
+  {
+    name: 'Tracers',
+    description:
+      'High-performance, multi-language code intelligence and dependency-graph analysis — fast enough to run on every commit.',
+    highlights: [
+      'Multi-language parsing for code intelligence and dependency graphs',
+      'Incremental analysis fast enough to run on every commit',
+      'Rust implementation built for CI-time budgets',
+    ],
+    url: 'https://github.com/hieudoanm/tracers',
+  },
+  {
+    name: 'Vectors',
+    description:
+      'Raster ↔ vector conversion in Rust — PNG/JPEG to clean SVG paths and back, with editor and browser extensions.',
+    highlights: [
+      'Converts PNG/JPEG rasters to clean, editable SVG paths',
+      'Round-trip vector-to-raster conversion',
+      'Ships with editor and browser extensions',
+    ],
+    url: 'https://github.com/hieudoanm/vectors',
+  },
+];
