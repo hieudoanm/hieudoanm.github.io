@@ -1,17 +1,12 @@
 import type { FC, ReactNode } from 'react';
-import {
-  PiArrowUpRight,
-  PiBookOpen,
-  PiBriefcase,
-  PiCpu,
-  PiFolderOpen,
-} from 'react-icons/pi';
+import { PiBookOpen, PiBriefcase, PiCpu, PiFolderOpen } from 'react-icons/pi';
 import type {
   ResumeEducation,
   ResumeExperience,
   ResumeProject,
   ResumeSkillGroup,
 } from './data';
+import { ResumeEntry } from './ResumeEntry';
 
 const SectionHeading: FC<{
   icon: ReactNode;
@@ -40,33 +35,17 @@ export const ExperienceSection: FC<{
       title="Work experience"
       eyebrow="Experience"
     />
-    <div className="flex flex-col gap-4">
+    <div className="divide-base-content/10 flex flex-col divide-y">
       {experiences.map((exp) => (
-        <article
+        <ResumeEntry
           key={`${exp.role}-${exp.company}`}
-          className="border-base-content/10 bg-base-200 rounded-2xl border p-6">
-          <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
-            <div>
-              <h3 className="text-base font-medium">{exp.role}</h3>
-              <p className="text-primary mt-0.5 text-sm">{exp.company}</p>
-            </div>
-            <span className="badge badge-ghost badge-sm rounded-full">
-              {exp.period}
-            </span>
-          </div>
-          <p className="text-base-content/40 mb-3 text-xs">{exp.location}</p>
-          <p className="text-base-content/60 mb-4 text-sm leading-relaxed">
-            {exp.summary}
-          </p>
-          <ul className="flex flex-col gap-1.5">
-            {exp.highlights.map((highlight) => (
-              <li key={highlight} className="text-base-content/60 text-sm">
-                <span className="text-primary mr-2">&rsaquo;</span>
-                {highlight}
-              </li>
-            ))}
-          </ul>
-        </article>
+          title={exp.role}
+          subtitle={exp.company}
+          period={exp.period}
+          location={exp.location}
+          summary={exp.summary}
+          highlights={exp.highlights}
+        />
       ))}
     </div>
   </section>
@@ -81,35 +60,16 @@ export const ProjectSection: FC<{
       title="Selected projects"
       eyebrow="Projects"
     />
-    <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+    <div className="divide-base-content/10 flex flex-col divide-y">
       {projects.map((project) => (
-        <article
+        <ResumeEntry
           key={project.name}
-          className="border-base-content/10 bg-base-200 hover:border-primary/50 flex flex-col rounded-2xl border p-6 transition-colors">
-          <div className="mb-3 flex items-start justify-between gap-2">
-            <h3 className="text-base font-medium">{project.name}</h3>
-            {project.url && (
-              <a
-                href={project.url}
-                target="_blank"
-                rel="noreferrer"
-                className="text-base-content/40 hover:text-primary transition-colors"
-                aria-label={`Open ${project.name}`}>
-                <PiArrowUpRight className="h-4 w-4" />
-              </a>
-            )}
-          </div>
-          <p className="text-base-content/60 mb-4 text-sm leading-relaxed">
-            {project.description}
-          </p>
-          <div className="mt-auto flex flex-wrap gap-2">
-            {project.tech.map((tech) => (
-              <span key={tech} className="badge badge-ghost badge-sm">
-                {tech}
-              </span>
-            ))}
-          </div>
-        </article>
+          title={project.name}
+          summary={project.description}
+          highlights={project.highlights}
+          href={project.url}
+          hrefLabel="GitHub"
+        />
       ))}
     </div>
   </section>
@@ -122,21 +82,19 @@ export const SkillSection: FC<{
     <SectionHeading
       icon={<PiCpu className="h-5 w-5" />}
       title="Skills &amp; tools"
-      eyebrow="Skills"
+      eyebrow="Expertise"
     />
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+    <div className="divide-base-content/10 flex flex-col divide-y">
       {skills.map((group) => (
         <div
           key={group.label}
-          className="border-base-content/10 bg-base-200 rounded-2xl border p-6">
-          <p className="mb-4 text-sm font-medium">{group.label}</p>
-          <div className="flex flex-wrap gap-2">
-            {group.skills.map((skill) => (
-              <span key={skill} className="badge badge-outline badge-sm">
-                {skill}
-              </span>
-            ))}
-          </div>
+          className="flex flex-col gap-1 py-4 first:pt-0 last:pb-0 sm:flex-row sm:items-baseline sm:gap-10">
+          <p className="text-base-content/90 w-36 shrink-0 text-sm font-medium">
+            {group.label}
+          </p>
+          <p className="text-base-content/90 text-sm leading-relaxed">
+            {group.skills.join(' · ')}
+          </p>
         </div>
       ))}
     </div>
@@ -152,27 +110,17 @@ export const EducationSection: FC<{
       title="Education"
       eyebrow="Education"
     />
-    <div className="flex flex-col gap-4">
+    <div className="divide-base-content/10 flex flex-col divide-y">
       {education.map((item) => (
-        <article
+        <ResumeEntry
           key={`${item.degree}-${item.school}`}
-          className="border-base-content/10 bg-base-200 rounded-2xl border p-6">
-          <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
-            <div>
-              <h3 className="text-base font-medium">{item.degree}</h3>
-              <p className="text-base-content/50 mt-0.5 text-sm">
-                {item.school}
-              </p>
-            </div>
-            <span className="badge badge-ghost badge-sm rounded-full">
-              {item.period}
-            </span>
-          </div>
-          <p className="text-base-content/40 mb-3 text-xs">{item.location}</p>
-          <p className="text-base-content/60 text-sm leading-relaxed">
-            {item.details}
-          </p>
-        </article>
+          title={item.degree}
+          subtitle={item.school}
+          subtitleTone="muted"
+          period={item.period}
+          location={item.location}
+          highlights={item.highlights}
+        />
       ))}
     </div>
   </section>
