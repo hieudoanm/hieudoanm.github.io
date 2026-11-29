@@ -1,1 +1,0 @@
-# Proposing Research in Psychology
