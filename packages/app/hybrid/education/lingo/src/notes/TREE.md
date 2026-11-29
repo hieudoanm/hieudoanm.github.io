@@ -1,13 +1,6 @@
 # TREE
 
 ```text
-├── arts/
-│   └── colors/
-│       ├── [css.md](./arts/colors/css.md)
-│       ├── [harmony.md](./arts/colors/harmony.md)
-│       ├── [models.md](./arts/colors/models.md)
-│       ├── [perception.md](./arts/colors/perception.md)
-│       └── [scales.md](./arts/colors/scales.md)
 ├── health/
 │   ├── ophthalmology/
 │   │   └── [vision.md](./health/ophthalmology/vision.md)

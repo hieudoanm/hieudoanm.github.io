@@ -12,7 +12,6 @@ import {
   PiGlobeStand,
   PiMathOperations,
   PiMusicNote,
-  PiPalette,
   PiTreeStructure,
   PiUsers,
 } from 'react-icons/pi';
@@ -87,13 +86,6 @@ const ITEMS = [
     icon: PiUsers,
     href: '/psychology/',
     group: 'Health',
-  },
-  {
-    name: 'Colors',
-    description: 'Tools for picking, tuning and shipping color',
-    icon: PiPalette,
-    href: '/colors/',
-    group: 'Arts',
   },
   {
     name: 'Music',

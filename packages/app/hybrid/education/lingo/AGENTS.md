@@ -60,14 +60,14 @@ pnpm tauri dev|build # Desktop app via Tauri CLI
 ## Structure
 
 ```txt
-src/app/            # App Router pages — (auth)/ (games)/ (info) route groups; /languages /music /maths /chemistry /engineering /colors /history /economics /geography /psychology /neuroscience /ophthalmology
+src/app/            # App Router pages — (auth)/ (games)/ (info) route groups; /languages /music /maths /chemistry /engineering /history /economics /geography /psychology /neuroscience /ophthalmology
 src/components/
   atoms/            # Button, Badge, OfflineBadge, ThemeToggle
   organisms/        # Header
   templates/        # HomeTemplate, TheoryTemplate/GamesTemplate, About/Downloads/Version/ErrorTemplate
 src/content/        # about/download/version copy
 src/games/          # grouped by subject, mirroring the app route groups:
-  arts/             # colors, music
+  arts/             # music
   health/           # ophthalmology, psychology
   humanities/       # economics, geography, history, languages (incl. sign/, english/)
   stem/             # chemistry, engineering, maths, neuroscience
@@ -89,16 +89,6 @@ Routes are sorted alphabetically; hub descendants are nested bullets.
 - `/about` — about page
 - `/chemistry`
   - `/chemistry/periodic-table` — periodic table explorer
-- `/colors` — migrated from the `colors` app
-  - `/colors/<theory>` — theory: models, harmony, perception, scales, css
-  - `/colors/<theory>/<tool>` — tools as standalone components under
-    `src/games/colors/` with shared atoms in `src/games/colors/shared/` and pure
-    color math in `src/games/colors/colors.ts`, broken down per theory:
-    - models: converter, adjuster, random
-    - harmony: wheel, schemes, mixer
-    - perception: contrast, color-blindness, temperature
-    - scales: shades-tints, tint-shade-tone, opacity, css-scale
-    - css: gradient, palette, theme
 - `/downloads` — downloads page
 - `/economics` — economics hub
   - `/economics/<category>` — theory per category; the five subfields are route

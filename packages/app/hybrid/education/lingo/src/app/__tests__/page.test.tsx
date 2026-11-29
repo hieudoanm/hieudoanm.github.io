@@ -10,7 +10,6 @@ describe('HomePage', () => {
     [
       'languages',
       'music',
-      'colors',
       'chemistry',
       'economics',
       'engineering',
