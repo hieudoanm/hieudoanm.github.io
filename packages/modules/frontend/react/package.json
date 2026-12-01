@@ -42,7 +42,7 @@
     "@types/web-bluetooth": "0.0.22",
     "eslint": "10.16.0",
     "eslint-plugin-react": "7.37.5",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "jest": "30.5.2",
     "prettier": "3.10.1",
     "rimraf": "6.1.4",
