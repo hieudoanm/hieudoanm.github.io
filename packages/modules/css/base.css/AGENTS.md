@@ -18,7 +18,7 @@ so consumers can layer component and utility styles on top at normal specificity
   `prefers-color-scheme: light` and `dark`. Playwright is optional — when absent or
   without a cached Chromium install, the script warns and skips the images.
 
-## Tokens and theming
+## Tokens
 
 Light values are the `:root` defaults; dark values are a `prefers-color-scheme: dark`
 override in `src/core/_root.scss`. There is no theme-class mechanism — overriding a
@@ -34,7 +34,7 @@ token on any ancestor is the supported local tweak.
 The dark block deliberately overrides only the six colour tokens. Fonts, radii, and
 `--base-shadow` are shared across schemes.
 
-## Layout
+## Structure
 
 - `src/base.scss` — the only entry built. `@use 'base-core'` + `@include base-core.base-core`.
 - `src/_base-core.scss` — `@use`s the 13 fragments and exposes `@mixin base-core`, which
@@ -46,7 +46,7 @@ The dark block deliberately overrides only the six colour tokens. Fonts, radii, 
 - `scripts/build.sh` — Sass compile of `src/base.scss` into `dist/`.
 - `scripts/post-build.ts` — writes `dist/base.metadata.json`.
 
-## Linting
+## Lint
 
 Stylelint config is shared by all three CSS modules at `../.stylelintrc.json`; there is no
 module-local config. Three deviations from `stylelint-config-standard-scss` are deliberate:
@@ -59,7 +59,7 @@ module-local config. Three deviations from `stylelint-config-standard-scss` are 
   used inside the `--base-font-*` custom properties, because lower-casing a family name
   is wrong even though the rule cannot tell a family name from a keyword.
 
-## Verification
+## Validation
 
 After any change:
 
@@ -75,7 +75,7 @@ Then confirm against the expanded output, which is the source of truth:
 - `dist/base.css.map` and `dist/base.min.css.map` both exist (`post-build.ts` `stat()`s all
   four artifacts and fails the build if any is missing).
 
-## Sass gotcha (verified with Dart Sass 1.105.0)
+## Gotchas
 
 **Literal `rgb(R G B / A)` in a real property is re-serialized to legacy `rgba(r, g, b, a)`.**
 

@@ -5,7 +5,7 @@ Personal site for Hieu Doan: the resume at `/` and the Apps Store at `/open`
 tools that used to live here moved to the Omni monorepo (`omni/packages/web`
 `/apps`).
 
-## Build & Test
+## Commands
 
 ```bash
 pnpm dev                    # Start Next.js dev server
@@ -16,7 +16,7 @@ pnpm test                   # Jest unit tests
 pnpm test:e2e               # Playwright (home.spec.ts only)
 ```
 
-## File Structure
+## Structure
 
 ```text
 src/
@@ -49,7 +49,7 @@ src-tauri/                  # Tauri 2 desktop config (frontendDist: ../out)
 e2e/home.spec.ts            # Only remaining Playwright spec — covers /
 ```
 
-## Store specifics
+## Conventions
 
 - Store routes live at `/open` (home) and `/app/<slug>`; internal links are
   root-relative (`/app/<slug>`), store-chrome links point at `/open`.
@@ -58,8 +58,6 @@ e2e/home.spec.ts            # Only remaining Playwright spec — covers /
 - `lib/screenshots.ts` serves screenshots locally from `/store/screenshots`.
 - App catalog: edit `data/csv/*.csv`, regenerate `data/downloads.json` with
   `data/scripts/convert-csv-to-json.ts`.
-
-## Coding Rules
 
 1. Arrow functions only — no `function` keyword
 2. Explicit types on all exports — never `any`

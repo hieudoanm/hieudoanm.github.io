@@ -1,4 +1,4 @@
-# 🤖 Agents
+# AGENTS.md — hieudoanm.github.io
 
 Entry point for coding agents in this repo. This file is the **router, not the rulebook**. It holds
 only the conventions that hold across every language, and points at the directories that hold
@@ -16,7 +16,7 @@ Run `python3 .agents/scripts/validate.py` to check agent metadata, local links, 
 
 ---
 
-## How to work here
+## Overview
 
 1. **Adopt a persona** — it fixes identity, priorities, boundaries and the quality bar.
 2. **Follow a workflow** — it fixes the phases and the Definition of Done for the change type.
@@ -35,7 +35,7 @@ and prefer the simplest solution that meets the requirements.
 
 ---
 
-## 📐 Coding Convention
+## Conventions
 
 Language-agnostic. Stack-specific rules live in [`.skills/`](./.skills/TREE.md).
 
@@ -64,7 +64,7 @@ Language-agnostic. Stack-specific rules live in [`.skills/`](./.skills/TREE.md).
 
 ---
 
-## 🔀 Stack → skill
+## Stack → skill
 
 Open the playbook before writing code in a stack. Never carry conventions between stacks by memory.
 
@@ -89,7 +89,7 @@ specific major version — read the intro before trusting an example.
 
 ---
 
-## 🔄 SDLC
+## SDLC
 
 | Phase    | Adopt                                                                                                                                                                                                 | Output                                                                                                   |
 | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
@@ -104,7 +104,7 @@ specific major version — read the intro before trusting an example.
 
 ---
 
-## 📦 Workspace
+## Structure
 
 A pnpm workspace (`packages/**`) driven by turbo. `pnpm-workspace.yaml` also pins `allowBuilds` for
 native modules and `overrides` for transitive deps — change those, not the lockfile.
@@ -118,7 +118,9 @@ native modules and `overrides` for transitive deps — change those, not the loc
 | `packages/watch`   | Device integrations (`garmin`)                                    |
 | `examples/`        | Runnable configs — see below                                      |
 
-**Commands** (turbo fans these out across the workspace; `test` is serialised to avoid port clashes):
+## Commands
+
+(turbo fans these out across the workspace; `test` is serialised to avoid port clashes)
 
 ```bash
 pnpm dev          # watch mode          pnpm lint        # lint
@@ -128,7 +130,7 @@ pnpm test         # full test suite     pnpm format      # write
 
 ---
 
-## 🧪 Examples
+## Examples
 
 [`examples/`](./examples/) holds **runnable multi-file artifacts**, not snippets — the things a skill
 cannot inline. Prefer a skill snippet for a pattern; prefer `examples/` when you need a whole file to
@@ -146,7 +148,7 @@ playbooks are capped at 200 lines for a reason.
 
 ---
 
-## ✅ Definition of Done
+## Validation
 
 - [ ] Persona adopted, workflow followed, its DoD met
 - [ ] Matching skills consulted; no convention invented against them

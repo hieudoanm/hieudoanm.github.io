@@ -1,6 +1,6 @@
 # Psychology / Cognitive / Reasoning / Nikoli / Masyu
 
-## Build & Test
+## Commands
 
 ```bash
 pnpm dev                    # Start Next.js dev server
@@ -10,7 +10,7 @@ pnpm tsc --noEmit           # TypeScript type check
 pnpm lint                   # ESLint
 ```
 
-## File Structure
+## Structure
 
 ```text
 Masyu/
@@ -55,7 +55,7 @@ and continue straight on both adjacent sides.
   `/psychology/cognitive/reasoning/nikoli`
 - `.../reasoning/nikoli/page.tsx` lists the Masyu card
 
-## Coding Rules
+## Conventions
 
 1. Arrow functions only — no `function` keyword
 2. Explicit types on all exports — never `any`
@@ -67,3 +67,8 @@ and continue straight on both adjacent sides.
 7. Keep files under 200 lines, functions under 30 lines
 8. Test behaviour, not implementation — Jest + Testing Library
 9. Mobile-first responsive design
+
+## Validation
+
+`pnpm test` + `pnpm tsc --noEmit` + `pnpm lint` from the repo root; game logic
+must stay pure in `utils.ts` (zero UI imports).

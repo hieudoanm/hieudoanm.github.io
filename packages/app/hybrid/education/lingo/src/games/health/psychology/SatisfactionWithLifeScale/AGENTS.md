@@ -1,6 +1,6 @@
 # SatisfactionWithLifeScale
 
-## Build & Test
+## Commands
 
 ```bash
 pnpm dev          # Start Next.js dev server
@@ -9,7 +9,7 @@ pnpm tsc --noEmit # TypeScript type check
 pnpm lint         # ESLint
 ```
 
-## File Structure
+## Structure
 
 ```text
 SatisfactionWithLifeScale/
@@ -38,7 +38,7 @@ strongly agree).
 // src/app/(games)/psychology/satisfaction-with-life/page.tsx — scale tool page
 ```
 
-## Coding Rules
+## Conventions
 
 1. Arrow functions only — no `function` keyword
 2. Explicit types on all exports — never `any`
@@ -48,3 +48,8 @@ strongly agree).
 6. Component is standalone (no props)
 7. Keep files under 200 lines, functions under 30 lines
 8. Mobile-first responsive design
+
+## Validation
+
+`pnpm test` + `pnpm tsc --noEmit` + `pnpm lint` from the repo root; game logic
+must stay pure in `utils.ts` (zero UI imports).
