@@ -10,7 +10,7 @@ pnpm dev        # dev server
 pnpm build      # static export → out/
 pnpm lint       # eslint
 pnpm typecheck  # tsc --noEmit
-pnpm test       # jest
+pnpm test       # vitest
 pnpm test:e2e   # playwright
 ```
 

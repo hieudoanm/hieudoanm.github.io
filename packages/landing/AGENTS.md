@@ -11,7 +11,7 @@ pnpm dev                    # Start Next.js dev server
 pnpm tsc --noEmit           # TypeScript type check
 pnpm lint                   # ESLint
 pnpm build                  # Static export to out/
-pnpm test                   # Jest unit tests
+pnpm test                   # Vitest unit tests
 pnpm test:e2e               # Playwright (home.spec.ts only)
 ```
 
