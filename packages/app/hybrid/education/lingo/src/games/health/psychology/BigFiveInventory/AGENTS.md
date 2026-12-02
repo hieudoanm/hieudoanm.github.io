@@ -1,4 +1,4 @@
-# BigFiveInventory
+# AGENTS.md — BigFiveInventory
 
 ## Commands
 

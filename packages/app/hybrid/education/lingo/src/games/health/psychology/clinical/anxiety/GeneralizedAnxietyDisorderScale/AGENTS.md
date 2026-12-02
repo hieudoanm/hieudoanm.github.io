@@ -1,4 +1,4 @@
-# GeneralizedAnxietyDisorderScale
+# AGENTS.md — GeneralizedAnxietyDisorderScale
 
 ## Commands
 

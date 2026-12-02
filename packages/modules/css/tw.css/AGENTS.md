@@ -1,4 +1,6 @@
-# TailwindSCSS Module — Agent Guide
+# AGENTS.md — packages/modules/css/tw.css
+
+Tiered Tailwind CSS build (`nano ⊂ micro ⊂ lite ⊂ standard ⊂ full`).
 
 ## Commands
 
@@ -17,7 +19,9 @@
 - One partial per utility in `src/<category>/_<name>.scss`. Files stay under 200 lines.
 - Shared values belong in a data-only partial (`@use`'d with `as *`), e.g. `src/colors/_colors.scss` (`$palette`) and `src/transforms/_transform-composite.scss` (`$transform-composite`).
 
-## Gotchas
+## Conventions
+
+### Gotchas
 
 - **Custom property values are emitted verbatim.** Wrap any computed value in `#{}` — `--tw-x: #{$step * $unit};` — or the raw expression is printed literally.
 - **Quoted Sass strings keep quotes in the output** unless interpolated. Use `transform: #{$transform-composite};`, never `transform: $transform-composite;`. Inside font lists, inner quotes (`"Apple Color Emoji"`) stay — that is correct CSS.
@@ -26,7 +30,7 @@
 - **Selector escapes must be literal in the data**, never built at runtime: class `'0\\.5'`, `'1\\/2'` inside the map produce working selectors; string-built escapes fail silently.
 - Store the leading `-` in side/axis tokens (`('x', '--tw-scale-x', 'scale-x-', '-scale-x-')`) rather than concatenating it.
 
-## Conventions
+### Style rules
 
 - Match an existing partial in the same category before writing a new one (same header comment, data-map + `@each` shape).
 - Tailwind v3 default values/class names only (zoom follows v4's scale). Reuse `colors.$palette` instead of duplicating hex values.

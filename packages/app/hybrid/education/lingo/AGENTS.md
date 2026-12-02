@@ -1,10 +1,10 @@
-# Lingo
+# AGENTS.md — lingo
 
 Duolingo-style language learning: vocabulary, dictionary, sign-language
 recognition and an ear-training music game. Next.js 16 + React 19 + Tailwind CSS
 4 (DaisyUI 5) desktop/web app packaged with Tauri 2.
 
-## Docs (`docs/`)
+## Documentation
 
 Reference docs live in `docs/`:
 

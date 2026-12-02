@@ -1,4 +1,4 @@
-# SatisfactionWithLifeScale
+# AGENTS.md — SatisfactionWithLifeScale
 
 ## Commands
 

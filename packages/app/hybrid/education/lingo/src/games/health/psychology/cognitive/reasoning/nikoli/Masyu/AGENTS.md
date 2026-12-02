@@ -1,4 +1,4 @@
-# Psychology / Cognitive / Reasoning / Nikoli / Masyu
+# AGENTS.md — Masyu
 
 ## Commands
 

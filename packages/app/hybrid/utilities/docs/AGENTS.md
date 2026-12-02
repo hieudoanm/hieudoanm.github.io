@@ -1,4 +1,4 @@
-# Docs
+# AGENTS.md — packages/app/hybrid/utilities/docs
 
 Personal site for Hieu Doan: the resume at `/` and the Apps Store at `/open`
 (migrated from `app/hybrid/shopping/store`, formerly under `/store`). Developer
@@ -65,3 +65,8 @@ e2e/home.spec.ts            # Only remaining Playwright spec — covers /
 4. Icons: `react-icons/pi` (Phosphor) / `react-icons/fi` (store header)
 5. Keep files under 200 lines, functions under 30 lines
 6. Mobile-first responsive design
+
+## Validation
+
+`pnpm tsc --noEmit` + `pnpm lint` + `pnpm test` pass; `pnpm build` produces the
+static `out/` export.

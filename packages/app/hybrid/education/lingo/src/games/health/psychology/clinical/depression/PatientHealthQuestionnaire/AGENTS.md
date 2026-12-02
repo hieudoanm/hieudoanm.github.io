@@ -1,4 +1,4 @@
-# PatientHealthQuestionnaire
+# AGENTS.md — PatientHealthQuestionnaire
 
 ## Commands
 

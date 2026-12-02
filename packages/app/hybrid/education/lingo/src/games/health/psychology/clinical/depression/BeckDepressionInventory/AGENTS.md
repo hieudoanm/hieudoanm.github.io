@@ -1,4 +1,4 @@
-# BeckDepressionInventory
+# AGENTS.md — BeckDepressionInventory
 
 ## Commands
 

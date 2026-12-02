@@ -1,4 +1,4 @@
-# DyadicAdjustmentScale
+# AGENTS.md — DyadicAdjustmentScale
 
 ## Commands
 

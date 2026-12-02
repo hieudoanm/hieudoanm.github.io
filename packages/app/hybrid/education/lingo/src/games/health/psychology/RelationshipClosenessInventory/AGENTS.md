@@ -1,4 +1,4 @@
-# RelationshipClosenessInventory
+# AGENTS.md — RelationshipClosenessInventory
 
 ## Commands
 

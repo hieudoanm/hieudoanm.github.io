@@ -1,8 +1,20 @@
-# base.css Module — Agent Guide
+# AGENTS.md — packages/modules/css/base.css
 
 Element-only base stylesheet. No classes, no scoping: every HTML tag gets neutral,
 themeable defaults resolved through `--base-*` tokens, emitted inside `@layer base`
 so consumers can layer component and utility styles on top at normal specificity.
+
+## Structure
+
+- `src/base.scss` — the only entry built. `@use 'base-core'` + `@include base-core.base-core`.
+- `src/_base-core.scss` — `@use`s the 13 fragments and exposes `@mixin base-core`, which
+  wraps them in a single `@layer base`. Nothing is emitted until the mixin is included.
+- `src/core/_*.scss` — one plain `@mixin` per fragment. Nothing is emitted on `@use` alone.
+  Inclusion order in `_base-core.scss` is the cascade order and is load-bearing:
+  `root, reset, sectioning, headings, text, lists, blockquote, code, embedded, tables, forms, interactive, misc`.
+- `public/index.html` — the element showcase (the `pnpm run examples` input).
+- `scripts/build.sh` — Sass compile of `src/base.scss` into `dist/`.
+- `scripts/post-build.ts` — writes `dist/base.metadata.json`.
 
 ## Commands
 
@@ -18,7 +30,9 @@ so consumers can layer component and utility styles on top at normal specificity
   `prefers-color-scheme: light` and `dark`. Playwright is optional — when absent or
   without a cached Chromium install, the script warns and skips the images.
 
-## Tokens
+## Conventions
+
+### Tokens
 
 Light values are the `:root` defaults; dark values are a `prefers-color-scheme: dark`
 override in `src/core/_root.scss`. There is no theme-class mechanism — overriding a
@@ -34,19 +48,7 @@ token on any ancestor is the supported local tweak.
 The dark block deliberately overrides only the six colour tokens. Fonts, radii, and
 `--base-shadow` are shared across schemes.
 
-## Structure
-
-- `src/base.scss` — the only entry built. `@use 'base-core'` + `@include base-core.base-core`.
-- `src/_base-core.scss` — `@use`s the 13 fragments and exposes `@mixin base-core`, which
-  wraps them in a single `@layer base`. Nothing is emitted until the mixin is included.
-- `src/core/_*.scss` — one plain `@mixin` per fragment. Nothing is emitted on `@use` alone.
-  Inclusion order in `_base-core.scss` is the cascade order and is load-bearing:
-  `root, reset, sectioning, headings, text, lists, blockquote, code, embedded, tables, forms, interactive, misc`.
-- `public/index.html` — the element showcase (the `pnpm run examples` input).
-- `scripts/build.sh` — Sass compile of `src/base.scss` into `dist/`.
-- `scripts/post-build.ts` — writes `dist/base.metadata.json`.
-
-## Lint
+### Linting
 
 Stylelint config is shared by all three CSS modules at `../.stylelintrc.json`; there is no
 module-local config. Three deviations from `stylelint-config-standard-scss` are deliberate:
@@ -59,23 +61,7 @@ module-local config. Three deviations from `stylelint-config-standard-scss` are 
   used inside the `--base-font-*` custom properties, because lower-casing a family name
   is wrong even though the rule cannot tell a family name from a keyword.
 
-## Validation
-
-After any change:
-
-```sh
-pnpm run lint && pnpm run build
-```
-
-Then confirm against the expanded output, which is the source of truth:
-
-- `grep -c '@layer base' dist/base.css` → exactly `1`.
-- `grep -n 'prefers-color-scheme: dark' dist/base.css` → exactly one dark block.
-- Every token overridden in the dark block still exists in `:root` — a rename must land in both.
-- `dist/base.css.map` and `dist/base.min.css.map` both exist (`post-build.ts` `stat()`s all
-  four artifacts and fails the build if any is missing).
-
-## Gotchas
+### Sass gotcha (verified with Dart Sass 1.105.0)
 
 **Literal `rgb(R G B / A)` in a real property is re-serialized to legacy `rgba(r, g, b, a)`.**
 
@@ -97,7 +83,7 @@ is expected, not a bug: stylelint's `color-function-notation` governs source sty
 the compiler normalises real properties afterwards. Do not "fix" `rgba()` in `dist/`, and
 do not add a post-processing step to reconcile the two.
 
-## Conventions
+### Style rules
 
 - Match an existing fragment before writing a new one (same header comment, plain
   `@mixin name` shape, no nesting deeper than one block).
@@ -109,3 +95,19 @@ do not add a post-processing step to reconcile the two.
 - `scripts/examples.ts` locates Playwright by walking up from the module root for
   `node_modules/.pnpm/playwright@*/node_modules/playwright` — keep that discovery, do not
   add a hard dependency.
+
+## Validation
+
+After any change:
+
+```sh
+pnpm run lint && pnpm run build
+```
+
+Then confirm against the expanded output, which is the source of truth:
+
+- `grep -c '@layer base' dist/base.css` → exactly `1`.
+- `grep -n 'prefers-color-scheme: dark' dist/base.css` → exactly one dark block.
+- Every token overridden in the dark block still exists in `:root` — a rename must land in both.
+- `dist/base.css.map` and `dist/base.min.css.map` both exist (`post-build.ts` `stat()`s all
+  four artifacts and fails the build if any is missing).
