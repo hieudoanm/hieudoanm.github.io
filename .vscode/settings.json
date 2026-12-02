@@ -13,5 +13,6 @@
   },
   "[markdown]": {
     "editor.wordWrap": "off"
-  }
+  },
+  "markdown.validate.enabled": true
 }
