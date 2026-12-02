@@ -35,7 +35,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: 'neuro.imagers',
-    title: 'Neuroimager',
+    title: 'NeuroImager',
     emoji: '🧠',
     description:
       'Local-first desktop workspace for EEG, MEG, and MRI research data — Tauri + React frontend over Rust crates.',
@@ -116,7 +116,7 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: 'free.tokens',
-    title: 'Free.tokens',
+    title: 'Free Tokens',
     emoji: '🔑',
     description:
       'Local OpenAI-compatible proxy for free-tier LLM providers — aggregate free models behind one localhost /v1 endpoint with failover routing.',
