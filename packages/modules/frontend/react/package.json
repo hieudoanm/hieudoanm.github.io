@@ -34,7 +34,7 @@
     "@lodashx/ts": "workspace:*",
     "@ton/crypto": "3.3.0",
     "@ton/ton": "16.3.0",
-    "@tonconnect/ui-react": "6.1.1",
+    "@tonconnect/ui-react": "6.1.2",
     "buffer": "6.0.3",
     "react": "19.3.1"
   },
