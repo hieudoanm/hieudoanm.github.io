@@ -6,8 +6,8 @@ See [`architecture.md`](architecture.md) for details.
   out `dev/build/test/lint/typecheck/format`; `test` is serialised.
 - **`packages/landing`** — the personal site (resume); static export
   copied to repo-root `docs/` and deployed to GitHub Pages at `/`.
-- **`packages/modules`** — shared libraries consumed via `workspace:*`.
-- **`packages/cli` / `packages/data`** — CLI tooling and data packs.
+- **`packages/modules`** — shared libraries (`css`, `frontend`, `lodash`)
+  consumed via `workspace:*`.
 - **`examples/`** — standalone runnable configs referenced by skills.
 - **`.agents/` + `.skills/`** — the agent operating system: persona →
   workflow → skill → examples, enforced by `validate.py`.

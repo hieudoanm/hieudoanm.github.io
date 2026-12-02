@@ -71,8 +71,6 @@ See [`01-requirements.md`](01-requirements.md).
 | --------------------- | ---------------------------------------------- |
 | `packages/landing`    | Personal site (resume) → Pages at `/`          |
 | `packages/modules`    | Shared libraries (`css`, `frontend`, `lodash`) |
-| `packages/cli`        | CLI tooling (`jack`)                           |
-| `packages/data`       | Data packs (`github`, `world.bank`, ML, …)     |
 | `examples/`           | Runnable Docker/CI/nginx configs               |
 | `.agents/` `.skills/` | Agent personas, workflows, tech playbooks      |
 
