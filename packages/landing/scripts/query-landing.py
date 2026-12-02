@@ -5,8 +5,8 @@ Python port of hieudoanm/crates/snap (Rust + thirtyfour). Talks to
 geckodriver's W3C WebDriver REST API with stdlib only — no Selenium.
 
 Usage:
-    python3 scripts/snap.py https://example.com -o shot.png
-    python3 scripts/snap.py --projects          # all portfolio sites -> public/projects/
+    python3 scripts/query-landing.py https://example.com -o shot.png
+    python3 scripts/query-landing.py --projects          # all portfolio sites -> public/projects/
 """
 
 from __future__ import annotations

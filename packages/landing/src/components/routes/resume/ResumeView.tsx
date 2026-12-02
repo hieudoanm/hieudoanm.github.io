@@ -1,6 +1,7 @@
 import type { FC } from 'react';
 import type { IconType } from 'react-icons';
 import {
+  PiDownloadSimple,
   PiEnvelopeSimple,
   PiFilePdf,
   PiFolderOpen,
@@ -80,6 +81,10 @@ export const ResumeView: FC = () => (
         <a href="/projects" className="btn btn-ghost">
           <PiFolderOpen className="h-4 w-4" />
           All projects
+        </a>
+        <a href="/downloads" className="btn btn-ghost">
+          <PiDownloadSimple className="h-4 w-4" />
+          Downloads
         </a>
       </div>
     </section>
