@@ -2,7 +2,7 @@
 name = "lingo"
 version = "0.0.1"
 description = "Lingo"
-authors = ["hieudoanm <hieumdoan@gmail.com>"]
+authors = ["hieudoanm <hieu.doan.professional@gmail.com>"]
 edition = "2021"
 rust-version = "1.90"
 

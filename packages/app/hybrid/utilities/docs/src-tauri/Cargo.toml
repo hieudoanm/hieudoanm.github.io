@@ -2,7 +2,7 @@
 name = "docs"
 version = "0.0.1"
 description = "Docs"
-authors = ["hieudoanm <hieumdoan@gmail.com> (https://hieudoanm.github.io)"]
+authors = ["hieudoanm <hieu.doan.professional@gmail.com> (https://hieudoanm.github.io)"]
 license = "GPL-3.0"
 repository = "git+ssh://git@github.com/hieudoanm/hieudoanm.github.io.git"
 edition = "2021"
