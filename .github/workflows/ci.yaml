@@ -1,72 +1,75 @@
-name: CI - GitHub Pages
+name: CI
 
-on:
+'on':
   push:
     branches:
-      - 'master'
-    paths:
-      - 'packages/landing/**'
-      - 'packages/app/headless/*/public/**'
-      - 'packages/app/native/*/public/**'
-      - 'packages/data/uob/research-project/projects/public/**'
-      - 'pnpm-lock.yaml'
-      - 'pnpm-workspace.yaml'
-      - 'turbo.json'
-      - '.nvmrc'
-      - 'scripts/build-docs.sh'
-      - '.github/workflows/ci.yaml'
+      - master
+  pull_request:
+    branches:
+      - master
+  workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  build:
-    name: Build
+  landing-build:
+    name: Landing - Build
     runs-on: ubuntu-latest
-    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
-      - name: Install pnpm
+
+      - name: Set up pnpm
         uses: pnpm/action-setup@v6.1.1
         with:
-          version: '12.25.1'
-      - name: Install Node.js
+          version: 12.25.1
+
+      - name: Set up Node.js
         uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
-      - name: Cache pnpm
-        uses: actions/cache@v6.1.0
-        with:
-          path: ~/.local/share/pnpm/store
-          key: ${{ runner.os }}-pnpm-${{ hashFiles('pnpm-lock.yaml') }}
-          restore-keys: ${{ runner.os }}-pnpm-
-      - name: Install Dependencies
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install dependencies
         run: pnpm install --frozen-lockfile
-      - name: Build Site
-        run: ./scripts/build-docs.sh
-      - name: Upload Pages Artifact
+
+      - name: Typecheck landing
+        working-directory: packages/landing
+        run: pnpm run typecheck
+
+      - name: Lint landing
+        working-directory: packages/landing
+        run: pnpm run lint
+
+      - name: Test landing
+        working-directory: packages/landing
+        run: pnpm run test
+
+      - name: Build landing (Next.js static export)
+        working-directory: packages/landing
+        run: pnpm run build
+
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/master'
         uses: actions/upload-pages-artifact@v5.0.0
         with:
-          path: docs/
-          retention-days: 1
+          path: packages/landing/out
 
-  deploy:
-    name: Deploy
-    needs: build
+  landing-deploy:
+    name: Landing - Deploy
+    needs: landing-build
     if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     steps:
       - name: Deploy to GitHub Pages
-        id: deployment
         uses: actions/deploy-pages@v5.0.1

@@ -25,7 +25,8 @@ Run after editing `.agents/` or `.skills/`; keep playbooks ≤200 lines.
 
 - Tagged releases publish `app-<platform>-<category>-<name>-latest`
   artifacts; README "Open Releases" links must match.
-- Pages deploys app variants on `master`; `/docs/` export stays local.
+- Pages deploys the landing site on `master`; the static export stays
+  local (`packages/landing/out`).
 
 ## Debugging
 

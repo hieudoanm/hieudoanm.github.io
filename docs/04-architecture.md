@@ -11,6 +11,5 @@ See [`architecture.md`](architecture.md) for details.
 - **`examples/`** — standalone runnable configs referenced by skills.
 - **`.agents/` + `.skills/`** — the agent operating system: persona →
   workflow → skill → examples, enforced by `validate.py`.
-- **`/docs/` build output** — gitignored; `.gitignore` excepts top-level
-  `docs/*.md` so this spec set is tracked alongside the ignored site
-  export.
+- **`/docs/` spec dir** — tracked product docs; `.gitignore` excepts
+  top-level `docs/*.md` while ignoring stray build output.

@@ -1,0 +1,326 @@
+export type ProjectSection =
+  'Data Science' | 'Applications' | 'Showcase' | 'Companion Apps';
+
+export interface Project {
+  slug: string;
+  title: string;
+  emoji: string;
+  description: string;
+  url: string;
+  repo: string;
+  section: ProjectSection;
+}
+
+export const PROJECTS: Project[] = [
+  // Data Science
+  {
+    slug: 'linguae',
+    title: 'Linguae',
+    emoji: '🌐',
+    description:
+      'Detect the language of text with a local character-level model — no cloud, no pretrained weights, no network calls.',
+    url: 'https://hieudoanm.github.io/linguae/',
+    repo: 'https://github.com/hieudoanm/linguae',
+    section: 'Data Science',
+  },
+  {
+    slug: 'mars',
+    title: 'Mars',
+    emoji: '🪐',
+    description:
+      'Interactive computing platform in Rust — executable notebooks, six language runtimes, and an ML studio that trains ONNX models.',
+    url: 'https://hieudoanm.github.io/mars/',
+    repo: 'https://github.com/hieudoanm/mars',
+    section: 'Data Science',
+  },
+  {
+    slug: 'neuro.imagers',
+    title: 'Neuroimager',
+    emoji: '🧠',
+    description:
+      'Local-first desktop workspace for EEG, MEG, and MRI research data — Tauri + React frontend over Rust crates.',
+    url: 'https://hieudoanm.github.io/neuro.imagers/',
+    repo: 'https://github.com/hieudoanm/neuro.imagers',
+    section: 'Data Science',
+  },
+  {
+    slug: 'soccers',
+    title: 'Soccers',
+    emoji: '⚽',
+    description:
+      'Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts.',
+    url: 'https://hieudoanm.github.io/soccers/',
+    repo: 'https://github.com/hieudoanm/soccers',
+    section: 'Data Science',
+  },
+  // Applications (Software Development)
+  {
+    slug: 'api',
+    title: 'API',
+    emoji: '📮',
+    description:
+      'Convert OpenAPI 3.x specs into ready-to-import collections for Postman, Bruno, Insomnia, and 7 more clients — one Rust CLI, MCP server, and in-browser WASM.',
+    url: 'https://hieudoanm.github.io/api/',
+    repo: 'https://github.com/hieudoanm/api',
+    section: 'Applications',
+  },
+  {
+    slug: 'backers',
+    title: 'Backers',
+    emoji: '🔥',
+    description:
+      'Back-end as a Service: auth, database, files, realtime, webhooks, cron, secrets and MCP in one Rust binary on SQLite.',
+    url: 'https://hieudoanm.github.io/backers/',
+    repo: 'https://github.com/hieudoanm/backers',
+    section: 'Applications',
+  },
+  {
+    slug: 'browsers',
+    title: 'Browsers',
+    emoji: '🕸️',
+    description:
+      'A Servo-powered browser runtime as a library, CLI, and HTTP server — headless screenshots, scraping, and MCP tools from one Rust binary.',
+    url: 'https://hieudoanm.github.io/browsers/',
+    repo: 'https://github.com/hieudoanm/browsers',
+    section: 'Applications',
+  },
+  {
+    slug: 'chess',
+    title: 'Chess',
+    emoji: '♟️',
+    description:
+      'A UCI-compatible chess engine in Rust — alpha-beta search, incremental NNUE evaluation, and an MCP server for AI agents.',
+    url: 'https://hieudoanm.github.io/chess/',
+    repo: 'https://github.com/hieudoanm/chess',
+    section: 'Applications',
+  },
+  {
+    slug: 'colors',
+    title: 'Colors',
+    emoji: '🎨',
+    description:
+      'Colour toolkit in Rust — convert any notation, generate palettes and schemes, check contrast — CLI plus 17 WASM-powered tools in the browser.',
+    url: 'https://hieudoanm.github.io/colors/',
+    repo: 'https://github.com/hieudoanm/colors',
+    section: 'Applications',
+  },
+  {
+    slug: 'fdr',
+    title: 'Food & Drink',
+    emoji: '🍜',
+    description:
+      'A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldons weekly schedule.',
+    url: 'https://hieudoanm.github.io/fdr/',
+    repo: 'https://github.com/hieudoanm/fdr',
+    section: 'Applications',
+  },
+  {
+    slug: 'free.tokens',
+    title: 'Free.tokens',
+    emoji: '🔑',
+    description:
+      'Local OpenAI-compatible proxy for free-tier LLM providers — aggregate free models behind one localhost /v1 endpoint with failover routing.',
+    url: 'https://github.com/hieudoanm/free.tokens',
+    repo: 'https://github.com/hieudoanm/free.tokens',
+    section: 'Applications',
+  },
+  {
+    slug: 'markers',
+    title: 'Markers',
+    emoji: '🏷️',
+    description:
+      'Markdown → static site generator plus a GROBID PDF→Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app — all in Rust.',
+    url: 'https://hieudoanm.github.io/markers/',
+    repo: 'https://github.com/hieudoanm/markers',
+    section: 'Applications',
+  },
+  {
+    slug: 'monkey',
+    title: 'Monkey',
+    emoji: '🐒',
+    description:
+      'The Rust-powered developer toolchain for Monkey C / Garmin Connect IQ — CLI, language server, MCP server, VS Code and Zed extensions, SDK build/run/test orchestration.',
+    url: 'https://hieudoanm.github.io/monkey/',
+    repo: 'https://github.com/hieudoanm/monkey',
+    section: 'Applications',
+  },
+  {
+    slug: 'open.deck',
+    title: 'OpenDeck',
+    emoji: '🎴',
+    description:
+      'Turn an old phone into a Steam Deck-style remote desktop companion — Rust screen-capture server, Android/iOS clients, native desktop companions.',
+    url: 'https://hieudoanm.github.io/open.deck/',
+    repo: 'https://github.com/hieudoanm/open.deck',
+    section: 'Applications',
+  },
+  {
+    slug: 'resume',
+    title: 'Resume',
+    emoji: '📄',
+    description:
+      'Rust CLI that renders YAML resumes to Markdown, HTML, and PDF — plus a browser resume editor on GitHub Pages.',
+    url: 'https://hieudoanm.github.io/resume/',
+    repo: 'https://github.com/hieudoanm/resume',
+    section: 'Applications',
+  },
+  {
+    slug: 'tracers',
+    title: 'Tracers',
+    emoji: '🔍',
+    description:
+      'A high-performance, multi-language code intelligence and graph analysis tool.',
+    url: 'https://hieudoanm.github.io/tracers/',
+    repo: 'https://github.com/hieudoanm/tracers',
+    section: 'Applications',
+  },
+  {
+    slug: 'transcribers',
+    title: 'Transcribers',
+    emoji: '🎙️',
+    description:
+      'Extract transcripts from video and audio files locally with ffmpeg and whisper.cpp.',
+    url: 'https://hieudoanm.github.io/transcribers/',
+    repo: 'https://github.com/hieudoanm/transcribers',
+    section: 'Applications',
+  },
+  {
+    slug: 'vectors',
+    title: 'Vectors',
+    emoji: '🖼️',
+    description:
+      'Turn PNG and JPEG images into clean SVG paths — and rasterize SVG back to PNG at any size — entirely offline.',
+    url: 'https://hieudoanm.github.io/vectors/',
+    repo: 'https://github.com/hieudoanm/vectors',
+    section: 'Applications',
+  },
+  // Showcase
+  {
+    slug: 'brain.three.js',
+    title: 'Brain.Three.js',
+    emoji: '🧠',
+    description:
+      'Interactive 3D brain visualizations — a GLB mesh exploded into ~10k GPU-instanced particles with custom GLSL shaders.',
+    url: 'https://hieudoanm.github.io/brain.three.js/',
+    repo: 'https://github.com/hieudoanm/brain.three.js',
+    section: 'Showcase',
+  },
+  {
+    slug: 'design.system.design',
+    title: 'Design (System) Design',
+    emoji: '🎨',
+    description:
+      'A design system monorepo for building consistent, accessible UI components and documentation.',
+    url: 'https://hieudoanm.github.io/design.system.design/',
+    repo: 'https://github.com/hieudoanm/design.system.design',
+    section: 'Showcase',
+  },
+  {
+    slug: 'disco',
+    title: 'Disco',
+    emoji: '🦜',
+    description:
+      'Duolingo-style language learning: vocabulary, dictionary, sign-language recognition, and an ear-training music game — Next.js + Tauri.',
+    url: 'https://github.com/hieudoanm/disco',
+    repo: 'https://github.com/hieudoanm/disco',
+    section: 'Showcase',
+  },
+  {
+    slug: 'fr55',
+    title: 'Forerunner 55',
+    emoji: '⌚',
+    description:
+      'Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP).',
+    url: 'https://hieudoanm.github.io/fr55/',
+    repo: 'https://github.com/hieudoanm/fr55',
+    section: 'Showcase',
+  },
+  {
+    slug: 'macron',
+    title: 'Macron',
+    emoji: '🔤',
+    description:
+      'WordsAPI → linked markdown knowledge base and an interactive word-relationship graph published on GitHub Pages.',
+    url: 'https://hieudoanm.github.io/macron/',
+    repo: 'https://github.com/hieudoanm/macron',
+    section: 'Showcase',
+  },
+  {
+    slug: 'neo.bank',
+    title: 'NEO Bank',
+    emoji: '🏦',
+    description:
+      'A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages.',
+    url: 'https://hieudoanm.github.io/neo.bank/',
+    repo: 'https://github.com/hieudoanm/neo.bank',
+    section: 'Showcase',
+  },
+  // Companion Apps
+  {
+    slug: 'chess.com',
+    title: 'Chess.com',
+    emoji: '♟️',
+    description:
+      'Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked — a browser extension that unlocks Chess.com premium features via Lichess.',
+    url: 'https://hieudoanm.github.io/chess.com/',
+    repo: 'https://github.com/hieudoanm/chess.com',
+    section: 'Companion Apps',
+  },
+  {
+    slug: 'claude.ai',
+    title: 'Claude.ai',
+    emoji: '🤖',
+    description:
+      'Claude usage tracker: a browser extension showing 5-hour session and weekly plan limits on claude.ai.',
+    url: 'https://hieudoanm.github.io/claude.ai/',
+    repo: 'https://github.com/hieudoanm/claude.ai',
+    section: 'Companion Apps',
+  },
+  {
+    slug: 'github.com',
+    title: 'GitHub Companion',
+    emoji: '🐙',
+    description:
+      'Browser extension that opens GitHub links in a new tab automatically — MV2 + MV3 builds.',
+    url: 'https://hieudoanm.github.io/github.com/',
+    repo: 'https://github.com/hieudoanm/github.com',
+    section: 'Companion Apps',
+  },
+  {
+    slug: 'hacker.news',
+    title: 'Hacker News',
+    emoji: '📰',
+    description:
+      'Hacker News companion: browser extension for login/reset pages, a top-posts site, and Tauri mobile apps.',
+    url: 'https://hieudoanm.github.io/hacker.news/',
+    repo: 'https://github.com/hieudoanm/hacker.news',
+    section: 'Companion Apps',
+  },
+  {
+    slug: 'instagram.com',
+    title: 'Instagram',
+    emoji: '📸',
+    description:
+      'Instagram media downloader: a browser extension that saves post images, carousels, and videos in full resolution via the right-click menu.',
+    url: 'https://hieudoanm.github.io/instagram.com/',
+    repo: 'https://github.com/hieudoanm/instagram.com',
+    section: 'Companion Apps',
+  },
+  {
+    slug: 'youtube.com',
+    title: 'YouTube',
+    emoji: '▶️',
+    description:
+      'YouTube companion: a browser extension that hides Shorts everywhere and adds watch-page quick actions (Not interested, Save to Watch Later).',
+    url: 'https://hieudoanm.github.io/youtube.com/',
+    repo: 'https://github.com/hieudoanm/youtube.com',
+    section: 'Companion Apps',
+  },
+];
+
+export const PROJECT_SECTIONS: ProjectSection[] = [
+  'Data Science',
+  'Applications',
+  'Showcase',
+  'Companion Apps',
+];

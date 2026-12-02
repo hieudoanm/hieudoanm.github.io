@@ -2,56 +2,6 @@
 
 ```text
 ├── docs/
-│   ├── 00-overview/
-│   │   └── [README.md](./docs/00-overview/README.md)
-│   ├── 01-requirements/
-│   │   ├── [functional-requirements.md](./docs/01-requirements/functional-requirements.md)
-│   │   ├── [non-functional-requirements.md](./docs/01-requirements/non-functional-requirements.md)
-│   │   └── [README.md](./docs/01-requirements/README.md)
-│   ├── 02-features/
-│   │   └── [README.md](./docs/02-features/README.md)
-│   ├── 03-user-stories/
-│   │   └── [README.md](./docs/03-user-stories/README.md)
-│   ├── 04-architecture/
-│   │   └── [README.md](./docs/04-architecture/README.md)
-│   ├── 05-data-model/
-│   │   └── [README.md](./docs/05-data-model/README.md)
-│   ├── 06-api-specification/
-│   │   └── [README.md](./docs/06-api-specification/README.md)
-│   ├── 07-ui-ux-design/
-│   │   ├── brand/
-│   │   │   ├── images/
-│   │   │   │   ├── [logo-mark-dark.png](./docs/07-ui-ux-design/brand/images/logo-mark-dark.png)
-│   │   │   │   ├── [logo-mark-light.png](./docs/07-ui-ux-design/brand/images/logo-mark-light.png)
-│   │   │   │   ├── [logo-text-dark.png](./docs/07-ui-ux-design/brand/images/logo-text-dark.png)
-│   │   │   │   └── [logo-text-light.png](./docs/07-ui-ux-design/brand/images/logo-text-light.png)
-│   │   │   ├── svg/
-│   │   │   │   ├── [logo-mark-dark.svg](./docs/07-ui-ux-design/brand/svg/logo-mark-dark.svg)
-│   │   │   │   ├── [logo-mark-light.svg](./docs/07-ui-ux-design/brand/svg/logo-mark-light.svg)
-│   │   │   │   ├── [logo-text-dark.svg](./docs/07-ui-ux-design/brand/svg/logo-text-dark.svg)
-│   │   │   │   └── [logo-text-light.svg](./docs/07-ui-ux-design/brand/svg/logo-text-light.svg)
-│   │   │   └── [brand.sh](./docs/07-ui-ux-design/brand/brand.sh)
-│   │   ├── system/
-│   │   │   ├── [accessibility.md](./docs/07-ui-ux-design/system/accessibility.md)
-│   │   │   ├── [animation.md](./docs/07-ui-ux-design/system/animation.md)
-│   │   │   ├── [components.md](./docs/07-ui-ux-design/system/components.md)
-│   │   │   ├── [design-tokens.md](./docs/07-ui-ux-design/system/design-tokens.md)
-│   │   │   ├── [iconography.md](./docs/07-ui-ux-design/system/iconography.md)
-│   │   │   ├── [layout.md](./docs/07-ui-ux-design/system/layout.md)
-│   │   │   ├── [responsive.md](./docs/07-ui-ux-design/system/responsive.md)
-│   │   │   ├── [screens.md](./docs/07-ui-ux-design/system/screens.md)
-│   │   │   └── [states.md](./docs/07-ui-ux-design/system/states.md)
-│   │   └── [README.md](./docs/07-ui-ux-design/README.md)
-│   ├── 08-tech-stack/
-│   │   └── [README.md](./docs/08-tech-stack/README.md)
-│   ├── 09-testing-strategy/
-│   │   └── [README.md](./docs/09-testing-strategy/README.md)
-│   ├── 10-implementation-plan/
-│   │   └── [README.md](./docs/10-implementation-plan/README.md)
-│   ├── 11-deployment/
-│   │   └── [README.md](./docs/11-deployment/README.md)
-│   ├── 12-operations/
-│   │   └── [README.md](./docs/12-operations/README.md)
 │   ├── [00-overview.md](./docs/00-overview.md)
 │   ├── [01-requirements.md](./docs/01-requirements.md)
 │   ├── [02-features.md](./docs/02-features.md)
@@ -65,6 +15,8 @@
 │   ├── [10-implementation-plan.md](./docs/10-implementation-plan.md)
 │   ├── [11-deployment.md](./docs/11-deployment.md)
 │   ├── [12-operations.md](./docs/12-operations.md)
+│   ├── [architecture.md](./docs/architecture.md)
+│   ├── [operations.md](./docs/operations.md)
 │   └── [README.md](./docs/README.md)
 ├── e2e/
 │   └── [home.spec.ts](./e2e/home.spec.ts)
@@ -100,6 +52,37 @@
 │   ├── og/
 │   │   ├── [og.png](./public/og/og.png)
 │   │   └── [og.svg](./public/og/og.svg)
+│   ├── projects/
+│   │   ├── [api.png](./public/projects/api.png)
+│   │   ├── [backers.png](./public/projects/backers.png)
+│   │   ├── [brain.three.js.png](./public/projects/brain.three.js.png)
+│   │   ├── [browsers.png](./public/projects/browsers.png)
+│   │   ├── [chess.com.png](./public/projects/chess.com.png)
+│   │   ├── [chess.png](./public/projects/chess.png)
+│   │   ├── [claude.ai.png](./public/projects/claude.ai.png)
+│   │   ├── [colors.png](./public/projects/colors.png)
+│   │   ├── [design.system.design.png](./public/projects/design.system.design.png)
+│   │   ├── [disco.png](./public/projects/disco.png)
+│   │   ├── [fdr.png](./public/projects/fdr.png)
+│   │   ├── [fr55.png](./public/projects/fr55.png)
+│   │   ├── [free.tokens.png](./public/projects/free.tokens.png)
+│   │   ├── [github.com.png](./public/projects/github.com.png)
+│   │   ├── [hacker.news.png](./public/projects/hacker.news.png)
+│   │   ├── [instagram.com.png](./public/projects/instagram.com.png)
+│   │   ├── [linguae.png](./public/projects/linguae.png)
+│   │   ├── [macron.png](./public/projects/macron.png)
+│   │   ├── [markers.png](./public/projects/markers.png)
+│   │   ├── [mars.png](./public/projects/mars.png)
+│   │   ├── [monkey.png](./public/projects/monkey.png)
+│   │   ├── [neo.bank.png](./public/projects/neo.bank.png)
+│   │   ├── [neuro.imagers.png](./public/projects/neuro.imagers.png)
+│   │   ├── [open.deck.png](./public/projects/open.deck.png)
+│   │   ├── [resume.png](./public/projects/resume.png)
+│   │   ├── [soccers.png](./public/projects/soccers.png)
+│   │   ├── [tracers.png](./public/projects/tracers.png)
+│   │   ├── [transcribers.png](./public/projects/transcribers.png)
+│   │   ├── [vectors.png](./public/projects/vectors.png)
+│   │   └── [youtube.com.png](./public/projects/youtube.com.png)
 │   ├── [apple-touch-icon.png](./public/apple-touch-icon.png)
 │   ├── [favicon.ico](./public/favicon.ico)
 │   ├── [file.svg](./public/file.svg)
@@ -190,6 +173,8 @@
 │   └── [tauri.conf.json](./src-tauri/tauri.conf.json)
 ├── src/
 │   ├── app/
+│   │   ├── projects/
+│   │   │   └── [page.tsx](./src/app/projects/page.tsx)
 │   │   ├── [default.tsx](./src/app/default.tsx)
 │   │   ├── [error.tsx](./src/app/error.tsx)
 │   │   ├── [favicon.ico](./src/app/favicon.ico)
@@ -211,6 +196,9 @@
 │   │   │   └── layout/
 │   │   │   │   └── [Breadcrumb.tsx](./src/components/organisms/layout/Breadcrumb.tsx)
 │   │   ├── routes/
+│   │   │   ├── projects/
+│   │   │   │   ├── [data.ts](./src/components/routes/projects/data.ts)
+│   │   │   │   └── [ProjectsView.tsx](./src/components/routes/projects/ProjectsView.tsx)
 │   │   │   └── resume/
 │   │   │   │   ├── [data.ts](./src/components/routes/resume/data.ts)
 │   │   │   │   ├── [education.ts](./src/components/routes/resume/education.ts)
@@ -248,4 +236,4 @@
 └── [tsconfig.json](./tsconfig.json)
 ```
 
-56 directories, 191 files
+42 directories, 193 files

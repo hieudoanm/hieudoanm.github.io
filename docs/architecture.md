@@ -10,7 +10,7 @@ hieudoanm.github.io/
 ├── examples/       # runnable docker/ci/nginx configs
 ├── .agents/        # personas + workflows + validate.py + TREE.md
 ├── .skills/        # per-stack playbooks + TREE.md
-└── docs/           # gitignored site export + tracked *.md product docs
+└── docs/           # tracked *.md product docs
 ```
 
 ## Build graph
@@ -20,7 +20,7 @@ pnpm install → turbo pipeline
   dev (watch) · build (prod) · test (serial) · lint · typecheck · format
         │
         ▼
-packages/landing → static export → repo-root docs/ → GitHub Pages (/)
+packages/landing → static export (out/) → Pages artifact → GitHub Pages (/)
 legacy releases → tagged artifacts (app-<platform>-<category>-<name>-latest)
 ```
 
@@ -35,6 +35,5 @@ legacy releases → tagged artifacts (app-<platform>-<category>-<name>-latest)
   not tribal.
 - **Examples over snippets:** `examples/` holds runnable multi-file
   artifacts so skills stay under 200 lines.
-- **Docs dir split:** `/docs/` is the gitignored export of the docs app;
-  `.gitignore` excepts `docs/*.md` so the product spec lives in the
-  standard location without tracking build output.
+- **Docs dir:** `/docs/` holds the tracked product spec; `.gitignore`
+  ignores stray build output there except `docs/*.md`.

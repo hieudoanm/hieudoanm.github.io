@@ -10,6 +10,5 @@ Product vision and scope for `hieudoanm.github.io`.
   projects, plus a consistent agent operating system for the org.
 - **Surfaces:** `packages/landing` (Next.js → GitHub Pages at `/`),
   `packages/modules`, `examples/`.
-- **Scope boundary:** `/docs/` at repo root is a gitignored local build
-  output of the landing export — product docs live here in tracked
-  markdown (see `.gitignore` exceptions).
+- **Scope boundary:** `/docs/` at repo root holds the tracked product
+  spec in markdown (see `.gitignore` exceptions for stray output).

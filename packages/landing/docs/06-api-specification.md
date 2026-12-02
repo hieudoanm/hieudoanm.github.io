@@ -1,3 +1,12 @@
 # 06 — API Specification
 
-REST contract, status codes, and error envelope for Utilities Docs.
+No public API. The contract is the route surface:
+
+| Route         | Content           |
+| ------------- | ----------------- |
+| `/`           | Resume            |
+| `/projects`   | Projects catalog  |
+| `/robots.txt` | Robots directives |
+
+Canonical URLs are root-relative (no `basePath`); `metadataBase` is
+`https://hieudoanm.github.io/`.

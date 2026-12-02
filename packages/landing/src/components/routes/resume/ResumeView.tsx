@@ -3,6 +3,7 @@ import type { IconType } from 'react-icons';
 import {
   PiEnvelopeSimple,
   PiFilePdf,
+  PiFolderOpen,
   PiGithubLogo,
   PiGlobe,
   PiLinkedinLogo,
@@ -71,10 +72,16 @@ export const ResumeView: FC = () => (
           icon={PiLinkedinLogo}
         />
       </div>
-      <a href="/resume.pdf" className="btn btn-primary" download>
-        <PiFilePdf className="h-4 w-4" />
-        Download PDF
-      </a>
+      <div className="flex flex-wrap items-center justify-center gap-3">
+        <a href="/resume.pdf" className="btn btn-primary" download>
+          <PiFilePdf className="h-4 w-4" />
+          Download PDF
+        </a>
+        <a href="/projects" className="btn btn-ghost">
+          <PiFolderOpen className="h-4 w-4" />
+          All projects
+        </a>
+      </div>
     </section>
 
     <ExperienceSection experiences={RESUME_EXPERIENCE} />
