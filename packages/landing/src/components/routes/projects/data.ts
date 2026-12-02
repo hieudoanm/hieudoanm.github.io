@@ -145,6 +145,16 @@ export const PROJECTS: Project[] = [
     section: 'Applications',
   },
   {
+    slug: 'omni',
+    title: 'Omni',
+    emoji: '🧰',
+    description:
+      'Personal toolbox monorepo: a mini-apps store on the web, the omni CLI, and the hieudoanm agent harness — one Rust workspace, one pnpm workspace.',
+    url: 'https://hieudoanm.github.io/omni/',
+    repo: 'https://github.com/hieudoanm/omni',
+    section: 'Applications',
+  },
+  {
     slug: 'open.deck',
     title: 'OpenDeck',
     emoji: '🎴',
