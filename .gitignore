@@ -2,5 +2,3 @@ node_modules/
 .DS_Store
 .turbo
 logs/
-/docs/*
-!/docs/*.md
