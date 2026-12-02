@@ -32,24 +32,24 @@ Delivery roadmap
 ## 1. Product vision
 
 The `hieudoanm` GitHub organization hub: a pnpm + Turborepo monorepo that
-builds the "Open" apps listed on the profile page (Lingo — education,
-Docs — utilities) plus shared modules, CLI tooling, data packs, and
-runnable example configs. It also hosts the agent persona/workflow/skill
-system (`.agents/`, `.skills/`) used across the org's repos.
+hosts the personal site (`packages/landing` — the resume at `/`),
+shared modules, and runnable example configs. It also hosts the agent
+persona/workflow/skill system (`.agents/`, `.skills/`) used across the
+org's repos.
 
 ## 2. Target users
 
-| Persona   | Primary need                       | Desired outcome                   |
-| --------- | ---------------------------------- | --------------------------------- |
-| Visitor   | Discover + download open apps      | `/open` pages + release artifacts |
-| Developer | Reuse modules / follow conventions | `packages/modules`, `.skills/`    |
-| Agent     | Work consistently across the org   | Personas, workflows, skills       |
+| Persona   | Primary need                       | Desired outcome                |
+| --------- | ---------------------------------- | ------------------------------ |
+| Visitor   | View the resume/portfolio          | `hieudoanm.github.io/` landing |
+| Developer | Reuse modules / follow conventions | `packages/modules`, `.skills/` |
+| Agent     | Work consistently across the org   | Personas, workflows, skills    |
 
 ## 3. Scope and priorities
 
-- **P0** — Workspace builds (`pnpm build|test|lint|typecheck`), Open apps
-  deploy to GitHub Pages, release artifacts per app.
-- **P1** — More apps/modules/data packs, expanded skill coverage.
+- **P0** — Workspace builds (`pnpm build|test|lint|typecheck`), the
+  landing site deploys to GitHub Pages.
+- **P1** — More modules/data packs, expanded skill coverage.
 
 ## 4. Functional requirements
 
@@ -57,10 +57,9 @@ See [`01-requirements.md`](01-requirements.md).
 
 ## 5. User journeys
 
-### Journey A — Try an Open app
+### Journey A — View the site
 
-1. Visit `hieudoanm.github.io/open/<app>/` → use the hybrid app.
-2. Download release artifacts from the tagged GitHub release.
+1. Visit `hieudoanm.github.io/` → read the resume and portfolio.
 
 ### Journey B — Develop in the workspace
 
@@ -70,7 +69,7 @@ See [`01-requirements.md`](01-requirements.md).
 
 | Surface               | Purpose                                        |
 | --------------------- | ---------------------------------------------- |
-| `packages/app`        | Next.js app variants (`hybrid`, …) → Pages     |
+| `packages/landing`    | Personal site (resume) → Pages at `/`          |
 | `packages/modules`    | Shared libraries (`css`, `frontend`, `lodash`) |
 | `packages/cli`        | CLI tooling (`jack`)                           |
 | `packages/data`       | Data packs (`github`, `world.bank`, ML, …)     |
@@ -83,9 +82,10 @@ See [`04-architecture.md`](04-architecture.md) and [`architecture.md`](architect
 
 ## 8. Current implementation status
 
-Workspace live with app + modules packages; Open apps (Lingo, Docs)
-published with releases; agent system (`.agents`, `.skills`, `examples`)
-in place with a validator (`python3 .agents/scripts/validate.py`).
+Workspace live with the landing site + modules packages; the site is
+published to GitHub Pages; agent system (`.agents`, `.skills`,
+`examples`) in place with a validator
+(`python3 .agents/scripts/validate.py`).
 
 ## 9. Non-functional requirements
 

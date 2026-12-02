@@ -4,8 +4,8 @@ See [`architecture.md`](architecture.md) for details.
 
 - **pnpm workspace + Turborepo** — `packages/**` projects; turbo fans
   out `dev/build/test/lint/typecheck/format`; `test` is serialised.
-- **`packages/app`** — Next.js app variants (`hybrid`, and per AGENTS
-  `headless`/`native` where present); builds to GitHub Pages.
+- **`packages/landing`** — the personal site (resume); static export
+  copied to repo-root `docs/` and deployed to GitHub Pages at `/`.
 - **`packages/modules`** — shared libraries consumed via `workspace:*`.
 - **`packages/cli` / `packages/data`** — CLI tooling and data packs.
 - **`examples/`** — standalone runnable configs referenced by skills.

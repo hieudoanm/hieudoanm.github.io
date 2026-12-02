@@ -2,12 +2,12 @@
 
 Delivered phases:
 
-1. **Workspace** — pnpm + turbo skeleton, `packages/app` + `modules`.
-2. **Open apps** — Lingo (education) and Docs (utilities) hybrid apps.
-3. **Distribution** — Pages deploy + tagged releases.
+1. **Workspace** — pnpm + turbo skeleton, `packages/landing` +
+   `modules`.
+2. **Site** — resume/portfolio landing app.
+3. **Distribution** — GitHub Pages deploy of the landing export.
 4. **Agent OS** — `.agents/` personas/workflows, `.skills/` playbooks,
    `examples/` runnable configs, `validate.py`.
-5. **Ecosystem packages** — `cli` (`jack`), `data` packs, `watch`.
 
-Future candidates: more Open apps, expanded data packs, additional
-skills per stack.
+Future candidates: additional site sections, expanded modules/data,
+more skills per stack.

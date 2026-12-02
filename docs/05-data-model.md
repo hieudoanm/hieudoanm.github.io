@@ -1,7 +1,8 @@
 # 05 — Data Model
 
-- **Apps** — identified by `app-<platform>-<category>-<name>`; each has
-  hybrid/headless/native variants where applicable and a release channel.
+- **Site** — `packages/landing` is the single deployed surface (resume at
+  `/`); legacy apps were identified by
+  `app-<platform>-<category>-<name>` with tagged releases.
 - **Modules** — `packages/modules/*` publish workspace libraries
   (`@hieudoanm.github.io/<name>`-style); consumed via `workspace:*`.
 - **Data packs** — `packages/data/*` bundle domain datasets (github,

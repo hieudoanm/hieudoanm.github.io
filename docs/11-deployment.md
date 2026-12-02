@@ -1,10 +1,11 @@
 # 11 — Deployment
 
-- **Pages:** app variants build to static output deployed to GitHub
-  Pages — Open apps live under `/open/<app>/`.
-- **Releases:** per-app artifacts published to tagged GitHub releases
-  named `app-<platform>-<category>-<name>-latest`; the README table
-  links to them.
-- **CI:** turbo pipeline runs checks on push/PR; deploy jobs on `master`.
-- **Local docs build:** `make start-docs` runs the docs app variant dev
-  server (its export lands in gitignored `/docs/`).
+- **Pages:** `packages/landing` builds to a static export; the repo-root
+  `docs/` folder is the Pages source, served at `/`.
+- **Releases:** legacy per-app artifacts remain under
+  `app-<platform>-<category>-<name>-latest` tags; the README table links
+  to them.
+- **CI:** `.github/workflows/ci.yaml` builds the site and deploys to
+  GitHub Pages on `master`.
+- **Local dev:** `make start-docs` runs the landing dev server; its
+  export lands in gitignored `/docs/` via `scripts/build-docs.sh`.

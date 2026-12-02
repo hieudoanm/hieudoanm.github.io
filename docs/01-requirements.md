@@ -4,10 +4,11 @@
 
 - **FR-1** pnpm + Turborepo workspace: `pnpm dev|build|test|lint|
 typecheck|format` fan out across `packages/**`.
-- **FR-2** Open apps ship as hybrid variants and deploy to GitHub Pages
-  under `/open/<app>/`.
-- **FR-3** Release artifacts per app published to tagged GitHub releases
-  (`app-<platform>-<category>-<name>-latest` naming).
+- **FR-2** The landing site (`packages/landing`) builds to a static
+  export deployed to GitHub Pages at `/`.
+- **FR-3** Legacy per-app release artifacts remain published under the
+  `app-<platform>-<category>-<name>-latest` naming; no new app releases
+  are cut.
 - **FR-4** Shared modules (`css`, `frontend`, `lodash`, …) consumable by
   apps via workspace deps.
 - **FR-5** `examples/` holds runnable multi-file configs (Docker, CI,

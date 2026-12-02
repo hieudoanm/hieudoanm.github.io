@@ -10,9 +10,8 @@ No public API. The contracts are workspace + release surfaces:
 ## Release naming
 
 `app-<platform>-<category>-<name>-latest` tags/artifacts (e.g.
-`app-hybrid-education-lingo-latest`,
-`app-hybrid-utilities-docs-latest`) — the README "Open Releases" table
-and Pages links depend on this scheme.
+`app-hybrid-utilities-docs-latest`) — legacy releases only; the README
+"Open Releases" table links to them.
 
 ## Agent validation
 
