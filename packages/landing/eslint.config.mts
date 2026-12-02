@@ -13,8 +13,6 @@ const eslintConfig = defineConfig([
     'node_modules/**',
     'out/**',
     'public/workers/**',
-    'src-tauri/**',
-    'src-tauri/target/**',
     'src/generated/**',
   ]),
 ]);

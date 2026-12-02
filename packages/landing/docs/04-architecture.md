@@ -12,6 +12,5 @@ See [architecture.md](architecture.md) for details.
 - **`src/hooks/`** — `useSWRegister` only.
 - **`public/`** — icons, fonts, OG image, `manifest.json`, `sw.js`, `projects/`
   screenshots.
-- **`src-tauri/`** — optional Tauri 2 desktop shell over `out/`.
 - **Deploy** — `.github/workflows/ci.yaml` builds and uploads
   `packages/landing/out` as the Pages artifact.

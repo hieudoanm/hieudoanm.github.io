@@ -16,8 +16,7 @@ packages/landing/
 │   ├── hooks/useSWRegister.ts
 │   └── styles/               # globals.css, themes.css
 ├── public/                   # icons, fonts, og, manifest, sw.js, projects/
-├── e2e/                      # Playwright specs
-└── src-tauri/                # optional Tauri 2 desktop shell
+└── e2e/                      # Playwright specs
 ```
 
 ## Rendering

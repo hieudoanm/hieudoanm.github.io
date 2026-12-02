@@ -7,7 +7,6 @@
 | UI        | React 19, Tailwind CSS 4, DaisyUI 5      |
 | Icons     | react-icons (Phosphor `pi`)              |
 | Font      | Be Vietnam Pro (`next/font/google`)      |
-| Desktop   | Tauri 2 (optional, `src-tauri/`)         |
 | Test      | Jest + Testing Library, Playwright (e2e) |
 | Lint      | ESLint (`eslint-config-next`) + Prettier |
 | Package   | pnpm workspace                           |

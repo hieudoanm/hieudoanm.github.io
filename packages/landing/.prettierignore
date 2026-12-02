@@ -27,12 +27,6 @@ dist
 mobile/android
 mobile/ios
 
-# tauri
-/src-tauri
-src-tauri
-src-tauri/target
-/src-tauri/target/
-/src-tauri/gen/schemas
 
 # prisma
 /src/generated/prisma

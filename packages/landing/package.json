@@ -37,8 +37,7 @@
     "prebuild": "rimraf .next out",
     "build": "next build",
     "prestart": "kill-port 3000",
-    "start": "next start",
-    "tauri": "tauri"
+    "start": "next start"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -50,7 +49,6 @@
   "devDependencies": {
     "@playwright/test": "1.65.2",
     "@tailwindcss/postcss": "4.3.5",
-    "@tauri-apps/cli": "2.13.0",
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",

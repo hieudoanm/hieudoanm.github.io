@@ -20,7 +20,6 @@ pnpm test:e2e   # playwright
 - `src/components/routes/resume/` — resume sections + data
 - `src/components/layout/RootLayoutClient.tsx` — shell (theme, SW register)
 - `public/` — icons, fonts, OG image, `manifest.json`, `sw.js`
-- `src-tauri/` — Tauri 2 desktop shell (`frontendDist: ../out`)
 - `docs/` — package spec set (see repo-root `docs/` for the org spec)
 
 See `AGENTS.md` for conventions.

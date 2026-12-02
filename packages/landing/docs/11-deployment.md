@@ -5,7 +5,6 @@
   `master` and deploys via `actions/deploy-pages`.
 - **Canonical URL:** `https://hieudoanm.github.io/` (user site root — no
   `basePath`).
-- **Releases:** none for the site itself; the Tauri shell in `src-tauri/` is not
-  part of the Pages pipeline.
+- **Releases:** none — the site is deployed to Pages only.
 - **CI:** quality job (install → typecheck → lint → test → build) then deploy
   job; runs on push and PR to `master`.

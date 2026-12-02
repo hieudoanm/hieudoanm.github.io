@@ -7,5 +7,3 @@
 - **Content:** resume data in `src/components/routes/resume/`; project catalog
   in `src/components/routes/projects/data.ts`; screenshots in
   `public/projects/`.
-- **Tauri:** `pnpm tauri` / `pnpm tauri:build` for the optional desktop shell
-  (not deployed by CI).

@@ -36,7 +36,8 @@ src/
                             # + font tokens
 public/
   icons/ og/ fonts/         # Site assets
-src-tauri/                  # Tauri 2 desktop config (frontendDist: ../out)
+scripts/
+  snap.py                  # Firefox screenshot capture via geckodriver (WebDriver)
 e2e/home.spec.ts            # Only remaining Playwright spec — covers /
 ```
 

@@ -7,9 +7,6 @@ out
 build
 coverage
 
-# Tauri native build artifacts
-src-tauri/target
-
 # VCS / editor
 .git
 .gitignore
