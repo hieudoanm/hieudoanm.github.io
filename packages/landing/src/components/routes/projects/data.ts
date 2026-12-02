@@ -120,7 +120,7 @@ export const PROJECTS: Project[] = [
     emoji: '🔑',
     description:
       'Local OpenAI-compatible proxy for free-tier LLM providers — aggregate free models behind one localhost /v1 endpoint with failover routing.',
-    url: 'https://github.com/hieudoanm/free.tokens',
+    url: 'https://hieudoanm.github.io/free.tokens/',
     repo: 'https://github.com/hieudoanm/free.tokens',
     section: 'Applications',
   },
@@ -221,7 +221,7 @@ export const PROJECTS: Project[] = [
     emoji: '🦜',
     description:
       'Duolingo-style language learning: vocabulary, dictionary, sign-language recognition, and an ear-training music game — Next.js + Tauri.',
-    url: 'https://github.com/hieudoanm/disco',
+    url: 'https://hieudoanm.github.io/disco/',
     repo: 'https://github.com/hieudoanm/disco',
     section: 'Showcase',
   },
