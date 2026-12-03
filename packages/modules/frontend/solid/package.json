@@ -44,7 +44,7 @@
     "@types/web-bluetooth": "0.0.22",
     "eslint": "10.16.0",
     "globals": "17.15.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "rimraf": "6.1.4",
     "ts-jest": "29.4.15",
     "ts-node": "10.9.2",
