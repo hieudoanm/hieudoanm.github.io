@@ -11,6 +11,9 @@ const ciBadge = (repo: string): string =>
 const ciRuns = (repo: string): string =>
   `https://github.com/hieudoanm/${repoName(repo)}/actions?query=branch%3Amaster`;
 
+const licenseBadge = (repo: string): string =>
+  `https://img.shields.io/github/license/hieudoanm/${repoName(repo)}?style=flat`;
+
 const cardClass =
   'border-base-content/15 bg-base-200/40 hover:border-primary/50 group flex flex-col overflow-hidden rounded-2xl border transition-colors';
 
@@ -30,6 +33,38 @@ export const ProjectCard: FC<{ project: Project }> = ({ project }) => (
         <span aria-hidden="true">{project.emoji}</span>
         {project.title}
       </h3>
+      <div className="-mt-1 flex w-fit items-center gap-2">
+        <a
+          href={ciRuns(project.repo)}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={`${project.title} CI status on master`}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={ciBadge(project.repo)}
+            alt="CI status on master"
+            width={120}
+            height={20}
+            loading="lazy"
+            className="h-4 w-auto"
+          />
+        </a>
+        <a
+          href={project.repo}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={`${project.title} license`}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={licenseBadge(project.repo)}
+            alt="License"
+            width={120}
+            height={20}
+            loading="lazy"
+            className="h-4 w-auto"
+          />
+        </a>
+      </div>
       <p className="text-base-content/70 flex-1 text-sm leading-relaxed">
         {project.description}
       </p>
@@ -49,22 +84,6 @@ export const ProjectCard: FC<{ project: Project }> = ({ project }) => (
           className="text-base-content/70 hover:text-primary">
           <PiGithubLogo className="mr-1 inline h-3.5 w-3.5" />
           Source
-        </a>
-        <a
-          href={ciRuns(project.repo)}
-          target="_blank"
-          rel="noreferrer"
-          className="ml-auto"
-          aria-label={`${project.title} CI status on master`}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={ciBadge(project.repo)}
-            alt="CI status on master"
-            width={120}
-            height={20}
-            loading="lazy"
-            className="h-5 w-auto"
-          />
         </a>
       </div>
     </div>

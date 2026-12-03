@@ -18,7 +18,7 @@ const FilterTabs: FC<{
   counts: Record<SectionFilter, number>;
   onChange: (section: SectionFilter) => void;
 }> = ({ value, counts, onChange }) => (
-  <div role="tablist" className="tabs tabs-box flex-wrap">
+  <div role="tablist" className="tabs tabs-box w-full flex-wrap">
     {FILTERS.map((filter) => (
       <button
         key={filter}
@@ -82,8 +82,8 @@ export const ProjectsView: FC = () => {
         </p>
       </header>
 
-      <div className="mb-10 flex flex-col items-center gap-4">
-        <label className="input input-bordered flex w-full max-w-md items-center gap-2">
+      <div className="mb-10 flex w-full max-w-3xl flex-col items-center gap-4">
+        <label className="input input-bordered flex w-full items-center gap-2">
           <PiMagnifyingGlass className="text-base-content/50 h-4 w-4" />
           <input
             type="search"
@@ -108,7 +108,7 @@ export const ProjectsView: FC = () => {
           return (
             <section key={s} className="py-8 first:pt-0">
               <SectionHeading title={s} count={projects.length} />
-              <div className="grid gap-6 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {projects.map((project) => (
                   <ProjectCard key={project.slug} project={project} />
                 ))}
