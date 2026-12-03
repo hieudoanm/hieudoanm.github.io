@@ -1,41 +1,43 @@
 'use client';
 
 import type { FC } from 'react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { PiMagnifyingGlass } from 'react-icons/pi';
-import { PROJECTS, PROJECT_SECTIONS, type ProjectSection } from './data';
-import { ProjectCard, SectionHeading } from './ProjectCard';
+import { PROJECTS, PROJECT_SECTIONS } from './data';
+import {
+  FilterTabs,
+  ViewToggle,
+  type SectionFilter,
+  type ViewMode,
+} from './Controls';
+import {
+  ProjectCard,
+  ProjectListItem,
+  ProjectMinimalItem,
+  SECTION_ICONS,
+  SectionHeading,
+} from './ProjectCard';
 
-type SectionFilter = 'All' | ProjectSection;
-
-const FILTERS: SectionFilter[] = ['All', ...PROJECT_SECTIONS];
+const VIEW_KEY = 'projects:view';
 
 const matchesQuery = (title: string, description: string, q: string): boolean =>
   !q || `${title} ${description}`.toLowerCase().includes(q.toLowerCase());
 
-const FilterTabs: FC<{
-  value: SectionFilter;
-  counts: Record<SectionFilter, number>;
-  onChange: (section: SectionFilter) => void;
-}> = ({ value, counts, onChange }) => (
-  <div role="tablist" className="tabs tabs-box w-full flex-wrap">
-    {FILTERS.map((filter) => (
-      <button
-        key={filter}
-        type="button"
-        role="tab"
-        aria-selected={value === filter}
-        className={`tab ${value === filter ? 'tab-active' : ''}`}
-        onClick={() => onChange(filter)}>
-        {filter} ({counts[filter]})
-      </button>
-    ))}
-  </div>
-);
-
 export const ProjectsView: FC = () => {
   const [query, setQuery] = useState('');
   const [section, setSection] = useState<SectionFilter>('All');
+  const [view, setView] = useState<ViewMode>('minimal');
+
+  useEffect(() => {
+    const saved = localStorage.getItem(VIEW_KEY);
+    if (saved === 'minimal' || saved === 'list' || saved === 'gallery')
+      setView(saved);
+  }, []);
+
+  const changeView = (mode: ViewMode): void => {
+    setView(mode);
+    localStorage.setItem(VIEW_KEY, mode);
+  };
 
   const filtered = useMemo(
     () =>
@@ -82,18 +84,21 @@ export const ProjectsView: FC = () => {
         </p>
       </header>
 
-      <div className="mb-10 flex w-full max-w-3xl flex-col items-center gap-4">
-        <label className="input input-bordered flex w-full items-center gap-2">
-          <PiMagnifyingGlass className="text-base-content/50 h-4 w-4" />
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search projects…"
-            aria-label="Search projects"
-            className="grow"
-          />
-        </label>
+      <div className="mb-10 flex w-full flex-col items-center gap-4">
+        <div className="flex w-full items-center gap-3">
+          <label className="input input-bordered flex grow items-center gap-2">
+            <PiMagnifyingGlass className="text-base-content/50 h-4 w-4" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search projects…"
+              aria-label="Search projects"
+              className="grow"
+            />
+          </label>
+          <ViewToggle value={view} onChange={changeView} />
+        </div>
         <FilterTabs value={section} counts={counts} onChange={setSection} />
       </div>
 
@@ -107,12 +112,30 @@ export const ProjectsView: FC = () => {
           if (projects.length === 0) return null;
           return (
             <section key={s} className="py-8 first:pt-0">
-              <SectionHeading title={s} count={projects.length} />
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                {projects.map((project) => (
-                  <ProjectCard key={project.slug} project={project} />
-                ))}
-              </div>
+              <SectionHeading
+                title={s}
+                count={projects.length}
+                icon={SECTION_ICONS[s]}
+              />
+              {view === 'gallery' ? (
+                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                  {projects.map((project) => (
+                    <ProjectCard key={project.slug} project={project} />
+                  ))}
+                </div>
+              ) : view === 'list' ? (
+                <div className="flex flex-col gap-4">
+                  {projects.map((project) => (
+                    <ProjectListItem key={project.slug} project={project} />
+                  ))}
+                </div>
+              ) : (
+                <div className="flex flex-col">
+                  {projects.map((project) => (
+                    <ProjectMinimalItem key={project.slug} project={project} />
+                  ))}
+                </div>
+              )}
             </section>
           );
         })

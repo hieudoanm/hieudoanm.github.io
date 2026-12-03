@@ -207,7 +207,7 @@ export const PROJECTS: Project[] = [
   // Showcase
   {
     slug: 'brain.three.js',
-    title: 'Brain.Three.js',
+    title: 'Brain in Three.js',
     emoji: '🧠',
     description:
       'Interactive 3D brain visualizations — a GLB mesh exploded into ~10k GPU-instanced particles with custom GLSL shaders.',
