@@ -2,6 +2,15 @@ import type { FC } from 'react';
 import { PiFolderOpen, PiGithubLogo, PiGlobe } from 'react-icons/pi';
 import type { Project } from './data';
 
+const repoName = (url: string): string =>
+  url.split('/').filter(Boolean).pop() ?? '';
+
+const ciBadge = (repo: string): string =>
+  `https://github.com/hieudoanm/${repoName(repo)}/actions/workflows/ci.yaml/badge.svg?branch=master&event=push&style=flat`;
+
+const ciRuns = (repo: string): string =>
+  `https://github.com/hieudoanm/${repoName(repo)}/actions?query=branch%3Amaster`;
+
 const cardClass =
   'border-base-content/15 bg-base-200/40 hover:border-primary/50 group flex flex-col overflow-hidden rounded-2xl border transition-colors';
 
@@ -40,6 +49,22 @@ export const ProjectCard: FC<{ project: Project }> = ({ project }) => (
           className="text-base-content/70 hover:text-primary">
           <PiGithubLogo className="mr-1 inline h-3.5 w-3.5" />
           Source
+        </a>
+        <a
+          href={ciRuns(project.repo)}
+          target="_blank"
+          rel="noreferrer"
+          className="ml-auto"
+          aria-label={`${project.title} CI status on master`}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={ciBadge(project.repo)}
+            alt="CI status on master"
+            width={120}
+            height={20}
+            loading="lazy"
+            className="h-5 w-auto"
+          />
         </a>
       </div>
     </div>
