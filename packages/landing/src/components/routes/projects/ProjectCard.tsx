@@ -31,7 +31,7 @@ const licenseBadge = (repo: string): string =>
   `https://img.shields.io/github/license/hieudoanm/${repoName(repo)}?style=flat`;
 
 const cardClass =
-  'border-base-content/15 bg-base-200/40 hover:border-primary/50 group flex overflow-hidden rounded-2xl border transition-colors';
+  'border-base-content/15 bg-base-200/40 hover:shadow-base-content/30 group flex overflow-hidden rounded-2xl border shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-2xl';
 
 const MetaBadges: FC<{ project: Project }> = ({ project }) => (
   <div className="-mt-1 flex w-fit items-center gap-2">

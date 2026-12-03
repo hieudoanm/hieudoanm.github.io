@@ -1,13 +1,19 @@
 'use client';
 
 import type { FC } from 'react';
-import { PiFolderOpen, PiList, PiSquaresFour, PiTextT } from 'react-icons/pi';
+import {
+  PiFolderOpen,
+  PiHexagon,
+  PiList,
+  PiSquaresFour,
+  PiTextT,
+} from 'react-icons/pi';
 import type { ProjectSection } from './data';
 import { PROJECT_SECTIONS } from './data';
 import { SECTION_ICONS } from './ProjectCard';
 
 export type SectionFilter = 'All' | ProjectSection;
-export type ViewMode = 'minimal' | 'list' | 'gallery';
+export type ViewMode = 'minimal' | 'list' | 'gallery' | 'hex';
 
 export const FILTERS: SectionFilter[] = ['All', ...PROJECT_SECTIONS];
 
@@ -25,7 +31,7 @@ export const FilterTabs: FC<{
           type="button"
           role="tab"
           aria-selected={value === filter}
-          className={`tab ${value === filter ? 'tab-active' : ''}`}
+          className={`tab gap-1.5 ${value === filter ? 'tab-active' : ''}`}
           onClick={() => onChange(filter)}>
           <Icon className="h-3.5 w-3.5" />
           {filter} ({counts[filter]})
@@ -48,6 +54,7 @@ export const ViewToggle: FC<{
         { mode: 'minimal', label: 'Minimal view', Icon: PiTextT },
         { mode: 'list', label: 'List view', Icon: PiList },
         { mode: 'gallery', label: 'Gallery view', Icon: PiSquaresFour },
+        { mode: 'hex', label: 'Hexagon view', Icon: PiHexagon },
       ] as const
     ).map(({ mode, label, Icon }) => (
       <button

@@ -4,6 +4,7 @@ import type { FC } from 'react';
 import { useEffect, useMemo, useState } from 'react';
 import { PiMagnifyingGlass } from 'react-icons/pi';
 import { PROJECTS, PROJECT_SECTIONS } from './data';
+import { ProjectHexGrid } from './HexGrid';
 import {
   FilterTabs,
   ViewToggle,
@@ -30,7 +31,12 @@ export const ProjectsView: FC = () => {
 
   useEffect(() => {
     const saved = localStorage.getItem(VIEW_KEY);
-    if (saved === 'minimal' || saved === 'list' || saved === 'gallery')
+    if (
+      saved === 'minimal' ||
+      saved === 'list' ||
+      saved === 'gallery' ||
+      saved === 'hex'
+    )
       setView(saved);
   }, []);
 
@@ -99,13 +105,17 @@ export const ProjectsView: FC = () => {
           </label>
           <ViewToggle value={view} onChange={changeView} />
         </div>
-        <FilterTabs value={section} counts={counts} onChange={setSection} />
+        {view !== 'hex' && (
+          <FilterTabs value={section} counts={counts} onChange={setSection} />
+        )}
       </div>
 
       {filtered.length === 0 ? (
         <p className="text-base-content/60 py-16 text-center text-sm">
           No projects match “{query}”.
         </p>
+      ) : view === 'hex' ? (
+        <ProjectHexGrid projects={filtered} />
       ) : (
         visibleSections.map((s) => {
           const projects = filtered.filter((p) => p.section === s);
