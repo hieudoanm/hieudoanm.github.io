@@ -9,10 +9,10 @@ export const ProjectCard: FC<{ project: Project }> = ({ project }) => (
   <article className={cardClass}>
     {/* eslint-disable-next-line @next/next/no-img-element */}
     <img
-      src={`/projects/${project.slug}.png`}
+      src={`/projects/${project.slug}/desktop.png`}
       alt={`${project.title} screenshot`}
       width={1280}
-      height={640}
+      height={720}
       loading="lazy"
       className="aspect-[2/1] w-full object-cover object-top"
     />

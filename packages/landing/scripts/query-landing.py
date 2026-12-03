@@ -7,6 +7,7 @@ geckodriver's W3C WebDriver REST API with stdlib only — no Selenium.
 Usage:
     python3 scripts/query-landing.py https://example.com -o shot.png
     python3 scripts/query-landing.py --projects          # all portfolio sites -> public/projects/
+                                                          #   public/projects/{slug}/{desktop,mobile}.png
 """
 
 from __future__ import annotations
@@ -29,8 +30,16 @@ from pathlib import Path
 PACKAGE_DIR = Path(__file__).resolve().parent.parent
 PROJECTS_DATA = PACKAGE_DIR / "src/components/routes/projects/data.ts"
 PROJECTS_OUT = PACKAGE_DIR / "public/projects"
+SNAP_PLAYWRIGHT = Path(__file__).resolve().parent / "snap-playwright.mjs"
 
 GECKODRIVER_URL = os.environ.get("GECKODRIVER_URL", "http://127.0.0.1:9515")
+
+# --projects captures each site at both aspect ratios into
+# public/projects/{slug}/{desktop,mobile}.png
+PROJECT_VIEWPORTS = {
+    "desktop": (1280, 720),
+    "mobile": (405, 720),
+}
 
 FIREFOX_CANDIDATES = [
     "/Applications/Firefox Developer Edition.app/Contents/MacOS/firefox",
@@ -233,6 +242,44 @@ def parse_projects() -> list[tuple[str, str]]:
     return pairs
 
 
+def playwright_available() -> bool:
+    """True when node + @playwright/test + a chromium build are usable."""
+    return (
+        shutil.which("node") is not None
+        and (PACKAGE_DIR / "node_modules/@playwright/test").exists()
+    )
+
+
+def run_playwright(targets: list[tuple[str, str]], settle_ms: int,
+                   timeout_s: float) -> int:
+    """Batch-capture via scripts/snap-playwright.mjs; returns failure count."""
+    spec = {
+        "outDir": str(PROJECTS_OUT),
+        "settle": settle_ms,
+        "timeoutMs": int(timeout_s * 1000),
+        "viewports": {k: list(v) for k, v in PROJECT_VIEWPORTS.items()},
+        "jobs": [{"slug": name, "url": url} for name, url in targets],
+    }
+    proc = subprocess.Popen(
+        ["node", str(SNAP_PLAYWRIGHT)],
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        cwd=PACKAGE_DIR,
+    )
+    assert proc.stdin and proc.stdout
+    proc.stdin.write(json.dumps(spec))
+    proc.stdin.close()
+    failures = 0
+    for line in proc.stdout:
+        print(line, end="", flush=True)
+        if line.startswith("  FAIL"):
+            failures += 1
+    proc.wait()
+    return failures
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Capture website screenshots with headless Firefox (geckodriver)."
@@ -249,6 +296,10 @@ def main() -> int:
                         help="Capture the full scrollable page height")
     parser.add_argument("--projects", action="store_true",
                         help="Capture every portfolio project site into public/projects/")
+    parser.add_argument("--engine", choices=["auto", "gecko", "playwright"],
+                        default="auto",
+                        help="Capture engine for --projects (default: auto = playwright "
+                             "when available — it honours narrow viewports Firefox can't)")
     parser.add_argument("--geckodriver", default=GECKODRIVER_URL,
                         help="geckodriver address (env: GECKODRIVER_URL)")
     parser.add_argument("--firefox-binary",
@@ -257,6 +308,30 @@ def main() -> int:
 
     if not args.url and not args.projects:
         parser.error("a URL is required (or use --projects)")
+
+    # --projects prefers Playwright/Chromium: geckodriver cannot size a
+    # Firefox window below ~500px, so the 9:16 mobile viewport needs it.
+    use_playwright = (
+        args.projects
+        and args.engine != "gecko"
+        and (args.engine == "playwright" or playwright_available())
+    )
+    if args.engine == "playwright" and args.projects and not playwright_available():
+        print("error: --engine playwright needs node + @playwright/test "
+              "in packages/landing", file=sys.stderr)
+        return 1
+
+    if args.projects and use_playwright:
+        targets = parse_projects()
+        PROJECTS_OUT.mkdir(parents=True, exist_ok=True)
+        print(f"capturing {len(targets)} projects x "
+              f"{len(PROJECT_VIEWPORTS)} viewports -> {PROJECTS_OUT} "
+              "(playwright)", flush=True)
+        failures = run_playwright(targets, args.settle, args.timeout)
+        if failures:
+            print(f"{failures} capture(s) failed", file=sys.stderr)
+            return 1
+        return 0
 
     binary = find_firefox(args.firefox_binary)
     if not binary:
@@ -276,31 +351,47 @@ def main() -> int:
     if args.projects:
         targets = parse_projects()
         PROJECTS_OUT.mkdir(parents=True, exist_ok=True)
-        print(f"capturing {len(targets)} projects -> {PROJECTS_OUT}", flush=True)
+        print(f"capturing {len(targets)} projects -> {PROJECTS_OUT} "
+              "(geckodriver)", flush=True)
     else:
-        output = Path(args.output) if args.output else default_out
-        targets = [(output.stem, args.url)]
-        # single-shot mode writes to the resolved output path below
+        pass  # single-shot mode captures args.url below
 
     failures = 0
-    session: Session | None = None
-    try:
-        session = Session.create(args.geckodriver, args.width, args.height, binary)
-        fit_viewport(session, args.width, args.height)
 
-        for name, url in targets:
-            output = (PROJECTS_OUT / f"{name}.png") if args.projects else (
-                Path(args.output) if args.output else default_out
-            )
+    if args.projects:
+        for label, (width, height) in PROJECT_VIEWPORTS.items():
+            session: Session | None = None
             try:
-                navigate(session, url, args.timeout, args.settle)
-                capture(session, output, args.width, args.height, args.full_page)
-                print(f"  ok {output}", flush=True)
-            except (WebDriverError, OSError) as e:
-                failures += 1
-                print(f"  FAIL {url}: {e}", file=sys.stderr, flush=True)
-    finally:
-        if session:
+                session = Session.create(
+                    args.geckodriver, width, height, binary
+                )
+                fit_viewport(session, width, height)
+                for name, url in targets:
+                    out_dir = PROJECTS_OUT / name
+                    out_dir.mkdir(parents=True, exist_ok=True)
+                    output = out_dir / f"{label}.png"
+                    try:
+                        navigate(session, url, args.timeout, args.settle)
+                        capture(session, output, width, height, args.full_page)
+                        print(f"  ok {output}", flush=True)
+                    except (WebDriverError, OSError) as e:
+                        failures += 1
+                        print(f"  FAIL {url}: {e}", file=sys.stderr, flush=True)
+            finally:
+                if session:
+                    session.quit()
+    else:
+        output = Path(args.output) if args.output else default_out
+        session = Session.create(args.geckodriver, args.width, args.height, binary)
+        try:
+            fit_viewport(session, args.width, args.height)
+            navigate(session, args.url or "", args.timeout, args.settle)
+            capture(session, output, args.width, args.height, args.full_page)
+            print(f"  ok {output}", flush=True)
+        except (WebDriverError, OSError) as e:
+            failures += 1
+            print(f"  FAIL {args.url}: {e}", file=sys.stderr, flush=True)
+        finally:
             session.quit()
 
     if failures:
