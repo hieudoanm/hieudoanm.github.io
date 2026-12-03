@@ -317,6 +317,16 @@ export const PROJECTS: Project[] = [
     section: 'Companion Apps',
   },
   {
+    slug: 'spotify.wrapped',
+    title: 'Spotify Wrapped',
+    emoji: '🎧',
+    description:
+      'Privacy-first Spotify Wrapped: analyze your own data export in the browser or via a Rust CLI — top artists, streaks, and listening personality, zero uploads.',
+    url: 'https://hieudoanm.github.io/spotify.wrapped/',
+    repo: 'https://github.com/hieudoanm/spotify.wrapped',
+    section: 'Companion Apps',
+  },
+  {
     slug: 'youtube.com',
     title: 'YouTube',
     emoji: '▶️',
