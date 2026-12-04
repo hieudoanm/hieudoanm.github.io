@@ -48,6 +48,8 @@ APPS = [
     "omni",
     "open.deck",
     "resume",
+    "signers",
+    "svg.maps",
     "tracers",
     "transcribers",
     "vectors",
