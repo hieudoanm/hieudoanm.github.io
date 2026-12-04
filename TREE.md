@@ -25,8 +25,8 @@
 │   ├── [10-implementation-plan.md](./docs/10-implementation-plan.md)
 │   ├── [11-deployment.md](./docs/11-deployment.md)
 │   ├── [12-operations.md](./docs/12-operations.md)
-│   ├── [architecture.md](./docs/architecture.md)
-│   ├── [operations.md](./docs/operations.md)
+│   ├── [04-architecture.md](./docs/04-architecture.md)
+│   ├── [12-operations.md](./docs/12-operations.md)
 │   └── [README.md](./docs/README.md)
 ├── examples/
 │   ├── ci/
