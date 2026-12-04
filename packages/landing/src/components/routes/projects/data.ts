@@ -44,6 +44,16 @@ export const PROJECTS: Project[] = [
     section: 'Data Science',
   },
   {
+    slug: 'signers',
+    title: 'Signers',
+    emoji: '🤟',
+    description:
+      'American Sign Language alphabet recogniser — MediaPipe hand landmarks to a shared Python+Rust dataset contract, classifier training, ONNX export, and realtime webcam inference.',
+    url: 'https://hieudoanm.github.io/signers/',
+    repo: 'https://github.com/hieudoanm/signers',
+    section: 'Data Science',
+  },
+  {
     slug: 'soccers',
     title: 'Soccers',
     emoji: '⚽',
@@ -253,6 +263,16 @@ export const PROJECTS: Project[] = [
       'WordsAPI → linked markdown knowledge base and an interactive word-relationship graph published on GitHub Pages.',
     url: 'https://hieudoanm.github.io/macron/',
     repo: 'https://github.com/hieudoanm/macron',
+    section: 'Showcase',
+  },
+  {
+    slug: 'svg.maps',
+    title: 'SVG Maps',
+    emoji: '🗺️',
+    description:
+      'A collection of country and world maps as clean, resolution-independent SVGs — plus a static gallery site to browse, preview, and download them.',
+    url: 'https://hieudoanm.github.io/svg.maps/',
+    repo: 'https://github.com/hieudoanm/svg.maps',
     section: 'Showcase',
   },
   {
