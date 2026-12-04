@@ -36,7 +36,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'neuro.imagers',
     title: 'NeuroImager',
-    emoji: '🧠',
+    emoji: '🩻',
     description:
       'Local-first desktop workspace for EEG, MEG, and MRI research data — Tauri + React frontend over Rust crates.',
     url: 'https://hieudoanm.github.io/neuro.imagers/',
@@ -46,7 +46,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'signers',
     title: 'Signers',
-    emoji: '🤟',
+    emoji: '✋',
     description:
       'American Sign Language alphabet recogniser — MediaPipe hand landmarks to a shared Python+Rust dataset contract, classifier training, ONNX export, and realtime webcam inference.',
     url: 'https://hieudoanm.github.io/signers/',
@@ -67,7 +67,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'api',
     title: 'API',
-    emoji: '📮',
+    emoji: '🔌',
     description:
       'Convert OpenAPI 3.x specs into ready-to-import collections for Postman, Bruno, Insomnia, and 7 more clients — one Rust CLI, MCP server, and in-browser WASM.',
     url: 'https://hieudoanm.github.io/api/',
@@ -77,7 +77,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'backers',
     title: 'Backers',
-    emoji: '🔥',
+    emoji: '🗄️',
     description:
       'Back-end as a Service: auth, database, files, realtime, webhooks, cron, secrets and MCP in one Rust binary on SQLite.',
     url: 'https://hieudoanm.github.io/backers/',
@@ -228,7 +228,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'design.system.design',
     title: 'Design (System) Design',
-    emoji: '🎨',
+    emoji: '🧩',
     description:
       'A design system monorepo for building consistent, accessible UI components and documentation.',
     url: 'https://hieudoanm.github.io/design.system.design/',
@@ -238,7 +238,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'disco',
     title: 'Disco',
-    emoji: '🦜',
+    emoji: '🦉',
     description:
       'Duolingo-style language learning: vocabulary, dictionary, sign-language recognition, and an ear-training music game — Next.js + Tauri.',
     url: 'https://hieudoanm.github.io/disco/',
@@ -289,7 +289,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'chess.com',
     title: 'Chess.com',
-    emoji: '♟️',
+    emoji: '📈',
     description:
       'Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked — a browser extension that unlocks Chess.com premium features via Lichess.',
     url: 'https://hieudoanm.github.io/chess.com/',
