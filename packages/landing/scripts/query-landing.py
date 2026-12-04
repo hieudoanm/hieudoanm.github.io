@@ -236,10 +236,10 @@ def capture(session: Session, output: Path, width: int, height: int,
 
 
 def parse_projects() -> list[tuple[str, str]]:
-    """Extract (slug, url) pairs from the projects data file."""
+    """Extract (slug, url) pairs from the projects data file, sorted alphabetically by slug."""
     text = PROJECTS_DATA.read_text()
     pairs = re.findall(r"slug: '([^']+)'[\s\S]*?url: '([^']+)'", text)
-    return pairs
+    return sorted(pairs, key=lambda item: item[0])
 
 
 def playwright_available() -> bool:

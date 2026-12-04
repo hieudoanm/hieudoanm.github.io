@@ -214,6 +214,16 @@ export const PROJECTS: Project[] = [
     repo: 'https://github.com/hieudoanm/vectors',
     section: 'Applications',
   },
+  {
+    slug: 'tablebase',
+    title: 'Tablebase',
+    emoji: '📊',
+    description:
+      'High-performance CSV and TSV viewer/editor CLI and workspace tool in Rust with SQLite backend integration.',
+    url: 'https://hieudoanm.github.io/tablebase/',
+    repo: 'https://github.com/hieudoanm/tablebase',
+    section: 'Applications',
+  },
   // Showcase
   {
     slug: 'brain.three.js',
