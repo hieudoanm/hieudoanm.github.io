@@ -8,27 +8,24 @@ Delivery roadmap
 > [`AGENTS.md`](../AGENTS.md) and the `.agents/`/`.skills/` trees — where they
 > disagree with the numbered documents on implementation detail, the numbered
 > documents govern.
->
-> [`landing/`](landing/README.md) holds the parallel product-spec set for
-> `packages/landing` itself (same `00`–`12` structure).
 
 ## Normative documents
 
-| #   | Document                                                 | Governs                                              |
-| --- | -------------------------------------------------------- | ---------------------------------------------------- |
-| 00  | [`00-overview.md`](00-overview.md)                       | Product vision and scope                             |
-| 01  | [`01-requirements.md`](01-requirements.md)               | Functional/non-functional requirements               |
-| 02  | [`02-features.md`](02-features.md)                       | User-visible behaviour                               |
-| 03  | [`03-user-stories.md`](03-user-stories.md)               | User goals and acceptance scenarios                  |
-| 04  | [`04-architecture.md`](04-architecture.md)               | Workspace layout, app/module boundaries, build graph |
-| 05  | [`05-data-model.md`](05-data-model.md)                   | App/module/data-packages model                       |
-| 06  | [`06-api-specification.md`](06-api-specification.md)     | Workspace commands, release naming contract          |
-| 07  | [`07-ui-ux-design.md`](07-ui-ux-design.md)               | App UI conventions, agent-facing docs                |
-| 08  | [`08-tech-stack.md`](08-tech-stack.md)                   | Allowed technologies and dependency policy           |
-| 09  | [`09-testing-strategy.md`](09-testing-strategy.md)       | Test layers, fixtures, acceptance criteria           |
-| 10  | [`10-implementation-plan.md`](10-implementation-plan.md) | Phased delivery plan                                 |
-| 11  | [`11-deployment.md`](11-deployment.md)                   | CI, GitHub Pages, releases                           |
-| 12  | [`12-operations.md`](12-operations.md)                   | Operations: monitoring, security, rollback           |
+| #   | Document                                                 | Governs                                          |
+| --- | -------------------------------------------------------- | ------------------------------------------------ |
+| 00  | [`00-overview.md`](00-overview.md)                       | Product vision and scope                         |
+| 01  | [`01-requirements.md`](01-requirements.md)               | Functional/non-functional requirements           |
+| 02  | [`02-features.md`](02-features.md)                       | User-visible behaviour                           |
+| 03  | [`03-user-stories.md`](03-user-stories.md)               | User goals and acceptance scenarios              |
+| 04  | [`04-architecture.md`](04-architecture.md)               | Workspace layout, landing internals, build graph |
+| 05  | [`05-data-model.md`](05-data-model.md)                   | App/module/data-packages model                   |
+| 06  | [`06-api-specification.md`](06-api-specification.md)     | Workspace commands, release naming contract      |
+| 07  | [`07-ui-ux-design.md`](07-ui-ux-design.md)               | App UI conventions, agent-facing docs            |
+| 08  | [`08-tech-stack.md`](08-tech-stack.md)                   | Allowed technologies and dependency policy       |
+| 09  | [`09-testing-strategy.md`](09-testing-strategy.md)       | Test layers, fixtures, acceptance criteria       |
+| 10  | [`10-implementation-plan.md`](10-implementation-plan.md) | Phased delivery plan                             |
+| 11  | [`11-deployment.md`](11-deployment.md)                   | CI, GitHub Pages, releases                       |
+| 12  | [`12-operations.md`](12-operations.md)                   | Operations: monitoring, security, rollback       |
 
 ---
 
