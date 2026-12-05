@@ -241,14 +241,14 @@
     "app": "companion.claude.ai",
     "platform": "Other",
     "label": "claude-usage-safari.zip",
-    "size": 64374,
+    "size": 64404,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-safari.zip"
   },
   {
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v2.crx",
-    "size": 43108,
+    "size": 43109,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v2.crx"
   },
   {
@@ -269,21 +269,21 @@
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v3.crx",
-    "size": 43109,
+    "size": 43115,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v3.crx"
   },
   {
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v3.xpi",
-    "size": 41804,
+    "size": 41808,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v3.xpi"
   },
   {
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v3.zip",
-    "size": 42206,
+    "size": 42210,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v3.zip"
   },
   {
@@ -318,112 +318,224 @@
     "app": "companion.github.com",
     "platform": "Other",
     "label": "github-companion-safari.zip",
-    "size": 63085,
+    "size": 63119,
     "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-safari.zip"
   },
   {
     "app": "companion.github.com",
     "platform": "Browser",
     "label": "github-companion-v2.crx",
-    "size": 41244,
+    "size": 41281,
     "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v2.crx"
   },
   {
     "app": "companion.github.com",
     "platform": "Browser",
     "label": "github-companion-v2.xpi",
-    "size": 40011,
+    "size": 40045,
     "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v2.xpi"
   },
   {
     "app": "companion.github.com",
     "platform": "Browser",
     "label": "github-companion-v2.zip",
-    "size": 40437,
+    "size": 40471,
     "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v2.zip"
   },
   {
     "app": "companion.github.com",
     "platform": "Browser",
     "label": "github-companion-v3.crx",
-    "size": 41239,
+    "size": 41276,
     "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v3.crx"
   },
   {
     "app": "companion.github.com",
     "platform": "Browser",
     "label": "github-companion-v3.xpi",
-    "size": 40005,
+    "size": 40040,
     "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v3.xpi"
   },
   {
     "app": "companion.github.com",
     "platform": "Browser",
     "label": "github-companion-v3.zip",
-    "size": 40431,
+    "size": 40466,
     "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v3.zip"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-barcode.prg",
+    "size": 93068,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-barcode.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-binary.prg",
+    "size": 95868,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-binary.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-chronograph.prg",
+    "size": 93532,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-chronograph.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-compass.prg",
+    "size": 93372,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-compass.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-dotmatrix.prg",
+    "size": 96092,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-dotmatrix.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-ecg.prg",
+    "size": 93500,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-ecg.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-hands.prg",
+    "size": 93420,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-hands.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-maximalism.prg",
+    "size": 93868,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-maximalism.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-minimalism.prg",
+    "size": 93388,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-minimalism.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-moon.prg",
+    "size": 93516,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-moon.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-pie.prg",
+    "size": 93452,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-pie.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-rings.prg",
+    "size": 93740,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-rings.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-roman.prg",
+    "size": 93132,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-roman.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-spiral.prg",
+    "size": 92956,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-spiral.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-split.prg",
+    "size": 93660,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-split.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "fr55-timezones.prg",
+    "size": 93372,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-timezones.prg"
   },
   {
     "app": "companion.hacker.news",
     "platform": "Other",
     "label": "extension-browser-hacker-news-safari.zip",
-    "size": 30771,
+    "size": 30792,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-safari.zip"
   },
   {
     "app": "companion.hacker.news",
     "platform": "Browser",
     "label": "extension-browser-hacker-news-v2.xpi",
-    "size": 8050,
+    "size": 8056,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v2.xpi"
   },
   {
     "app": "companion.hacker.news",
     "platform": "Browser",
     "label": "extension-browser-hacker-news-v2.zip",
-    "size": 8399,
+    "size": 8405,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v2.zip"
   },
   {
     "app": "companion.hacker.news",
     "platform": "Browser",
     "label": "extension-browser-hacker-news-v3.crx",
-    "size": 8610,
+    "size": 8616,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v3.crx"
   },
   {
     "app": "companion.hacker.news",
     "platform": "Browser",
     "label": "extension-browser-hacker-news-v3.xpi",
-    "size": 8050,
+    "size": 8056,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v3.xpi"
   },
   {
     "app": "companion.hacker.news",
     "platform": "Browser",
     "label": "extension-browser-hacker-news-v3.zip",
-    "size": 8399,
+    "size": 8405,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v3.zip"
   },
   {
     "app": "companion.hacker.news",
     "platform": "Android",
     "label": "hacker-news-android.apk",
-    "size": 125691099,
+    "size": 125699551,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/hacker-news-android.apk"
   },
   {
     "app": "companion.hacker.news",
     "platform": "iOS",
     "label": "hacker-news-ios.zip",
-    "size": 16780439,
+    "size": 16787543,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/hacker-news-ios.zip"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Other",
     "label": "instagram-downloader-safari.zip",
-    "size": 124458,
+    "size": 124461,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-safari.zip"
   },
   {
@@ -437,14 +549,14 @@
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v2.xpi",
-    "size": 98757,
+    "size": 98756,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.xpi"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v2.zip",
-    "size": 99540,
+    "size": 99539,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.zip"
   },
   {
@@ -458,14 +570,14 @@
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v3.xpi",
-    "size": 98769,
+    "size": 98768,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.xpi"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v3.zip",
-    "size": 99552,
+    "size": 99551,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.zip"
   },
   {
@@ -500,7 +612,7 @@
     "app": "companion.youtube.com",
     "platform": "Other",
     "label": "youtube-companion-safari.zip",
-    "size": 67048,
+    "size": 67052,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-safari.zip"
   },
   {
@@ -514,14 +626,14 @@
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v2.xpi",
-    "size": 43950,
+    "size": 43949,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v2.xpi"
   },
   {
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v2.zip",
-    "size": 44291,
+    "size": 44290,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v2.zip"
   },
   {
@@ -535,14 +647,14 @@
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v3.xpi",
-    "size": 43958,
+    "size": 43956,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v3.xpi"
   },
   {
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v3.zip",
-    "size": 44299,
+    "size": 44297,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v3.zip"
   },
   {
@@ -628,118 +740,6 @@
     "label": "cli-fdr-x86_64-unknown-linux-gnu",
     "size": 2179640,
     "url": "https://github.com/hieudoanm/fdr/releases/latest/download/cli-fdr-x86_64-unknown-linux-gnu"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-barcode.prg",
-    "size": 93068,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-barcode.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-binary.prg",
-    "size": 95868,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-binary.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-chronograph.prg",
-    "size": 93532,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-chronograph.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-compass.prg",
-    "size": 93372,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-compass.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-dotmatrix.prg",
-    "size": 96092,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-dotmatrix.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-ecg.prg",
-    "size": 93500,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-ecg.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-hands.prg",
-    "size": 93420,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-hands.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-maximalism.prg",
-    "size": 93868,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-maximalism.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-minimalism.prg",
-    "size": 93388,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-minimalism.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-moon.prg",
-    "size": 93516,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-moon.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-pie.prg",
-    "size": 93452,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-pie.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-rings.prg",
-    "size": 93740,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-rings.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-roman.prg",
-    "size": 93132,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-roman.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-spiral.prg",
-    "size": 92956,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-spiral.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-split.prg",
-    "size": 93660,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-split.prg"
-  },
-  {
-    "app": "fr55",
-    "platform": "Other",
-    "label": "fr55-timezones.prg",
-    "size": 93372,
-    "url": "https://github.com/hieudoanm/fr55/releases/latest/download/fr55-timezones.prg"
   },
   {
     "app": "free.tokens",

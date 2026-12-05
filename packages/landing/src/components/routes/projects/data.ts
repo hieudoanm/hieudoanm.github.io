@@ -294,16 +294,6 @@ export const PROJECTS: Project[] = [
     section: 'Showcase',
   },
   {
-    slug: 'fr55',
-    title: 'Forerunner 55',
-    icon: PiWatch,
-    description:
-      'Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP).',
-    url: 'https://hieudoanm.github.io/fr55/',
-    repo: 'https://github.com/hieudoanm/fr55',
-    section: 'Showcase',
-  },
-  {
     slug: 'macron',
     title: 'Macron',
     icon: PiTextAa,
@@ -362,6 +352,16 @@ export const PROJECTS: Project[] = [
       'Browser extension that opens GitHub links in a new tab automatically — MV2 + MV3 builds.',
     url: 'https://hieudoanm.github.io/companion.github.com/',
     repo: 'https://github.com/hieudoanm/companion.github.com',
+    section: 'Companion Apps',
+  },
+  {
+    slug: 'companion.garmin.com',
+    title: 'Garmin',
+    icon: PiWatch,
+    description:
+      'Garmin watchfaces: 16 Connect IQ watchface apps for the Forerunner 55 (240×240 MIP), plus a gallery and docs site.',
+    url: 'https://hieudoanm.github.io/companion.garmin.com/',
+    repo: 'https://github.com/hieudoanm/companion.garmin.com',
     section: 'Companion Apps',
   },
   {
