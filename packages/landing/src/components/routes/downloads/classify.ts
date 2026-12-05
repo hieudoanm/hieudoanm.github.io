@@ -141,6 +141,31 @@ export const isExtension = (f: string): boolean =>
   f.includes('chrome') ||
   f.includes('firefox');
 
+export const isMobile = (f: string): boolean =>
+  f.startsWith('mobile-') ||
+  /\.(apk|aab|ipa)$/.test(f) ||
+  f.includes('android') ||
+  f.includes('ios');
+
+export const MOBILE_COLS: Column[] = [
+  {
+    label: 'Android',
+    test: (f) => f.includes('android') || /\.(apk|aab)$/.test(f),
+  },
+  {
+    label: 'iOS',
+    test: (f) => f.includes('ios') || f.endsWith('.ipa'),
+  },
+];
+
+export const mobileLabel = (url: string): string => {
+  const f = lower(url);
+  if (f.endsWith('.apk')) return 'APK';
+  if (f.endsWith('.aab')) return 'AAB';
+  if (f.endsWith('.ipa')) return 'IPA';
+  return f.includes('android') ? 'Android' : 'iOS';
+};
+
 export const isDesktop = (f: string): boolean =>
   !f.startsWith('cli-') &&
   !f.startsWith('server-') &&

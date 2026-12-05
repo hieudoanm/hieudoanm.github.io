@@ -1,10 +1,48 @@
+import type { IconType } from 'react-icons';
+import {
+  PiBank,
+  PiBowlFood,
+  PiBrain,
+  PiBrowser,
+  PiChartLineUp,
+  PiCrown,
+  PiDatabase,
+  PiDevices,
+  PiFileText,
+  PiGithubLogo,
+  PiHandWaving,
+  PiHeadphones,
+  PiImage,
+  PiInstagramLogo,
+  PiKey,
+  PiMagnifyingGlass,
+  PiMapTrifold,
+  PiMicrophone,
+  PiMusicNotes,
+  PiNewspaper,
+  PiPalette,
+  PiPlanet,
+  PiPlugs,
+  PiPuzzlePiece,
+  PiRobot,
+  PiSoccerBall,
+  PiTable,
+  PiTag,
+  PiTerminal,
+  PiTextAa,
+  PiToolbox,
+  PiTranslate,
+  PiWatch,
+  PiYoutubeLogo,
+} from 'react-icons/pi';
+
 export type ProjectSection =
   'Data Science' | 'Applications' | 'Showcase' | 'Companion Apps';
 
 export interface Project {
   slug: string;
   title: string;
-  emoji: string;
+  icon: IconType;
   description: string;
   url: string;
   repo: string;
@@ -16,7 +54,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'linguae',
     title: 'Linguae',
-    emoji: '🌐',
+    icon: PiTranslate,
     description:
       'Detect the language of text with a local character-level model — no cloud, no pretrained weights, no network calls.',
     url: 'https://hieudoanm.github.io/linguae/',
@@ -26,7 +64,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'mars',
     title: 'Mars',
-    emoji: '🪐',
+    icon: PiPlanet,
     description:
       'Interactive computing platform in Rust — executable notebooks, six language runtimes, and an ML studio that trains ONNX models.',
     url: 'https://hieudoanm.github.io/mars/',
@@ -36,7 +74,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'neuro.imagers',
     title: 'NeuroImager',
-    emoji: '🩻',
+    icon: PiBrain,
     description:
       'Local-first desktop workspace for EEG, MEG, and MRI research data — Tauri + React frontend over Rust crates.',
     url: 'https://hieudoanm.github.io/neuro.imagers/',
@@ -46,7 +84,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'signers',
     title: 'Signers',
-    emoji: '✋',
+    icon: PiHandWaving,
     description:
       'American Sign Language alphabet recogniser — MediaPipe hand landmarks to a shared Python+Rust dataset contract, classifier training, ONNX export, and realtime webcam inference.',
     url: 'https://hieudoanm.github.io/signers/',
@@ -56,7 +94,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'soccers',
     title: 'Soccers',
-    emoji: '⚽',
+    icon: PiSoccerBall,
     description:
       'Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts.',
     url: 'https://hieudoanm.github.io/soccers/',
@@ -67,7 +105,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'api',
     title: 'API',
-    emoji: '🔌',
+    icon: PiPlugs,
     description:
       'Convert OpenAPI 3.x specs into ready-to-import collections for Postman, Bruno, Insomnia, and 7 more clients — one Rust CLI, MCP server, and in-browser WASM.',
     url: 'https://hieudoanm.github.io/api/',
@@ -77,7 +115,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'backers',
     title: 'Backers',
-    emoji: '🗄️',
+    icon: PiDatabase,
     description:
       'Back-end as a Service: auth, database, files, realtime, webhooks, cron, secrets and MCP in one Rust binary on SQLite.',
     url: 'https://hieudoanm.github.io/backers/',
@@ -87,7 +125,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'browsers',
     title: 'Browsers',
-    emoji: '🕸️',
+    icon: PiBrowser,
     description:
       'A Servo-powered browser runtime as a library, CLI, and HTTP server — headless screenshots, scraping, and MCP tools from one Rust binary.',
     url: 'https://hieudoanm.github.io/browsers/',
@@ -97,7 +135,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'chess',
     title: 'Chess',
-    emoji: '♟️',
+    icon: PiCrown,
     description:
       'A UCI-compatible chess engine in Rust — alpha-beta search, incremental NNUE evaluation, and an MCP server for AI agents.',
     url: 'https://hieudoanm.github.io/chess/',
@@ -107,7 +145,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'colors',
     title: 'Colors',
-    emoji: '🎨',
+    icon: PiPalette,
     description:
       'Colour toolkit in Rust — convert any notation, generate palettes and schemes, check contrast — CLI plus 17 WASM-powered tools in the browser.',
     url: 'https://hieudoanm.github.io/colors/',
@@ -117,7 +155,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'fdr',
     title: 'Food & Drink',
-    emoji: '🍜',
+    icon: PiBowlFood,
     description:
       'A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldons weekly schedule.',
     url: 'https://hieudoanm.github.io/fdr/',
@@ -127,7 +165,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'free.tokens',
     title: 'Free Tokens',
-    emoji: '🔑',
+    icon: PiKey,
     description:
       'Local OpenAI-compatible proxy for free-tier LLM providers — aggregate free models behind one localhost /v1 endpoint with failover routing.',
     url: 'https://hieudoanm.github.io/free.tokens/',
@@ -137,7 +175,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'markers',
     title: 'Markers',
-    emoji: '🏷️',
+    icon: PiTag,
     description:
       'Markdown → static site generator plus a GROBID PDF→Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app — all in Rust.',
     url: 'https://hieudoanm.github.io/markers/',
@@ -147,7 +185,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'monkey',
     title: 'Monkey',
-    emoji: '🐒',
+    icon: PiTerminal,
     description:
       'The Rust-powered developer toolchain for Monkey C / Garmin Connect IQ — CLI, language server, MCP server, VS Code and Zed extensions, SDK build/run/test orchestration.',
     url: 'https://hieudoanm.github.io/monkey/',
@@ -157,7 +195,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'omni',
     title: 'Omni',
-    emoji: '🧰',
+    icon: PiToolbox,
     description:
       'Personal toolbox monorepo: a mini-apps store on the web, the omni CLI, and the hieudoanm agent harness — one Rust workspace, one pnpm workspace.',
     url: 'https://hieudoanm.github.io/omni/',
@@ -167,7 +205,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'open.deck',
     title: 'OpenDeck',
-    emoji: '🎴',
+    icon: PiDevices,
     description:
       'Turn an old phone into a Steam Deck-style remote desktop companion — Rust screen-capture server, Android/iOS clients, native desktop companions.',
     url: 'https://hieudoanm.github.io/open.deck/',
@@ -177,7 +215,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'resume',
     title: 'Resume',
-    emoji: '📄',
+    icon: PiFileText,
     description:
       'Rust CLI that renders YAML resumes to Markdown, HTML, and PDF — plus a browser resume editor on GitHub Pages.',
     url: 'https://hieudoanm.github.io/resume/',
@@ -187,7 +225,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'tracers',
     title: 'Tracers',
-    emoji: '🔍',
+    icon: PiMagnifyingGlass,
     description:
       'A high-performance, multi-language code intelligence and graph analysis tool.',
     url: 'https://hieudoanm.github.io/tracers/',
@@ -197,7 +235,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'transcribers',
     title: 'Transcribers',
-    emoji: '🎙️',
+    icon: PiMicrophone,
     description:
       'Extract transcripts from video and audio files locally with ffmpeg and whisper.cpp.',
     url: 'https://hieudoanm.github.io/transcribers/',
@@ -207,7 +245,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'vectors',
     title: 'Vectors',
-    emoji: '🖼️',
+    icon: PiImage,
     description:
       'Turn PNG and JPEG images into clean SVG paths — and rasterize SVG back to PNG at any size — entirely offline.',
     url: 'https://hieudoanm.github.io/vectors/',
@@ -217,7 +255,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'tablebase',
     title: 'Tablebase',
-    emoji: '📊',
+    icon: PiTable,
     description:
       'High-performance CSV and TSV viewer/editor CLI and workspace tool in Rust with SQLite backend integration.',
     url: 'https://hieudoanm.github.io/tablebase/',
@@ -228,7 +266,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'brain.three.js',
     title: 'Brain in Three.js',
-    emoji: '🧠',
+    icon: PiBrain,
     description:
       'Interactive 3D brain visualizations — a GLB mesh exploded into ~10k GPU-instanced particles with custom GLSL shaders.',
     url: 'https://hieudoanm.github.io/brain.three.js/',
@@ -238,7 +276,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'design.system.design',
     title: 'Design (System) Design',
-    emoji: '🧩',
+    icon: PiPuzzlePiece,
     description:
       'A design system monorepo for building consistent, accessible UI components and documentation.',
     url: 'https://hieudoanm.github.io/design.system.design/',
@@ -248,7 +286,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'disco',
     title: 'Disco',
-    emoji: '🦉',
+    icon: PiMusicNotes,
     description:
       'Duolingo-style language learning: vocabulary, dictionary, sign-language recognition, and an ear-training music game — Next.js + Tauri.',
     url: 'https://hieudoanm.github.io/disco/',
@@ -258,7 +296,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'fr55',
     title: 'Forerunner 55',
-    emoji: '⌚',
+    icon: PiWatch,
     description:
       'Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP).',
     url: 'https://hieudoanm.github.io/fr55/',
@@ -268,7 +306,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'macron',
     title: 'Macron',
-    emoji: '🔤',
+    icon: PiTextAa,
     description:
       'WordsAPI → linked markdown knowledge base and an interactive word-relationship graph published on GitHub Pages.',
     url: 'https://hieudoanm.github.io/macron/',
@@ -278,7 +316,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'svg.maps',
     title: 'SVG Maps',
-    emoji: '🗺️',
+    icon: PiMapTrifold,
     description:
       'A collection of country and world maps as clean, resolution-independent SVGs — plus a static gallery site to browse, preview, and download them.',
     url: 'https://hieudoanm.github.io/svg.maps/',
@@ -288,7 +326,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'neo.bank',
     title: 'NEO Bank',
-    emoji: '🏦',
+    icon: PiBank,
     description:
       'A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages.',
     url: 'https://hieudoanm.github.io/neo.bank/',
@@ -299,7 +337,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'chess.com',
     title: 'Chess.com',
-    emoji: '📈',
+    icon: PiChartLineUp,
     description:
       'Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked — a browser extension that unlocks Chess.com premium features via Lichess.',
     url: 'https://hieudoanm.github.io/chess.com/',
@@ -309,7 +347,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'claude.ai',
     title: 'Claude.ai',
-    emoji: '🤖',
+    icon: PiRobot,
     description:
       'Claude usage tracker: a browser extension showing 5-hour session and weekly plan limits on claude.ai.',
     url: 'https://hieudoanm.github.io/claude.ai/',
@@ -319,7 +357,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'github.com',
     title: 'GitHub Companion',
-    emoji: '🐙',
+    icon: PiGithubLogo,
     description:
       'Browser extension that opens GitHub links in a new tab automatically — MV2 + MV3 builds.',
     url: 'https://hieudoanm.github.io/github.com/',
@@ -329,7 +367,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'hacker.news',
     title: 'Hacker News',
-    emoji: '📰',
+    icon: PiNewspaper,
     description:
       'Hacker News companion: browser extension for login/reset pages, a top-posts site, and Tauri mobile apps.',
     url: 'https://hieudoanm.github.io/hacker.news/',
@@ -339,7 +377,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'instagram.com',
     title: 'Instagram',
-    emoji: '📸',
+    icon: PiInstagramLogo,
     description:
       'Instagram media downloader: a browser extension that saves post images, carousels, and videos in full resolution via the right-click menu.',
     url: 'https://hieudoanm.github.io/instagram.com/',
@@ -349,7 +387,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'spotify.wrapped',
     title: 'Spotify Wrapped',
-    emoji: '🎧',
+    icon: PiHeadphones,
     description:
       'Privacy-first Spotify Wrapped: analyze your own data export in the browser or via a Rust CLI — top artists, streaks, and listening personality, zero uploads.',
     url: 'https://hieudoanm.github.io/spotify.wrapped/',
@@ -359,7 +397,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'youtube.com',
     title: 'YouTube',
-    emoji: '▶️',
+    icon: PiYoutubeLogo,
     description:
       'YouTube companion: a browser extension that hides Shorts everywhere and adds watch-page quick actions (Not interested, Save to Watch Later).',
     url: 'https://hieudoanm.github.io/youtube.com/',

@@ -19,7 +19,10 @@ import {
   isCli,
   isDesktop,
   isExtension,
+  isMobile,
   isModel,
+  MOBILE_COLS,
+  mobileLabel,
   lower,
 } from './classify';
 import { MatrixTable, OtherTable } from './tables';
@@ -29,6 +32,7 @@ const DOWNLOADS = downloadsJson as DownloadLink[];
 interface Categorized {
   cli: DownloadLink[];
   desktop: DownloadLink[];
+  mobile: DownloadLink[];
   ext: DownloadLink[];
   browser: DownloadLink[];
   model: DownloadLink[];
@@ -45,6 +49,7 @@ const categorize = (list: DownloadLink[]): Categorized => {
     desktop: list.filter(
       (l) => !isCli(f(l)) && isDesktop(f(l)) && !isExtension(f(l))
     ),
+    mobile: list.filter((l) => isMobile(f(l))),
     ext: list.filter((l) => isExtension(f(l)) && !isBrowserExt(f(l))),
     browser: list.filter((l) => isBrowserExt(f(l))),
     model: list.filter((l) => isModel(f(l))),
@@ -54,6 +59,7 @@ const categorize = (list: DownloadLink[]): Categorized => {
     (l) =>
       !isCli(f(l)) &&
       !isDesktop(f(l)) &&
+      !isMobile(f(l)) &&
       !isExtension(f(l)) &&
       !isBrowserExt(f(l)) &&
       !isModel(f(l))
@@ -80,6 +86,7 @@ export const DownloadsView: FC = () => {
   const hasResults =
     c.cli.length +
       c.desktop.length +
+      c.mobile.length +
       c.ext.length +
       c.browser.length +
       c.model.length +
@@ -124,6 +131,12 @@ export const DownloadsView: FC = () => {
             links={c.desktop}
             cols={DESKTOP_COLS}
             labelFn={fileExt}
+          />
+          <MatrixTable
+            title="Mobile apps"
+            links={c.mobile}
+            cols={MOBILE_COLS}
+            labelFn={mobileLabel}
           />
           <MatrixTable
             title="Editor extensions"

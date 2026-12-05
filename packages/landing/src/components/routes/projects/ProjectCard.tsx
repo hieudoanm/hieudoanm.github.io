@@ -92,12 +92,15 @@ const ProjectLinks: FC<{ project: Project }> = ({ project }) => (
 const Title: FC<{ project: Project; className?: string }> = ({
   project,
   className = '',
-}) => (
-  <h3 className={`flex items-center gap-2 text-lg ${className}`}>
-    <span aria-hidden="true">{project.emoji}</span>
-    {project.title}
-  </h3>
-);
+}) => {
+  const Icon = project.icon;
+  return (
+    <h3 className={`flex items-center gap-2 text-lg ${className}`}>
+      <Icon aria-hidden="true" className="h-5 w-5 shrink-0" />
+      {project.title}
+    </h3>
+  );
+};
 
 export const ProjectCard: FC<{ project: Project }> = ({ project }) => (
   <article className={`${cardClass} flex-col`}>
@@ -145,23 +148,27 @@ export const ProjectListItem: FC<{ project: Project }> = ({ project }) => (
   </article>
 );
 
-export const ProjectMinimalItem: FC<{ project: Project }> = ({ project }) => (
-  <a
-    href={project.url}
-    target="_blank"
-    rel="noreferrer"
-    className="group flex items-baseline gap-3 py-1.5">
-    <span aria-hidden="true" className="text-base leading-none">
-      {project.emoji}
-    </span>
-    <span className="text-primary shrink-0 text-sm font-semibold group-hover:underline">
-      {project.title}
-    </span>
-    <span className="text-base-content/50 min-w-0 flex-1 truncate text-sm">
-      {project.description}
-    </span>
-  </a>
-);
+export const ProjectMinimalItem: FC<{ project: Project }> = ({ project }) => {
+  const Icon = project.icon;
+  return (
+    <a
+      href={project.url}
+      target="_blank"
+      rel="noreferrer"
+      className="group flex items-baseline gap-3 py-1.5">
+      <Icon
+        aria-hidden="true"
+        className="text-base-content/60 h-4 w-4 shrink-0 self-center"
+      />
+      <span className="text-primary shrink-0 text-sm font-semibold group-hover:underline">
+        {project.title}
+      </span>
+      <span className="text-base-content/50 min-w-0 flex-1 truncate text-sm">
+        {project.description}
+      </span>
+    </a>
+  );
+};
 
 export const SectionHeading: FC<{
   title: string;

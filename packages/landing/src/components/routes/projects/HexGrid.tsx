@@ -77,8 +77,22 @@ const cellContent = (
 ): ReactNode => {
   const { x, y } = toPixel(cell.q, cell.r);
   const highlighted = selected && !!cell.project;
+  const Icon = cell.project?.icon;
+  const iconSize = highlighted ? 1.1 : 0.95;
+  const zoom = highlighted ? 1.25 : 1;
+  const label =
+    cell.project && cell.project.title.length > 22
+      ? `${cell.project.title.slice(0, 21)}…`
+      : (cell.project?.title ?? '');
+  const labelWidth = label.length * 0.17;
   const hex = (
-    <>
+    <g
+      style={{
+        transform: `scale(${zoom})`,
+        transformBox: 'fill-box',
+        transformOrigin: 'center',
+        transition: 'transform 200ms ease-out',
+      }}>
       <polygon
         points={HEX_POINTS}
         className={
@@ -90,18 +104,37 @@ const cellContent = (
         }
         strokeWidth={highlighted ? 0.045 : 0.02}
       />
-      {cell.project && (
-        <text
-          y={0.08}
-          textAnchor="middle"
-          dominantBaseline="central"
-          fontSize={highlighted ? 0.82 : 0.62}
-          className={`transition select-none ${highlighted ? 'fill-primary' : ''}`}>
-          {cell.project.emoji}
+      {cell.project && Icon && (
+        <>
           <title>{cell.project.title}</title>
-        </text>
+          <Icon
+            x={-iconSize / 2}
+            y={-iconSize / 2}
+            size={iconSize}
+            className={`transition select-none ${highlighted ? 'fill-primary' : 'fill-base-content/50'}`}
+          />
+        </>
       )}
-    </>
+      {highlighted && cell.project && (
+        <>
+          <rect
+            x={-labelWidth / 2 - 0.3}
+            y={0.92}
+            width={labelWidth + 0.6}
+            height={0.44}
+            rx={0.1}
+            className="fill-primary"
+          />
+          <text
+            y={1.22}
+            textAnchor="middle"
+            className="fill-base-100 select-none"
+            style={{ fontSize: '0.3px' }}>
+            {label}
+          </text>
+        </>
+      )}
+    </g>
   );
   const transform = `translate(${x.toFixed(3)} ${y.toFixed(3)})`;
   return cell.project ? (
@@ -159,9 +192,12 @@ export const ProjectHexGrid: FC<{ projects: Project[] }> = ({ projects }) => {
       className="mx-auto block h-auto w-full max-w-3xl"
       role="list"
       aria-label="Projects hexagon grid">
-      {cells.map((cell) =>
-        cellContent(cell, sameCell(cell, selected), onSelect)
-      )}
+      {[...cells]
+        .sort(
+          (a, b) =>
+            Number(sameCell(a, selected)) - Number(sameCell(b, selected))
+        )
+        .map((cell) => cellContent(cell, sameCell(cell, selected), onSelect))}
     </svg>
   );
 };
