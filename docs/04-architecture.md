@@ -2,8 +2,8 @@
 
 - **pnpm workspace + Turborepo** — `packages/**` projects; turbo fans
   out `dev/build/test/lint/typecheck/format`; `test` is serialised.
-- **`packages/landing`** — the personal site (resume); static export
-  copied to repo-root `docs/` and deployed to GitHub Pages at `/`.
+- **`packages/landing`** — the personal site (resume + `/projects`); static
+  export deployed to GitHub Pages at `/`.
 - **`packages/modules`** — shared libraries (`css`, `frontend`, `lodash`)
   consumed via `workspace:*`.
 - **`examples/`** — standalone runnable configs referenced by skills.
@@ -19,7 +19,7 @@
 ```
 hieudoanm.github.io/
 ├── packages/
-│   ├── landing/    # personal site (resume) — Next.js static export
+│   ├── landing/    # personal site (resume + /projects) — Next.js static export
 │   └── modules/    # shared libs: css, frontend, lodash, …
 ├── examples/       # runnable docker/ci/nginx configs
 ├── .agents/        # personas + workflows + validate.py + TREE.md
@@ -37,6 +37,23 @@ pnpm install → turbo pipeline
 packages/landing → static export (out/) → Pages artifact → GitHub Pages (/)
 legacy releases → tagged artifacts (app-<platform>-<category>-<name>-latest)
 ```
+
+## packages/landing internals
+
+- **Next.js 16 App Router + static export** — `output: 'export'`,
+  `trailingSlash`, React Compiler; no server runtime.
+- **`src/app/`** — routes: `/` (resume), `/projects`, error/loading states,
+  `robots.txt`.
+- **`src/components/`** — atoms/molecules/organisms/layout/templates;
+  `routes/resume/` and `routes/projects/` hold the route-level views and
+  their compile-time data modules.
+- **`src/hooks/`** — `useSWRegister` only.
+- **`public/`** — icons, fonts, OG image, `manifest.json`, `sw.js`,
+  `projects/` screenshots.
+- **Rendering** — Server Components by default; `metadataBase` +
+  OG/Twitter cards point at the site root.
+- **Deploy** — `.github/workflows/ci.yaml` builds and uploads
+  `packages/landing/out` as the Pages artifact.
 
 ## Key decisions
 

@@ -8,6 +8,9 @@ Delivery roadmap
 > [`AGENTS.md`](../AGENTS.md) and the `.agents/`/`.skills/` trees — where they
 > disagree with the numbered documents on implementation detail, the numbered
 > documents govern.
+>
+> [`landing/`](landing/README.md) holds the parallel product-spec set for
+> `packages/landing` itself (same `00`–`12` structure).
 
 ## Normative documents
 

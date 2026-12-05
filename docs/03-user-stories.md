@@ -1,7 +1,12 @@
 # 03 — User Stories
 
-- **As a visitor**, I want `hieudoanm.github.io/` to show the resume and
-  portfolio. _Acceptance:_ the landing page loads and renders.
+- **As a visitor**, I want `hieudoanm.github.io/` to show the resume so I
+  can evaluate fit quickly. _Acceptance:_ sections render, PDF downloads.
+- **As a visitor**, I want `/projects` to list all projects with links so
+  I can explore the work. _Acceptance:_ cards show screenshot, desc, site
+  - repo links.
+- **As a recruiter**, I want a static, fast page with no tracking.
+  _Acceptance:_ static export, no analytics.
 - **As a user**, I want legacy release artifacts for my platform so I can
   install older desktop/mobile builds. _Acceptance:_ tagged releases carry
   the right assets per `app-<platform>-<category>-<name>-latest`.
