@@ -189,102 +189,361 @@
     "url": "https://github.com/hieudoanm/chess/releases/latest/download/desktop-chess-x86_64-unknown-linux-gnu.rpm"
   },
   {
-    "app": "chess.com",
+    "app": "companion.chess.com",
     "platform": "Other",
     "label": "chess-unlocked-safari.zip",
-    "size": 40668,
-    "url": "https://github.com/hieudoanm/chess.com/releases/latest/download/chess-unlocked-safari.zip"
+    "size": 40687,
+    "url": "https://github.com/hieudoanm/companion.chess.com/releases/latest/download/chess-unlocked-safari.zip"
   },
   {
-    "app": "chess.com",
+    "app": "companion.chess.com",
     "platform": "Browser",
     "label": "chess-unlocked-v2.crx",
     "size": 17999,
-    "url": "https://github.com/hieudoanm/chess.com/releases/latest/download/chess-unlocked-v2.crx"
+    "url": "https://github.com/hieudoanm/companion.chess.com/releases/latest/download/chess-unlocked-v2.crx"
   },
   {
-    "app": "chess.com",
+    "app": "companion.chess.com",
     "platform": "Browser",
     "label": "chess-unlocked-v2.xpi",
     "size": 17128,
-    "url": "https://github.com/hieudoanm/chess.com/releases/latest/download/chess-unlocked-v2.xpi"
+    "url": "https://github.com/hieudoanm/companion.chess.com/releases/latest/download/chess-unlocked-v2.xpi"
   },
   {
-    "app": "chess.com",
+    "app": "companion.chess.com",
     "platform": "Browser",
     "label": "chess-unlocked-v2.zip",
     "size": 17888,
-    "url": "https://github.com/hieudoanm/chess.com/releases/latest/download/chess-unlocked-v2.zip"
+    "url": "https://github.com/hieudoanm/companion.chess.com/releases/latest/download/chess-unlocked-v2.zip"
   },
   {
-    "app": "chess.com",
+    "app": "companion.chess.com",
     "platform": "Browser",
     "label": "chess-unlocked-v3.crx",
     "size": 17927,
-    "url": "https://github.com/hieudoanm/chess.com/releases/latest/download/chess-unlocked-v3.crx"
+    "url": "https://github.com/hieudoanm/companion.chess.com/releases/latest/download/chess-unlocked-v3.crx"
   },
   {
-    "app": "chess.com",
+    "app": "companion.chess.com",
     "platform": "Browser",
     "label": "chess-unlocked-v3.xpi",
     "size": 17055,
-    "url": "https://github.com/hieudoanm/chess.com/releases/latest/download/chess-unlocked-v3.xpi"
+    "url": "https://github.com/hieudoanm/companion.chess.com/releases/latest/download/chess-unlocked-v3.xpi"
   },
   {
-    "app": "chess.com",
+    "app": "companion.chess.com",
     "platform": "Browser",
     "label": "chess-unlocked-v3.zip",
     "size": 17815,
-    "url": "https://github.com/hieudoanm/chess.com/releases/latest/download/chess-unlocked-v3.zip"
+    "url": "https://github.com/hieudoanm/companion.chess.com/releases/latest/download/chess-unlocked-v3.zip"
   },
   {
-    "app": "claude.ai",
+    "app": "companion.claude.ai",
     "platform": "Other",
     "label": "claude-usage-safari.zip",
     "size": 64374,
-    "url": "https://github.com/hieudoanm/claude.ai/releases/latest/download/claude-usage-safari.zip"
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-safari.zip"
   },
   {
-    "app": "claude.ai",
+    "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v2.crx",
     "size": 43108,
-    "url": "https://github.com/hieudoanm/claude.ai/releases/latest/download/claude-usage-v2.crx"
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v2.crx"
   },
   {
-    "app": "claude.ai",
+    "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v2.xpi",
     "size": 41802,
-    "url": "https://github.com/hieudoanm/claude.ai/releases/latest/download/claude-usage-v2.xpi"
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v2.xpi"
   },
   {
-    "app": "claude.ai",
+    "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v2.zip",
     "size": 42204,
-    "url": "https://github.com/hieudoanm/claude.ai/releases/latest/download/claude-usage-v2.zip"
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v2.zip"
   },
   {
-    "app": "claude.ai",
+    "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v3.crx",
     "size": 43109,
-    "url": "https://github.com/hieudoanm/claude.ai/releases/latest/download/claude-usage-v3.crx"
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v3.crx"
   },
   {
-    "app": "claude.ai",
+    "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v3.xpi",
     "size": 41804,
-    "url": "https://github.com/hieudoanm/claude.ai/releases/latest/download/claude-usage-v3.xpi"
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v3.xpi"
   },
   {
-    "app": "claude.ai",
+    "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v3.zip",
     "size": 42206,
-    "url": "https://github.com/hieudoanm/claude.ai/releases/latest/download/claude-usage-v3.zip"
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v3.zip"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "macOS",
+    "label": "cli-github-aarch64-apple-darwin",
+    "size": 4765312,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/cli-github-aarch64-apple-darwin"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "macOS",
+    "label": "cli-github-x86_64-apple-darwin",
+    "size": 5851128,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/cli-github-x86_64-apple-darwin"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "Windows",
+    "label": "cli-github-x86_64-pc-windows-msvc.exe",
+    "size": 5226496,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/cli-github-x86_64-pc-windows-msvc.exe"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "Linux",
+    "label": "cli-github-x86_64-unknown-linux-gnu",
+    "size": 6121248,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/cli-github-x86_64-unknown-linux-gnu"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "Other",
+    "label": "github-companion-safari.zip",
+    "size": 63085,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-safari.zip"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "Browser",
+    "label": "github-companion-v2.crx",
+    "size": 41244,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v2.crx"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "Browser",
+    "label": "github-companion-v2.xpi",
+    "size": 40011,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v2.xpi"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "Browser",
+    "label": "github-companion-v2.zip",
+    "size": 40437,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v2.zip"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "Browser",
+    "label": "github-companion-v3.crx",
+    "size": 41239,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v3.crx"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "Browser",
+    "label": "github-companion-v3.xpi",
+    "size": 40005,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v3.xpi"
+  },
+  {
+    "app": "companion.github.com",
+    "platform": "Browser",
+    "label": "github-companion-v3.zip",
+    "size": 40431,
+    "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-v3.zip"
+  },
+  {
+    "app": "companion.hacker.news",
+    "platform": "Other",
+    "label": "extension-browser-hacker-news-safari.zip",
+    "size": 30771,
+    "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-safari.zip"
+  },
+  {
+    "app": "companion.hacker.news",
+    "platform": "Browser",
+    "label": "extension-browser-hacker-news-v2.xpi",
+    "size": 8050,
+    "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v2.xpi"
+  },
+  {
+    "app": "companion.hacker.news",
+    "platform": "Browser",
+    "label": "extension-browser-hacker-news-v2.zip",
+    "size": 8399,
+    "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v2.zip"
+  },
+  {
+    "app": "companion.hacker.news",
+    "platform": "Browser",
+    "label": "extension-browser-hacker-news-v3.crx",
+    "size": 8610,
+    "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v3.crx"
+  },
+  {
+    "app": "companion.hacker.news",
+    "platform": "Browser",
+    "label": "extension-browser-hacker-news-v3.xpi",
+    "size": 8050,
+    "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v3.xpi"
+  },
+  {
+    "app": "companion.hacker.news",
+    "platform": "Browser",
+    "label": "extension-browser-hacker-news-v3.zip",
+    "size": 8399,
+    "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/extension-browser-hacker-news-v3.zip"
+  },
+  {
+    "app": "companion.hacker.news",
+    "platform": "Android",
+    "label": "hacker-news-android.apk",
+    "size": 125691099,
+    "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/hacker-news-android.apk"
+  },
+  {
+    "app": "companion.hacker.news",
+    "platform": "iOS",
+    "label": "hacker-news-ios.zip",
+    "size": 16780439,
+    "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/hacker-news-ios.zip"
+  },
+  {
+    "app": "companion.instagram.com",
+    "platform": "Other",
+    "label": "instagram-downloader-safari.zip",
+    "size": 124458,
+    "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-safari.zip"
+  },
+  {
+    "app": "companion.instagram.com",
+    "platform": "Browser",
+    "label": "instagram-downloader-v2.crx",
+    "size": 100245,
+    "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.crx"
+  },
+  {
+    "app": "companion.instagram.com",
+    "platform": "Browser",
+    "label": "instagram-downloader-v2.xpi",
+    "size": 98757,
+    "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.xpi"
+  },
+  {
+    "app": "companion.instagram.com",
+    "platform": "Browser",
+    "label": "instagram-downloader-v2.zip",
+    "size": 99540,
+    "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.zip"
+  },
+  {
+    "app": "companion.instagram.com",
+    "platform": "Browser",
+    "label": "instagram-downloader-v3.crx",
+    "size": 100256,
+    "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.crx"
+  },
+  {
+    "app": "companion.instagram.com",
+    "platform": "Browser",
+    "label": "instagram-downloader-v3.xpi",
+    "size": 98769,
+    "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.xpi"
+  },
+  {
+    "app": "companion.instagram.com",
+    "platform": "Browser",
+    "label": "instagram-downloader-v3.zip",
+    "size": 99552,
+    "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.zip"
+  },
+  {
+    "app": "companion.spotify.com",
+    "platform": "macOS",
+    "label": "cli-spotify-wrapped-aarch64-apple-darwin",
+    "size": 1380032,
+    "url": "https://github.com/hieudoanm/companion.spotify.com/releases/latest/download/cli-spotify-wrapped-aarch64-apple-darwin"
+  },
+  {
+    "app": "companion.spotify.com",
+    "platform": "macOS",
+    "label": "cli-spotify-wrapped-x86_64-apple-darwin",
+    "size": 1448752,
+    "url": "https://github.com/hieudoanm/companion.spotify.com/releases/latest/download/cli-spotify-wrapped-x86_64-apple-darwin"
+  },
+  {
+    "app": "companion.spotify.com",
+    "platform": "Windows",
+    "label": "cli-spotify-wrapped-x86_64-pc-windows-msvc.exe",
+    "size": 1222144,
+    "url": "https://github.com/hieudoanm/companion.spotify.com/releases/latest/download/cli-spotify-wrapped-x86_64-pc-windows-msvc.exe"
+  },
+  {
+    "app": "companion.spotify.com",
+    "platform": "Linux",
+    "label": "cli-spotify-wrapped-x86_64-unknown-linux-gnu",
+    "size": 1539960,
+    "url": "https://github.com/hieudoanm/companion.spotify.com/releases/latest/download/cli-spotify-wrapped-x86_64-unknown-linux-gnu"
+  },
+  {
+    "app": "companion.youtube.com",
+    "platform": "Other",
+    "label": "youtube-companion-safari.zip",
+    "size": 67048,
+    "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-safari.zip"
+  },
+  {
+    "app": "companion.youtube.com",
+    "platform": "Browser",
+    "label": "youtube-companion-v2.crx",
+    "size": 45115,
+    "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v2.crx"
+  },
+  {
+    "app": "companion.youtube.com",
+    "platform": "Browser",
+    "label": "youtube-companion-v2.xpi",
+    "size": 43950,
+    "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v2.xpi"
+  },
+  {
+    "app": "companion.youtube.com",
+    "platform": "Browser",
+    "label": "youtube-companion-v2.zip",
+    "size": 44291,
+    "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v2.zip"
+  },
+  {
+    "app": "companion.youtube.com",
+    "platform": "Browser",
+    "label": "youtube-companion-v3.crx",
+    "size": 45122,
+    "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v3.crx"
+  },
+  {
+    "app": "companion.youtube.com",
+    "platform": "Browser",
+    "label": "youtube-companion-v3.xpi",
+    "size": 43958,
+    "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v3.xpi"
+  },
+  {
+    "app": "companion.youtube.com",
+    "platform": "Browser",
+    "label": "youtube-companion-v3.zip",
+    "size": 44299,
+    "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v3.zip"
   },
   {
     "app": "colors",
@@ -509,188 +768,6 @@
     "label": "cli-free-tokens-x86_64-unknown-linux-gnu",
     "size": 10335840,
     "url": "https://github.com/hieudoanm/free.tokens/releases/latest/download/cli-free-tokens-x86_64-unknown-linux-gnu"
-  },
-  {
-    "app": "github.com",
-    "platform": "macOS",
-    "label": "cli-github-aarch64-apple-darwin",
-    "size": 4765312,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/cli-github-aarch64-apple-darwin"
-  },
-  {
-    "app": "github.com",
-    "platform": "macOS",
-    "label": "cli-github-x86_64-apple-darwin",
-    "size": 5851128,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/cli-github-x86_64-apple-darwin"
-  },
-  {
-    "app": "github.com",
-    "platform": "Windows",
-    "label": "cli-github-x86_64-pc-windows-msvc.exe",
-    "size": 5226496,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/cli-github-x86_64-pc-windows-msvc.exe"
-  },
-  {
-    "app": "github.com",
-    "platform": "Linux",
-    "label": "cli-github-x86_64-unknown-linux-gnu",
-    "size": 6121248,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/cli-github-x86_64-unknown-linux-gnu"
-  },
-  {
-    "app": "github.com",
-    "platform": "Other",
-    "label": "github-companion-safari.zip",
-    "size": 63085,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/github-companion-safari.zip"
-  },
-  {
-    "app": "github.com",
-    "platform": "Browser",
-    "label": "github-companion-v2.crx",
-    "size": 41244,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/github-companion-v2.crx"
-  },
-  {
-    "app": "github.com",
-    "platform": "Browser",
-    "label": "github-companion-v2.xpi",
-    "size": 40011,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/github-companion-v2.xpi"
-  },
-  {
-    "app": "github.com",
-    "platform": "Browser",
-    "label": "github-companion-v2.zip",
-    "size": 40437,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/github-companion-v2.zip"
-  },
-  {
-    "app": "github.com",
-    "platform": "Browser",
-    "label": "github-companion-v3.crx",
-    "size": 41239,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/github-companion-v3.crx"
-  },
-  {
-    "app": "github.com",
-    "platform": "Browser",
-    "label": "github-companion-v3.xpi",
-    "size": 40005,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/github-companion-v3.xpi"
-  },
-  {
-    "app": "github.com",
-    "platform": "Browser",
-    "label": "github-companion-v3.zip",
-    "size": 40431,
-    "url": "https://github.com/hieudoanm/github.com/releases/latest/download/github-companion-v3.zip"
-  },
-  {
-    "app": "hacker.news",
-    "platform": "Other",
-    "label": "extension-browser-hacker-news-safari.zip",
-    "size": 30771,
-    "url": "https://github.com/hieudoanm/hacker.news/releases/latest/download/extension-browser-hacker-news-safari.zip"
-  },
-  {
-    "app": "hacker.news",
-    "platform": "Browser",
-    "label": "extension-browser-hacker-news-v2.xpi",
-    "size": 8050,
-    "url": "https://github.com/hieudoanm/hacker.news/releases/latest/download/extension-browser-hacker-news-v2.xpi"
-  },
-  {
-    "app": "hacker.news",
-    "platform": "Browser",
-    "label": "extension-browser-hacker-news-v2.zip",
-    "size": 8399,
-    "url": "https://github.com/hieudoanm/hacker.news/releases/latest/download/extension-browser-hacker-news-v2.zip"
-  },
-  {
-    "app": "hacker.news",
-    "platform": "Browser",
-    "label": "extension-browser-hacker-news-v3.crx",
-    "size": 8610,
-    "url": "https://github.com/hieudoanm/hacker.news/releases/latest/download/extension-browser-hacker-news-v3.crx"
-  },
-  {
-    "app": "hacker.news",
-    "platform": "Browser",
-    "label": "extension-browser-hacker-news-v3.xpi",
-    "size": 8050,
-    "url": "https://github.com/hieudoanm/hacker.news/releases/latest/download/extension-browser-hacker-news-v3.xpi"
-  },
-  {
-    "app": "hacker.news",
-    "platform": "Browser",
-    "label": "extension-browser-hacker-news-v3.zip",
-    "size": 8399,
-    "url": "https://github.com/hieudoanm/hacker.news/releases/latest/download/extension-browser-hacker-news-v3.zip"
-  },
-  {
-    "app": "hacker.news",
-    "platform": "Android",
-    "label": "hacker-news-android.apk",
-    "size": 125691099,
-    "url": "https://github.com/hieudoanm/hacker.news/releases/latest/download/hacker-news-android.apk"
-  },
-  {
-    "app": "hacker.news",
-    "platform": "iOS",
-    "label": "hacker-news-ios.zip",
-    "size": 16780439,
-    "url": "https://github.com/hieudoanm/hacker.news/releases/latest/download/hacker-news-ios.zip"
-  },
-  {
-    "app": "instagram.com",
-    "platform": "Other",
-    "label": "instagram-downloader-safari.zip",
-    "size": 124458,
-    "url": "https://github.com/hieudoanm/instagram.com/releases/latest/download/instagram-downloader-safari.zip"
-  },
-  {
-    "app": "instagram.com",
-    "platform": "Browser",
-    "label": "instagram-downloader-v2.crx",
-    "size": 100245,
-    "url": "https://github.com/hieudoanm/instagram.com/releases/latest/download/instagram-downloader-v2.crx"
-  },
-  {
-    "app": "instagram.com",
-    "platform": "Browser",
-    "label": "instagram-downloader-v2.xpi",
-    "size": 98757,
-    "url": "https://github.com/hieudoanm/instagram.com/releases/latest/download/instagram-downloader-v2.xpi"
-  },
-  {
-    "app": "instagram.com",
-    "platform": "Browser",
-    "label": "instagram-downloader-v2.zip",
-    "size": 99540,
-    "url": "https://github.com/hieudoanm/instagram.com/releases/latest/download/instagram-downloader-v2.zip"
-  },
-  {
-    "app": "instagram.com",
-    "platform": "Browser",
-    "label": "instagram-downloader-v3.crx",
-    "size": 100256,
-    "url": "https://github.com/hieudoanm/instagram.com/releases/latest/download/instagram-downloader-v3.crx"
-  },
-  {
-    "app": "instagram.com",
-    "platform": "Browser",
-    "label": "instagram-downloader-v3.xpi",
-    "size": 98769,
-    "url": "https://github.com/hieudoanm/instagram.com/releases/latest/download/instagram-downloader-v3.xpi"
-  },
-  {
-    "app": "instagram.com",
-    "platform": "Browser",
-    "label": "instagram-downloader-v3.zip",
-    "size": 99552,
-    "url": "https://github.com/hieudoanm/instagram.com/releases/latest/download/instagram-downloader-v3.zip"
   },
   {
     "app": "linguae",
@@ -1405,54 +1482,5 @@
     "label": "extension-zed-vectors.tar.gz",
     "size": 7978,
     "url": "https://github.com/hieudoanm/vectors/releases/latest/download/extension-zed-vectors.tar.gz"
-  },
-  {
-    "app": "youtube.com",
-    "platform": "Other",
-    "label": "youtube-companion-safari.zip",
-    "size": 67048,
-    "url": "https://github.com/hieudoanm/youtube.com/releases/latest/download/youtube-companion-safari.zip"
-  },
-  {
-    "app": "youtube.com",
-    "platform": "Browser",
-    "label": "youtube-companion-v2.crx",
-    "size": 45115,
-    "url": "https://github.com/hieudoanm/youtube.com/releases/latest/download/youtube-companion-v2.crx"
-  },
-  {
-    "app": "youtube.com",
-    "platform": "Browser",
-    "label": "youtube-companion-v2.xpi",
-    "size": 43950,
-    "url": "https://github.com/hieudoanm/youtube.com/releases/latest/download/youtube-companion-v2.xpi"
-  },
-  {
-    "app": "youtube.com",
-    "platform": "Browser",
-    "label": "youtube-companion-v2.zip",
-    "size": 44291,
-    "url": "https://github.com/hieudoanm/youtube.com/releases/latest/download/youtube-companion-v2.zip"
-  },
-  {
-    "app": "youtube.com",
-    "platform": "Browser",
-    "label": "youtube-companion-v3.crx",
-    "size": 45122,
-    "url": "https://github.com/hieudoanm/youtube.com/releases/latest/download/youtube-companion-v3.crx"
-  },
-  {
-    "app": "youtube.com",
-    "platform": "Browser",
-    "label": "youtube-companion-v3.xpi",
-    "size": 43958,
-    "url": "https://github.com/hieudoanm/youtube.com/releases/latest/download/youtube-companion-v3.xpi"
-  },
-  {
-    "app": "youtube.com",
-    "platform": "Browser",
-    "label": "youtube-companion-v3.zip",
-    "size": 44299,
-    "url": "https://github.com/hieudoanm/youtube.com/releases/latest/download/youtube-companion-v3.zip"
   }
 ]
