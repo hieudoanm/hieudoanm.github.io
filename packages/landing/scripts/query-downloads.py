@@ -41,7 +41,6 @@ APPS = [
     "companion.youtube.com",
     "colors",
     "disco",
-    "free.tokens",
     "linguae",
     "mars",
     "markers",

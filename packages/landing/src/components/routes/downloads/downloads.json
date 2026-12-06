@@ -45,7 +45,7 @@
     "app": "api",
     "platform": "Zed",
     "label": "extension-zed-api.tar.gz",
-    "size": 9830,
+    "size": 9829,
     "url": "https://github.com/hieudoanm/api/releases/latest/download/extension-zed-api.tar.gz"
   },
   {
@@ -129,35 +129,35 @@
     "app": "chess",
     "platform": "macOS",
     "label": "desktop-chess-aarch64-apple-darwin.app.zip",
-    "size": 4319935,
+    "size": 4320031,
     "url": "https://github.com/hieudoanm/chess/releases/latest/download/desktop-chess-aarch64-apple-darwin.app.zip"
   },
   {
     "app": "chess",
     "platform": "macOS",
     "label": "desktop-chess-aarch64-apple-darwin.dmg",
-    "size": 4453760,
+    "size": 4453861,
     "url": "https://github.com/hieudoanm/chess/releases/latest/download/desktop-chess-aarch64-apple-darwin.dmg"
   },
   {
     "app": "chess",
     "platform": "macOS",
     "label": "desktop-chess-x86_64-apple-darwin.app.zip",
-    "size": 4416532,
+    "size": 4415481,
     "url": "https://github.com/hieudoanm/chess/releases/latest/download/desktop-chess-x86_64-apple-darwin.app.zip"
   },
   {
     "app": "chess",
     "platform": "macOS",
     "label": "desktop-chess-x86_64-apple-darwin.dmg",
-    "size": 4537188,
+    "size": 4538039,
     "url": "https://github.com/hieudoanm/chess/releases/latest/download/desktop-chess-x86_64-apple-darwin.dmg"
   },
   {
     "app": "chess",
     "platform": "Windows",
     "label": "desktop-chess-x86_64-pc-windows-msvc-setup.exe",
-    "size": 3079947,
+    "size": 3083166,
     "url": "https://github.com/hieudoanm/chess/releases/latest/download/desktop-chess-x86_64-pc-windows-msvc-setup.exe"
   },
   {
@@ -171,21 +171,21 @@
     "app": "chess",
     "platform": "Linux",
     "label": "desktop-chess-x86_64-unknown-linux-gnu.AppImage",
-    "size": 87890424,
+    "size": 87886328,
     "url": "https://github.com/hieudoanm/chess/releases/latest/download/desktop-chess-x86_64-unknown-linux-gnu.AppImage"
   },
   {
     "app": "chess",
     "platform": "Linux",
     "label": "desktop-chess-x86_64-unknown-linux-gnu.deb",
-    "size": 4635244,
+    "size": 4635064,
     "url": "https://github.com/hieudoanm/chess/releases/latest/download/desktop-chess-x86_64-unknown-linux-gnu.deb"
   },
   {
     "app": "chess",
     "platform": "Linux",
     "label": "desktop-chess-x86_64-unknown-linux-gnu.rpm",
-    "size": 4639825,
+    "size": 4639658,
     "url": "https://github.com/hieudoanm/chess/releases/latest/download/desktop-chess-x86_64-unknown-linux-gnu.rpm"
   },
   {
@@ -241,7 +241,7 @@
     "app": "companion.claude.ai",
     "platform": "Other",
     "label": "claude-usage-safari.zip",
-    "size": 64404,
+    "size": 64406,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-safari.zip"
   },
   {
@@ -318,7 +318,7 @@
     "app": "companion.github.com",
     "platform": "Other",
     "label": "github-companion-safari.zip",
-    "size": 63119,
+    "size": 63123,
     "url": "https://github.com/hieudoanm/companion.github.com/releases/latest/download/github-companion-safari.zip"
   },
   {
@@ -365,115 +365,192 @@
   },
   {
     "app": "companion.garmin.com",
-    "platform": "Other",
-    "label": "fr55-barcode.prg",
-    "size": 93068,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-barcode.prg"
+    "platform": "macOS",
+    "label": "cli-monkey-aarch64-apple-darwin",
+    "size": 2117376,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/cli-monkey-aarch64-apple-darwin"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "macOS",
+    "label": "cli-monkey-x86_64-apple-darwin",
+    "size": 2221392,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/cli-monkey-x86_64-apple-darwin"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Windows",
+    "label": "cli-monkey-x86_64-pc-windows-msvc.exe",
+    "size": 2155008,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/cli-monkey-x86_64-pc-windows-msvc.exe"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Linux",
+    "label": "cli-monkey-x86_64-unknown-linux-gnu",
+    "size": 2441048,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/cli-monkey-x86_64-unknown-linux-gnu"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "JetBrains",
+    "label": "extension-jetbrains-monkey-c-0.0.1.zip",
+    "size": 384885,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/extension-jetbrains-monkey-c-0.0.1.zip"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "VS Code",
+    "label": "extension-vscode-monkey-c.vsix",
+    "size": 104220,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/extension-vscode-monkey-c.vsix"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Zed",
+    "label": "extension-zed-monkey-c.tar.gz",
+    "size": 30996,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/extension-zed-monkey-c.tar.gz"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-binary.prg",
-    "size": 95868,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-binary.prg"
+    "label": "garmin-barcode.prg",
+    "size": 93164,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-barcode.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-chronograph.prg",
-    "size": 93532,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-chronograph.prg"
+    "label": "garmin-binary.prg",
+    "size": 95964,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-binary.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-compass.prg",
-    "size": 93372,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-compass.prg"
+    "label": "garmin-chronograph.prg",
+    "size": 93628,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-chronograph.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-dotmatrix.prg",
-    "size": 96092,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-dotmatrix.prg"
+    "label": "garmin-compass.prg",
+    "size": 93468,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-compass.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-ecg.prg",
-    "size": 93500,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-ecg.prg"
+    "label": "garmin-dotmatrix.prg",
+    "size": 96188,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-dotmatrix.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-hands.prg",
-    "size": 93420,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-hands.prg"
+    "label": "garmin-ecg.prg",
+    "size": 93596,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-ecg.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-maximalism.prg",
-    "size": 93868,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-maximalism.prg"
-  },
-  {
-    "app": "companion.garmin.com",
-    "platform": "Other",
-    "label": "fr55-minimalism.prg",
-    "size": 93388,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-minimalism.prg"
-  },
-  {
-    "app": "companion.garmin.com",
-    "platform": "Other",
-    "label": "fr55-moon.prg",
+    "label": "garmin-hands.prg",
     "size": 93516,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-moon.prg"
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-hands.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-pie.prg",
-    "size": 93452,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-pie.prg"
+    "label": "garmin-maximalism.prg",
+    "size": 93964,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-maximalism.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-rings.prg",
-    "size": 93740,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-rings.prg"
+    "label": "garmin-minimalism.prg",
+    "size": 93484,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-minimalism.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-roman.prg",
-    "size": 93132,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-roman.prg"
+    "label": "garmin-moon.prg",
+    "size": 93612,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-moon.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-spiral.prg",
-    "size": 92956,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-spiral.prg"
+    "label": "garmin-pie.prg",
+    "size": 93548,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-pie.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-split.prg",
-    "size": 93660,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-split.prg"
+    "label": "garmin-rings.prg",
+    "size": 93836,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-rings.prg"
   },
   {
     "app": "companion.garmin.com",
     "platform": "Other",
-    "label": "fr55-timezones.prg",
-    "size": 93372,
-    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/fr55-timezones.prg"
+    "label": "garmin-roman.prg",
+    "size": 93228,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-roman.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "garmin-spiral.prg",
+    "size": 93052,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-spiral.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "garmin-split.prg",
+    "size": 93756,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-split.prg"
+  },
+  {
+    "app": "companion.garmin.com",
+    "platform": "Other",
+    "label": "garmin-timezones.prg",
+    "size": 93468,
+    "url": "https://github.com/hieudoanm/companion.garmin.com/releases/latest/download/garmin-timezones.prg"
+  },
+  {
+    "app": "companion.grab.food",
+    "platform": "macOS",
+    "label": "cli-grab-food-aarch64-apple-darwin",
+    "size": 1925232,
+    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-aarch64-apple-darwin"
+  },
+  {
+    "app": "companion.grab.food",
+    "platform": "macOS",
+    "label": "cli-grab-food-x86_64-apple-darwin",
+    "size": 1974272,
+    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-x86_64-apple-darwin"
+  },
+  {
+    "app": "companion.grab.food",
+    "platform": "Windows",
+    "label": "cli-grab-food-x86_64-pc-windows-msvc.exe",
+    "size": 1536512,
+    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-x86_64-pc-windows-msvc.exe"
+  },
+  {
+    "app": "companion.grab.food",
+    "platform": "Linux",
+    "label": "cli-grab-food-x86_64-unknown-linux-gnu",
+    "size": 2183208,
+    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-x86_64-unknown-linux-gnu"
   },
   {
     "app": "companion.hacker.news",
@@ -521,21 +598,21 @@
     "app": "companion.hacker.news",
     "platform": "Android",
     "label": "hacker-news-android.apk",
-    "size": 125699551,
+    "size": 125929551,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/hacker-news-android.apk"
   },
   {
     "app": "companion.hacker.news",
     "platform": "iOS",
     "label": "hacker-news-ios.zip",
-    "size": 16787543,
+    "size": 16963882,
     "url": "https://github.com/hieudoanm/companion.hacker.news/releases/latest/download/hacker-news-ios.zip"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Other",
     "label": "instagram-downloader-safari.zip",
-    "size": 124461,
+    "size": 124455,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-safari.zip"
   },
   {
@@ -549,14 +626,14 @@
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v2.xpi",
-    "size": 98756,
+    "size": 98757,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.xpi"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v2.zip",
-    "size": 99539,
+    "size": 99540,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.zip"
   },
   {
@@ -570,14 +647,14 @@
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v3.xpi",
-    "size": 98768,
+    "size": 98769,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.xpi"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v3.zip",
-    "size": 99551,
+    "size": 99552,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.zip"
   },
   {
@@ -612,49 +689,49 @@
     "app": "companion.youtube.com",
     "platform": "Other",
     "label": "youtube-companion-safari.zip",
-    "size": 67052,
+    "size": 67055,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-safari.zip"
   },
   {
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v2.crx",
-    "size": 45115,
+    "size": 45118,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v2.crx"
   },
   {
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v2.xpi",
-    "size": 43949,
+    "size": 43952,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v2.xpi"
   },
   {
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v2.zip",
-    "size": 44290,
+    "size": 44293,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v2.zip"
   },
   {
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v3.crx",
-    "size": 45122,
+    "size": 45125,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v3.crx"
   },
   {
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v3.xpi",
-    "size": 43956,
+    "size": 43959,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v3.xpi"
   },
   {
     "app": "companion.youtube.com",
     "platform": "Browser",
     "label": "youtube-companion-v3.zip",
-    "size": 44297,
+    "size": 44300,
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v3.zip"
   },
   {
@@ -703,7 +780,7 @@
     "app": "colors",
     "platform": "Zed",
     "label": "extension-zed-colors.tar.gz",
-    "size": 9800,
+    "size": 9802,
     "url": "https://github.com/hieudoanm/colors/releases/latest/download/extension-zed-colors.tar.gz"
   },
   {
@@ -712,62 +789,6 @@
     "label": "disco-web.tar.gz",
     "size": 12698341,
     "url": "https://github.com/hieudoanm/disco/releases/latest/download/disco-web.tar.gz"
-  },
-  {
-    "app": "companion.grab.food",
-    "platform": "macOS",
-    "label": "cli-grab-food-aarch64-apple-darwin",
-    "size": 1922160,
-    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-aarch64-apple-darwin"
-  },
-  {
-    "app": "companion.grab.food",
-    "platform": "macOS",
-    "label": "cli-grab-food-x86_64-apple-darwin",
-    "size": 1971224,
-    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-x86_64-apple-darwin"
-  },
-  {
-    "app": "companion.grab.food",
-    "platform": "Windows",
-    "label": "cli-grab-food-x86_64-pc-windows-msvc.exe",
-    "size": 1536512,
-    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-x86_64-pc-windows-msvc.exe"
-  },
-  {
-    "app": "companion.grab.food",
-    "platform": "Linux",
-    "label": "cli-grab-food-x86_64-unknown-linux-gnu",
-    "size": 2179640,
-    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-x86_64-unknown-linux-gnu"
-  },
-  {
-    "app": "free.tokens",
-    "platform": "macOS",
-    "label": "cli-free-tokens-aarch64-apple-darwin",
-    "size": 8452224,
-    "url": "https://github.com/hieudoanm/free.tokens/releases/latest/download/cli-free-tokens-aarch64-apple-darwin"
-  },
-  {
-    "app": "free.tokens",
-    "platform": "macOS",
-    "label": "cli-free-tokens-x86_64-apple-darwin",
-    "size": 9596328,
-    "url": "https://github.com/hieudoanm/free.tokens/releases/latest/download/cli-free-tokens-x86_64-apple-darwin"
-  },
-  {
-    "app": "free.tokens",
-    "platform": "Windows",
-    "label": "cli-free-tokens-x86_64-pc-windows-msvc.exe",
-    "size": 7788544,
-    "url": "https://github.com/hieudoanm/free.tokens/releases/latest/download/cli-free-tokens-x86_64-pc-windows-msvc.exe"
-  },
-  {
-    "app": "free.tokens",
-    "platform": "Linux",
-    "label": "cli-free-tokens-x86_64-unknown-linux-gnu",
-    "size": 10335840,
-    "url": "https://github.com/hieudoanm/free.tokens/releases/latest/download/cli-free-tokens-x86_64-unknown-linux-gnu"
   },
   {
     "app": "linguae",
@@ -808,91 +829,91 @@
     "app": "mars",
     "platform": "macOS",
     "label": "cli-mars-aarch64-apple-darwin",
-    "size": 45572624,
+    "size": 45792928,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/cli-mars-aarch64-apple-darwin"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "cli-mars-x86_64-apple-darwin",
-    "size": 47567576,
+    "size": 47755352,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/cli-mars-x86_64-apple-darwin"
   },
   {
     "app": "mars",
     "platform": "Windows",
     "label": "cli-mars-x86_64-pc-windows-msvc.exe",
-    "size": 41160704,
+    "size": 41321472,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/cli-mars-x86_64-pc-windows-msvc.exe"
   },
   {
     "app": "mars",
     "platform": "Linux",
     "label": "cli-mars-x86_64-unknown-linux-gnu",
-    "size": 59706896,
+    "size": 59937880,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/cli-mars-x86_64-unknown-linux-gnu"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "desktop-mars-aarch64-apple-darwin.app.zip",
-    "size": 15092351,
+    "size": 15237436,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-aarch64-apple-darwin.app.zip"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "desktop-mars-aarch64-apple-darwin.dmg",
-    "size": 15609022,
+    "size": 15743187,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-aarch64-apple-darwin.dmg"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "desktop-mars-x86_64-apple-darwin.app.zip",
-    "size": 15864684,
+    "size": 16018105,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-apple-darwin.app.zip"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "desktop-mars-x86_64-apple-darwin.dmg",
-    "size": 16351106,
+    "size": 16517551,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-apple-darwin.dmg"
   },
   {
     "app": "mars",
     "platform": "Windows",
     "label": "desktop-mars-x86_64-pc-windows-msvc-setup.exe",
-    "size": 10846816,
+    "size": 10980197,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-pc-windows-msvc-setup.exe"
   },
   {
     "app": "mars",
     "platform": "Windows",
     "label": "desktop-mars-x86_64-pc-windows-msvc.msi",
-    "size": 15368192,
+    "size": 15544320,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-pc-windows-msvc.msi"
   },
   {
     "app": "mars",
     "platform": "Linux",
     "label": "desktop-mars-x86_64-unknown-linux-gnu.AppImage",
-    "size": 100669944,
+    "size": 100870648,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-unknown-linux-gnu.AppImage"
   },
   {
     "app": "mars",
     "platform": "Linux",
     "label": "desktop-mars-x86_64-unknown-linux-gnu.deb",
-    "size": 19117970,
+    "size": 19418210,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-unknown-linux-gnu.deb"
   },
   {
     "app": "mars",
     "platform": "Linux",
     "label": "desktop-mars-x86_64-unknown-linux-gnu.rpm",
-    "size": 19123353,
+    "size": 19422588,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-unknown-linux-gnu.rpm"
   },
   {
@@ -948,63 +969,63 @@
     "app": "mars",
     "platform": "VS Code",
     "label": "extension-vscode-mars.vsix",
-    "size": 564316,
+    "size": 564201,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/extension-vscode-mars.vsix"
   },
   {
     "app": "mars",
     "platform": "Zed",
     "label": "extension-zed-mars.tar.gz",
-    "size": 58868,
+    "size": 56921,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/extension-zed-mars.tar.gz"
   },
   {
     "app": "markers",
     "platform": "macOS",
     "label": "cli-markers-aarch64-apple-darwin",
-    "size": 20960304,
+    "size": 20638896,
     "url": "https://github.com/hieudoanm/markers/releases/latest/download/cli-markers-aarch64-apple-darwin"
   },
   {
     "app": "markers",
     "platform": "macOS",
     "label": "cli-markers-x86_64-apple-darwin",
-    "size": 22233384,
+    "size": 21912032,
     "url": "https://github.com/hieudoanm/markers/releases/latest/download/cli-markers-x86_64-apple-darwin"
   },
   {
     "app": "markers",
     "platform": "Windows",
     "label": "cli-markers-x86_64-pc-windows-msvc.exe",
-    "size": 18715648,
+    "size": 18358272,
     "url": "https://github.com/hieudoanm/markers/releases/latest/download/cli-markers-x86_64-pc-windows-msvc.exe"
   },
   {
     "app": "markers",
     "platform": "Linux",
     "label": "cli-markers-x86_64-unknown-linux-gnu",
-    "size": 25482496,
+    "size": 24929928,
     "url": "https://github.com/hieudoanm/markers/releases/latest/download/cli-markers-x86_64-unknown-linux-gnu"
   },
   {
     "app": "markers",
     "platform": "JetBrains",
     "label": "extension-jetbrains-markers-0.0.1.zip",
-    "size": 25431,
+    "size": 25428,
     "url": "https://github.com/hieudoanm/markers/releases/latest/download/extension-jetbrains-markers-0.0.1.zip"
   },
   {
     "app": "markers",
     "platform": "VS Code",
     "label": "extension-vscode-markers.vsix",
-    "size": 182377,
+    "size": 182376,
     "url": "https://github.com/hieudoanm/markers/releases/latest/download/extension-vscode-markers.vsix"
   },
   {
     "app": "markers",
     "platform": "Zed",
     "label": "extension-zed-markers.tar.gz",
-    "size": 8112,
+    "size": 8110,
     "url": "https://github.com/hieudoanm/markers/releases/latest/download/extension-zed-markers.tar.gz"
   },
   {
@@ -1046,7 +1067,7 @@
     "app": "neuro.imagers",
     "platform": "macOS",
     "label": "desktop-neuro-aarch64-apple-darwin.dmg",
-    "size": 4679507,
+    "size": 4679500,
     "url": "https://github.com/hieudoanm/neuro.imagers/releases/latest/download/desktop-neuro-aarch64-apple-darwin.dmg"
   },
   {
@@ -1060,14 +1081,14 @@
     "app": "neuro.imagers",
     "platform": "macOS",
     "label": "desktop-neuro-x86_64-apple-darwin.dmg",
-    "size": 5073131,
+    "size": 5073132,
     "url": "https://github.com/hieudoanm/neuro.imagers/releases/latest/download/desktop-neuro-x86_64-apple-darwin.dmg"
   },
   {
     "app": "neuro.imagers",
     "platform": "Windows",
     "label": "desktop-neuro-x86_64-pc-windows-msvc-setup.exe",
-    "size": 3323962,
+    "size": 3317671,
     "url": "https://github.com/hieudoanm/neuro.imagers/releases/latest/download/desktop-neuro-x86_64-pc-windows-msvc-setup.exe"
   },
   {
@@ -1088,14 +1109,14 @@
     "app": "neuro.imagers",
     "platform": "Linux",
     "label": "desktop-neuro-x86_64-unknown-linux-gnu.deb",
-    "size": 5313554,
+    "size": 5313558,
     "url": "https://github.com/hieudoanm/neuro.imagers/releases/latest/download/desktop-neuro-x86_64-unknown-linux-gnu.deb"
   },
   {
     "app": "neuro.imagers",
     "platform": "Linux",
     "label": "desktop-neuro-x86_64-unknown-linux-gnu.rpm",
-    "size": 5319452,
+    "size": 5319458,
     "url": "https://github.com/hieudoanm/neuro.imagers/releases/latest/download/desktop-neuro-x86_64-unknown-linux-gnu.rpm"
   },
   {
@@ -1130,7 +1151,7 @@
     "app": "open.deck",
     "platform": "Other",
     "label": "OpenDeck.Desktop-0.0.1-1.x86_64.rpm",
-    "size": 3315501,
+    "size": 3315463,
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/OpenDeck.Desktop-0.0.1-1.x86_64.rpm"
   },
   {
@@ -1144,7 +1165,7 @@
     "app": "open.deck",
     "platform": "macOS",
     "label": "desktop-native-macos-open-deck.dmg",
-    "size": 1098403,
+    "size": 1098440,
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/desktop-native-macos-open-deck.dmg"
   },
   {
@@ -1165,28 +1186,28 @@
     "app": "open.deck",
     "platform": "Linux",
     "label": "desktop-web-linux-x64-open-deck.deb",
-    "size": 3309824,
+    "size": 3309764,
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/desktop-web-linux-x64-open-deck.deb"
   },
   {
     "app": "open.deck",
     "platform": "macOS",
     "label": "desktop-web-macos-arm64-open-deck.dmg",
-    "size": 3125729,
+    "size": 3125752,
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/desktop-web-macos-arm64-open-deck.dmg"
   },
   {
     "app": "open.deck",
     "platform": "macOS",
     "label": "desktop-web-macos-x64-open-deck.dmg",
-    "size": 3197048,
+    "size": 3197041,
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/desktop-web-macos-x64-open-deck.dmg"
   },
   {
     "app": "open.deck",
     "platform": "Windows",
     "label": "desktop-web-windows-x64-open-deck-setup.exe",
-    "size": 2143438,
+    "size": 2145749,
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/desktop-web-windows-x64-open-deck-setup.exe"
   },
   {
@@ -1207,7 +1228,7 @@
     "app": "open.deck",
     "platform": "iOS",
     "label": "mobile-native-ios-open-deck.app.zip",
-    "size": 3122198,
+    "size": 3122266,
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/mobile-native-ios-open-deck.app.zip"
   },
   {
@@ -1221,7 +1242,7 @@
     "app": "open.deck",
     "platform": "iOS",
     "label": "mobile-web-ios-open-deck.xcarchive.zip",
-    "size": 15648208,
+    "size": 15647895,
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/mobile-web-ios-open-deck.xcarchive.zip"
   },
   {
@@ -1249,7 +1270,7 @@
     "app": "open.deck",
     "platform": "Linux",
     "label": "server-open-deck-x86_64-unknown-linux-gnu",
-    "size": 23714384,
+    "size": 23714536,
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/server-open-deck-x86_64-unknown-linux-gnu"
   },
   {
@@ -1431,7 +1452,7 @@
     "app": "vectors",
     "platform": "Zed",
     "label": "extension-zed-vectors.tar.gz",
-    "size": 7978,
+    "size": 7979,
     "url": "https://github.com/hieudoanm/vectors/releases/latest/download/extension-zed-vectors.tar.gz"
   }
 ]

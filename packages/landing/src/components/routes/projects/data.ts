@@ -14,7 +14,6 @@ import {
   PiHeadphones,
   PiImage,
   PiInstagramLogo,
-  PiKey,
   PiMagnifyingGlass,
   PiMapTrifold,
   PiMicrophone,
@@ -172,16 +171,6 @@ export const PROJECTS: Project[] = [
     section: 'Companion Apps',
   },
   {
-    slug: 'free.tokens',
-    title: 'Free Tokens',
-    icon: PiKey,
-    description:
-      'Local OpenAI-compatible proxy for free-tier LLM providers — aggregate free models behind one localhost /v1 endpoint with failover routing.',
-    url: 'https://hieudoanm.github.io/free.tokens/',
-    repo: 'https://github.com/hieudoanm/free.tokens',
-    section: 'Applications',
-  },
-  {
     slug: 'markers',
     title: 'Markers',
     icon: PiTag,
@@ -335,10 +324,10 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: 'companion.claude.ai',
-    title: 'Claude.ai',
+    title: 'Claude Companion',
     icon: PiRobot,
     description:
-      'Claude usage tracker: a browser extension showing 5-hour session and weekly plan limits on claude.ai.',
+      'Claude usage tracker plus claude-companion CLI: a browser extension showing 5-hour session and weekly plan limits on claude.ai, and a local proxy that puts free-tier LLM providers behind Claude Code and OpenCode.',
     url: 'https://hieudoanm.github.io/companion.claude.ai/',
     repo: 'https://github.com/hieudoanm/companion.claude.ai',
     section: 'Companion Apps',
