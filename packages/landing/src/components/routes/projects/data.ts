@@ -162,14 +162,14 @@ export const PROJECTS: Project[] = [
     section: 'Applications',
   },
   {
-    slug: 'fdr',
-    title: 'Food & Drink',
+    slug: 'companion.grab.food',
+    title: 'Grab Food Companion',
     icon: PiBowlFood,
     description:
       'A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldons weekly schedule.',
-    url: 'https://hieudoanm.github.io/fdr/',
-    repo: 'https://github.com/hieudoanm/fdr',
-    section: 'Applications',
+    url: 'https://hieudoanm.github.io/companion.grab.food/',
+    repo: 'https://github.com/hieudoanm/companion.grab.food',
+    section: 'Companion Apps',
   },
   {
     slug: 'free.tokens',

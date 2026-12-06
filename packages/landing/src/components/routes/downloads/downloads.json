@@ -714,32 +714,32 @@
     "url": "https://github.com/hieudoanm/disco/releases/latest/download/disco-web.tar.gz"
   },
   {
-    "app": "fdr",
+    "app": "companion.grab.food",
     "platform": "macOS",
-    "label": "cli-fdr-aarch64-apple-darwin",
+    "label": "cli-grab-food-aarch64-apple-darwin",
     "size": 1922160,
-    "url": "https://github.com/hieudoanm/fdr/releases/latest/download/cli-fdr-aarch64-apple-darwin"
+    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-aarch64-apple-darwin"
   },
   {
-    "app": "fdr",
+    "app": "companion.grab.food",
     "platform": "macOS",
-    "label": "cli-fdr-x86_64-apple-darwin",
+    "label": "cli-grab-food-x86_64-apple-darwin",
     "size": 1971224,
-    "url": "https://github.com/hieudoanm/fdr/releases/latest/download/cli-fdr-x86_64-apple-darwin"
+    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-x86_64-apple-darwin"
   },
   {
-    "app": "fdr",
+    "app": "companion.grab.food",
     "platform": "Windows",
-    "label": "cli-fdr-x86_64-pc-windows-msvc.exe",
+    "label": "cli-grab-food-x86_64-pc-windows-msvc.exe",
     "size": 1536512,
-    "url": "https://github.com/hieudoanm/fdr/releases/latest/download/cli-fdr-x86_64-pc-windows-msvc.exe"
+    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-x86_64-pc-windows-msvc.exe"
   },
   {
-    "app": "fdr",
+    "app": "companion.grab.food",
     "platform": "Linux",
-    "label": "cli-fdr-x86_64-unknown-linux-gnu",
+    "label": "cli-grab-food-x86_64-unknown-linux-gnu",
     "size": 2179640,
-    "url": "https://github.com/hieudoanm/fdr/releases/latest/download/cli-fdr-x86_64-unknown-linux-gnu"
+    "url": "https://github.com/hieudoanm/companion.grab.food/releases/latest/download/cli-grab-food-x86_64-unknown-linux-gnu"
   },
   {
     "app": "free.tokens",
