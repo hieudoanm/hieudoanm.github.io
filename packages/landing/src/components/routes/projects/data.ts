@@ -314,13 +314,13 @@ export const PROJECTS: Project[] = [
     section: 'Showcase',
   },
   {
-    slug: 'neo.bank',
-    title: 'NEO Bank',
+    slug: 'open.bank',
+    title: 'Open Bank',
     icon: PiBank,
     description:
       'A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages.',
-    url: 'https://hieudoanm.github.io/neo.bank/',
-    repo: 'https://github.com/hieudoanm/neo.bank',
+    url: 'https://hieudoanm.github.io/open.bank/',
+    repo: 'https://github.com/hieudoanm/open.bank',
     section: 'Showcase',
   },
   // Companion Apps
