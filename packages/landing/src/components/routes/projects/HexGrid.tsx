@@ -157,10 +157,12 @@ const cellContent = (
 export const ProjectHexGrid: FC<{ projects: Project[] }> = ({ projects }) => {
   const cells = useMemo(() => buildCells(projects), [projects]);
   const [selected, setSelected] = useState<Axial>(CENTER);
+  const [prevCells, setPrevCells] = useState(cells);
 
-  useEffect(() => {
+  if (prevCells !== cells) {
+    setPrevCells(cells);
     setSelected(CENTER);
-  }, [projects]);
+  }
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent): void => {

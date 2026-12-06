@@ -126,7 +126,7 @@ export const ProjectCard: FC<{ project: Project }> = ({ project }) => (
 
 export const ProjectListItem: FC<{ project: Project }> = ({ project }) => (
   <article className={`${cardClass} flex-col sm:flex-row`}>
-    {/* eslint-disable-next-line @next/next/no-img-element */}
+    {}
     <div className="h-40 w-20 shrink-0 self-stretch sm:h-auto sm:w-24">
       <img
         src={`/projects/${project.slug}/mobile.png`}

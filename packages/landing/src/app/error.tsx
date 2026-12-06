@@ -10,7 +10,7 @@ const messages = [
   "This wasn't supposed to happen.",
 ];
 
-const ErrorPage = ({ error, reset }: { error: Error; reset: () => void }) => {
+const ErrorPage = ({ error }: { error: Error; reset: () => void }) => {
   return (
     <ErrorTemplate
       error={{

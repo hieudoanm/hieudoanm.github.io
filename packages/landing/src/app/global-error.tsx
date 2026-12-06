@@ -12,7 +12,6 @@ const messages = [
 
 const GlobalError = ({
   error,
-  reset,
 }: {
   error: Error & { digest?: string };
   reset: () => void;

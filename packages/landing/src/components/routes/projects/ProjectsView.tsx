@@ -1,7 +1,7 @@
 'use client';
 
 import type { FC } from 'react';
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState, useSyncExternalStore } from 'react';
 import { PiMagnifyingGlass } from 'react-icons/pi';
 import { PROJECTS, PROJECT_SECTIONS } from './data';
 import { ProjectHexGrid } from './HexGrid';
@@ -20,6 +20,27 @@ import {
 } from './ProjectCard';
 
 const VIEW_KEY = 'projects:view';
+const VIEW_EVENT = 'projects:view-change';
+
+const VIEW_MODES: readonly ViewMode[] = ['minimal', 'list', 'gallery', 'hex'];
+
+const subscribeView = (onChange: () => void): (() => void) => {
+  window.addEventListener('storage', onChange);
+  window.addEventListener(VIEW_EVENT, onChange);
+  return () => {
+    window.removeEventListener('storage', onChange);
+    window.removeEventListener(VIEW_EVENT, onChange);
+  };
+};
+
+const getViewSnapshot = (): ViewMode => {
+  const saved = localStorage.getItem(VIEW_KEY);
+  return VIEW_MODES.includes(saved as ViewMode)
+    ? (saved as ViewMode)
+    : 'minimal';
+};
+
+const getViewServerSnapshot = (): ViewMode => 'minimal';
 
 const matchesQuery = (title: string, description: string, q: string): boolean =>
   !q || `${title} ${description}`.toLowerCase().includes(q.toLowerCase());
@@ -27,22 +48,15 @@ const matchesQuery = (title: string, description: string, q: string): boolean =>
 export const ProjectsView: FC = () => {
   const [query, setQuery] = useState('');
   const [section, setSection] = useState<SectionFilter>('All');
-  const [view, setView] = useState<ViewMode>('minimal');
-
-  useEffect(() => {
-    const saved = localStorage.getItem(VIEW_KEY);
-    if (
-      saved === 'minimal' ||
-      saved === 'list' ||
-      saved === 'gallery' ||
-      saved === 'hex'
-    )
-      setView(saved);
-  }, []);
+  const view = useSyncExternalStore(
+    subscribeView,
+    getViewSnapshot,
+    getViewServerSnapshot
+  );
 
   const changeView = (mode: ViewMode): void => {
-    setView(mode);
     localStorage.setItem(VIEW_KEY, mode);
+    window.dispatchEvent(new Event(VIEW_EVENT));
   };
 
   const filtered = useMemo(

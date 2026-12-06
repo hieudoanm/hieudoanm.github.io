@@ -3,7 +3,6 @@ import { PiDownloadSimple } from 'react-icons/pi';
 import { appName, pagesUrl, type DownloadLink } from './data';
 import {
   fileName,
-  fileExt,
   formatSize,
   groupByApp,
   lower,
