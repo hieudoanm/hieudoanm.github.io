@@ -241,50 +241,78 @@
     "app": "companion.claude.ai",
     "platform": "Other",
     "label": "claude-usage-safari.zip",
-    "size": 64406,
+    "size": 64401,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-safari.zip"
   },
   {
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v2.crx",
-    "size": 43109,
+    "size": 43110,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v2.crx"
   },
   {
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v2.xpi",
-    "size": 41802,
+    "size": 41804,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v2.xpi"
   },
   {
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v2.zip",
-    "size": 42204,
+    "size": 42206,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v2.zip"
   },
   {
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v3.crx",
-    "size": 43115,
+    "size": 43116,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v3.crx"
   },
   {
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v3.xpi",
-    "size": 41808,
+    "size": 41810,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v3.xpi"
   },
   {
     "app": "companion.claude.ai",
     "platform": "Browser",
     "label": "claude-usage-v3.zip",
-    "size": 42210,
+    "size": 42212,
     "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/claude-usage-v3.zip"
+  },
+  {
+    "app": "companion.claude.ai",
+    "platform": "macOS",
+    "label": "cli-claude-companion-aarch64-apple-darwin",
+    "size": 8572336,
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/cli-claude-companion-aarch64-apple-darwin"
+  },
+  {
+    "app": "companion.claude.ai",
+    "platform": "macOS",
+    "label": "cli-claude-companion-x86_64-apple-darwin",
+    "size": 9731208,
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/cli-claude-companion-x86_64-apple-darwin"
+  },
+  {
+    "app": "companion.claude.ai",
+    "platform": "Windows",
+    "label": "cli-claude-companion-x86_64-pc-windows-msvc.exe",
+    "size": 7973376,
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/cli-claude-companion-x86_64-pc-windows-msvc.exe"
+  },
+  {
+    "app": "companion.claude.ai",
+    "platform": "Linux",
+    "label": "cli-claude-companion-x86_64-unknown-linux-gnu",
+    "size": 10482832,
+    "url": "https://github.com/hieudoanm/companion.claude.ai/releases/latest/download/cli-claude-companion-x86_64-unknown-linux-gnu"
   },
   {
     "app": "companion.github.com",
@@ -612,49 +640,49 @@
     "app": "companion.instagram.com",
     "platform": "Other",
     "label": "instagram-downloader-safari.zip",
-    "size": 124455,
+    "size": 128342,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-safari.zip"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v2.crx",
-    "size": 100245,
+    "size": 104297,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.crx"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v2.xpi",
-    "size": 98757,
+    "size": 102800,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.xpi"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v2.zip",
-    "size": 99540,
+    "size": 103422,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v2.zip"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v3.crx",
-    "size": 100256,
+    "size": 104308,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.crx"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v3.xpi",
-    "size": 98769,
+    "size": 102812,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.xpi"
   },
   {
     "app": "companion.instagram.com",
     "platform": "Browser",
     "label": "instagram-downloader-v3.zip",
-    "size": 99552,
+    "size": 103434,
     "url": "https://github.com/hieudoanm/companion.instagram.com/releases/latest/download/instagram-downloader-v3.zip"
   },
   {
@@ -829,91 +857,91 @@
     "app": "mars",
     "platform": "macOS",
     "label": "cli-mars-aarch64-apple-darwin",
-    "size": 45792928,
+    "size": 45780016,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/cli-mars-aarch64-apple-darwin"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "cli-mars-x86_64-apple-darwin",
-    "size": 47755352,
+    "size": 47756696,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/cli-mars-x86_64-apple-darwin"
   },
   {
     "app": "mars",
     "platform": "Windows",
     "label": "cli-mars-x86_64-pc-windows-msvc.exe",
-    "size": 41321472,
+    "size": 41326080,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/cli-mars-x86_64-pc-windows-msvc.exe"
   },
   {
     "app": "mars",
     "platform": "Linux",
     "label": "cli-mars-x86_64-unknown-linux-gnu",
-    "size": 59937880,
+    "size": 57299400,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/cli-mars-x86_64-unknown-linux-gnu"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "desktop-mars-aarch64-apple-darwin.app.zip",
-    "size": 15237436,
+    "size": 15239363,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-aarch64-apple-darwin.app.zip"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "desktop-mars-aarch64-apple-darwin.dmg",
-    "size": 15743187,
+    "size": 15743486,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-aarch64-apple-darwin.dmg"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "desktop-mars-x86_64-apple-darwin.app.zip",
-    "size": 16018105,
+    "size": 16013229,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-apple-darwin.app.zip"
   },
   {
     "app": "mars",
     "platform": "macOS",
     "label": "desktop-mars-x86_64-apple-darwin.dmg",
-    "size": 16517551,
+    "size": 16512493,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-apple-darwin.dmg"
   },
   {
     "app": "mars",
     "platform": "Windows",
     "label": "desktop-mars-x86_64-pc-windows-msvc-setup.exe",
-    "size": 10980197,
+    "size": 10976458,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-pc-windows-msvc-setup.exe"
   },
   {
     "app": "mars",
     "platform": "Windows",
     "label": "desktop-mars-x86_64-pc-windows-msvc.msi",
-    "size": 15544320,
+    "size": 15548416,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-pc-windows-msvc.msi"
   },
   {
     "app": "mars",
     "platform": "Linux",
     "label": "desktop-mars-x86_64-unknown-linux-gnu.AppImage",
-    "size": 100870648,
+    "size": 100878840,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-unknown-linux-gnu.AppImage"
   },
   {
     "app": "mars",
     "platform": "Linux",
     "label": "desktop-mars-x86_64-unknown-linux-gnu.deb",
-    "size": 19418210,
+    "size": 19433186,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-unknown-linux-gnu.deb"
   },
   {
     "app": "mars",
     "platform": "Linux",
     "label": "desktop-mars-x86_64-unknown-linux-gnu.rpm",
-    "size": 19422588,
+    "size": 19437477,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/desktop-mars-x86_64-unknown-linux-gnu.rpm"
   },
   {
@@ -969,14 +997,14 @@
     "app": "mars",
     "platform": "VS Code",
     "label": "extension-vscode-mars.vsix",
-    "size": 564201,
+    "size": 564317,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/extension-vscode-mars.vsix"
   },
   {
     "app": "mars",
     "platform": "Zed",
     "label": "extension-zed-mars.tar.gz",
-    "size": 56921,
+    "size": 56929,
     "url": "https://github.com/hieudoanm/mars/releases/latest/download/extension-zed-mars.tar.gz"
   },
   {

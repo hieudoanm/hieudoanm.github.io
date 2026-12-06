@@ -10,7 +10,6 @@ import {
   PiDevices,
   PiFileText,
   PiGithubLogo,
-  PiHandWaving,
   PiHeadphones,
   PiImage,
   PiInstagramLogo,
@@ -87,16 +86,6 @@ export const PROJECTS: Project[] = [
       'Local-first desktop workspace for EEG, MEG, and MRI research data — Tauri + React frontend over Rust crates.',
     url: 'https://hieudoanm.github.io/neuro.imagers/',
     repo: 'https://github.com/hieudoanm/neuro.imagers',
-    section: 'Data Science',
-  },
-  {
-    slug: 'signers',
-    title: 'Signers',
-    icon: PiHandWaving,
-    description:
-      'American Sign Language alphabet recogniser — MediaPipe hand landmarks to a shared Python+Rust dataset contract, classifier training, ONNX export, and realtime webcam inference.',
-    url: 'https://hieudoanm.github.io/signers/',
-    repo: 'https://github.com/hieudoanm/signers',
     section: 'Data Science',
   },
   {
