@@ -28,7 +28,6 @@ import {
   PiSoccerBall,
   PiTable,
   PiTag,
-  PiTerminal,
   PiTextAa,
   PiToolbox,
   PiTranslate,
@@ -51,6 +50,16 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   // Data Science
+  {
+    slug: 'awesome-neuroscience',
+    title: 'Awesome Neuroscience',
+    icon: PiBrain,
+    description:
+      'Curated directory of the neuroscience ecosystem — companies, software, datasets, research and education resources — as structured data plus a searchable static site.',
+    url: 'https://hieudoanm.github.io/awesome-neuroscience/',
+    repo: 'https://github.com/hieudoanm/awesome-neuroscience',
+    section: 'Data Science',
+  },
   {
     slug: 'linguae',
     title: 'Linguae',
@@ -180,16 +189,6 @@ export const PROJECTS: Project[] = [
       'Markdown → static site generator plus a GROBID PDF→Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app — all in Rust.',
     url: 'https://hieudoanm.github.io/markers/',
     repo: 'https://github.com/hieudoanm/markers',
-    section: 'Applications',
-  },
-  {
-    slug: 'monkey',
-    title: 'Monkey',
-    icon: PiTerminal,
-    description:
-      'The Rust-powered developer toolchain for Monkey C / Garmin Connect IQ — CLI, language server, MCP server, VS Code and Zed extensions, SDK build/run/test orchestration.',
-    url: 'https://hieudoanm.github.io/monkey/',
-    repo: 'https://github.com/hieudoanm/monkey',
     section: 'Applications',
   },
   {

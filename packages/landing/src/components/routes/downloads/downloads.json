@@ -1008,55 +1008,6 @@
     "url": "https://github.com/hieudoanm/markers/releases/latest/download/extension-zed-markers.tar.gz"
   },
   {
-    "app": "monkey",
-    "platform": "macOS",
-    "label": "cli-monkey-aarch64-apple-darwin",
-    "size": 2117376,
-    "url": "https://github.com/hieudoanm/monkey/releases/latest/download/cli-monkey-aarch64-apple-darwin"
-  },
-  {
-    "app": "monkey",
-    "platform": "macOS",
-    "label": "cli-monkey-x86_64-apple-darwin",
-    "size": 2221392,
-    "url": "https://github.com/hieudoanm/monkey/releases/latest/download/cli-monkey-x86_64-apple-darwin"
-  },
-  {
-    "app": "monkey",
-    "platform": "Windows",
-    "label": "cli-monkey-x86_64-pc-windows-msvc.exe",
-    "size": 2155008,
-    "url": "https://github.com/hieudoanm/monkey/releases/latest/download/cli-monkey-x86_64-pc-windows-msvc.exe"
-  },
-  {
-    "app": "monkey",
-    "platform": "Linux",
-    "label": "cli-monkey-x86_64-unknown-linux-gnu",
-    "size": 2441048,
-    "url": "https://github.com/hieudoanm/monkey/releases/latest/download/cli-monkey-x86_64-unknown-linux-gnu"
-  },
-  {
-    "app": "monkey",
-    "platform": "JetBrains",
-    "label": "extension-jetbrains-monkey-c-0.0.1.zip",
-    "size": 384885,
-    "url": "https://github.com/hieudoanm/monkey/releases/latest/download/extension-jetbrains-monkey-c-0.0.1.zip"
-  },
-  {
-    "app": "monkey",
-    "platform": "VS Code",
-    "label": "extension-vscode-monkey-c.vsix",
-    "size": 104201,
-    "url": "https://github.com/hieudoanm/monkey/releases/latest/download/extension-vscode-monkey-c.vsix"
-  },
-  {
-    "app": "monkey",
-    "platform": "Zed",
-    "label": "extension-zed-monkey-c.tar.gz",
-    "size": 30977,
-    "url": "https://github.com/hieudoanm/monkey/releases/latest/download/extension-zed-monkey-c.tar.gz"
-  },
-  {
     "app": "neuro.imagers",
     "platform": "macOS",
     "label": "cli-neuro-aarch64-apple-darwin",

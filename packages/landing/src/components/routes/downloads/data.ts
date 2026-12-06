@@ -28,7 +28,6 @@ export const APP_NAMES: Record<string, string> = {
   linguae: 'Linguae',
   mars: 'Mars',
   markers: 'Markers',
-  monkey: 'Monkey',
   'neuro.imagers': 'Neuro Imagers',
   omni: 'Omni',
   'open.deck': 'OpenDeck',

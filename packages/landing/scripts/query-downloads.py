@@ -45,7 +45,6 @@ APPS = [
     "linguae",
     "mars",
     "markers",
-    "monkey",
     "neuro.imagers",
     "omni",
     "open.deck",
