@@ -1,6 +1,7 @@
 import type { IconType } from 'react-icons';
 import {
   PiBank,
+  PiBooks,
   PiBowlFood,
   PiBrain,
   PiBrowser,
@@ -26,7 +27,6 @@ import {
   PiSoccerBall,
   PiTable,
   PiTag,
-  PiTextAa,
   PiToolbox,
   PiTranslate,
   PiWatch,
@@ -271,14 +271,14 @@ export const PROJECTS: Project[] = [
     section: 'Showcase',
   },
   {
-    slug: 'macron',
-    title: 'Macron',
-    icon: PiTextAa,
+    slug: 'docslite',
+    title: 'Docslite',
+    icon: PiBooks,
     description:
-      'WordsAPI → linked markdown knowledge base and an interactive word-relationship graph published on GitHub Pages.',
-    url: 'https://hieudoanm.github.io/macron/',
-    repo: 'https://github.com/hieudoanm/macron',
-    section: 'Showcase',
+      'Embedded document database in a single file — Mongo-ish queries, a CLI, a local studio UI, and a WASM SDK. Rust + redb.',
+    url: 'https://hieudoanm.github.io/docslite/',
+    repo: 'https://github.com/hieudoanm/docslite',
+    section: 'Applications',
   },
   {
     slug: 'svg.maps',
