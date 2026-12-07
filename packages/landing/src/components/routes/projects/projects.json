@@ -17,7 +17,7 @@
   },
   {
     "slug": "companion.garmin.com",
-    "title": "Garmin",
+    "title": "Garmin Companion",
     "description": "Garmin watchfaces: 16 Connect IQ watchface apps for the Forerunner 55 (240\u00d7240 MIP), plus a gallery and docs site.",
     "url": "https://hieudoanm.github.io/companion.garmin.com/",
     "repo": "https://github.com/hieudoanm/companion.garmin.com",
@@ -41,7 +41,7 @@
   },
   {
     "slug": "companion.hacker.news",
-    "title": "Hacker News",
+    "title": "Hacker News Companion",
     "description": "Hacker News companion: browser extension for login/reset pages, a top-posts site, and Tauri mobile apps.",
     "url": "https://hieudoanm.github.io/companion.hacker.news/",
     "repo": "https://github.com/hieudoanm/companion.hacker.news",
@@ -49,7 +49,7 @@
   },
   {
     "slug": "companion.instagram.com",
-    "title": "Instagram",
+    "title": "Instagram Companion",
     "description": "Instagram media downloader: a browser extension that saves post images, carousels, and videos in full resolution via the right-click menu.",
     "url": "https://hieudoanm.github.io/companion.instagram.com/",
     "repo": "https://github.com/hieudoanm/companion.instagram.com",
@@ -57,7 +57,7 @@
   },
   {
     "slug": "companion.spotify.com",
-    "title": "Spotify Wrapped",
+    "title": "Spotify Companion",
     "description": "Privacy-first Spotify Wrapped: analyze your own data export in the browser or via a Rust CLI \u2014 top artists, streaks, and listening personality, zero uploads.",
     "url": "https://hieudoanm.github.io/companion.spotify.com/",
     "repo": "https://github.com/hieudoanm/companion.spotify.com",
@@ -65,7 +65,7 @@
   },
   {
     "slug": "companion.youtube.com",
-    "title": "YouTube",
+    "title": "YouTube Companion",
     "description": "YouTube companion: a browser extension that hides Shorts everywhere and adds watch-page quick actions (Not interested, Save to Watch Later).",
     "url": "https://hieudoanm.github.io/companion.youtube.com/",
     "repo": "https://github.com/hieudoanm/companion.youtube.com",

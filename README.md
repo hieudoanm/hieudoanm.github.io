@@ -1,21 +1,51 @@
-# `hieudoanm.github.io`
+# hieudoanm.github.io
 
-[![CI](https://github.com/hieudoanm/hieudoanm.github.io/actions/workflows/ci-github-pages.yaml/badge.svg?branch=master)](https://github.com/hieudoanm/hieudoanm.github.io/actions/workflows/ci-github-pages.yaml?branch=master) [![License: GPLv3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
+[![CI](https://github.com/hieudoanm/hieudoanm.github.io/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/hieudoanm/hieudoanm.github.io/actions/workflows/ci.yaml?branch=master) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Topics: `github-pages`, `organization`, `monorepo`
+Topics: `github-pages`, `nextjs`, `personal-site`, `monorepo`, `pnpm`
 
-## [Open Releases (1)](https://hieudoanm.github.io/)
+Personal site and project portfolio — resume at `/`, project showcase at
+`/projects`. Deployed to GitHub Pages at <https://hieudoanm.github.io/>.
 
-| No  | Platform | Category  | Name | Open              | Releases                  |
-| --- | -------- | --------- | ---- | ----------------- | ------------------------- |
-| 01  | Hybrid   | Utilities | Docs | [Open][open-docs] | [Releases][releases-docs] |
+![hieudoanm.github.io](assets/branding/png/og.png)
 
----
+## Features
 
-<!-- Open -->
+- **Resume home** — profile, experience, and selected projects rendered at `/`.
+- **Projects showcase** — 30+ public projects at `/projects`, grouped into
+  Companion, Data Science, Developer Tools, Showcase, and Utilities sections
+  with card/grid/list views. Source data lives in
+  `packages/landing/public/projects/projects.csv`.
+- **PWA** — manifest, service worker, and a full PNG icon set generated from
+  the canonical branding in `assets/`.
+- **Static export** — Next.js `output: "export"`, no server features; CI
+  builds `packages/landing/out/` and deploys to GitHub Pages on `master`.
 
-[open-docs]: https://hieudoanm.github.io/
+## Get Started
 
-<!-- Releases -->
+```bash
+pnpm install
+pnpm --filter @hieudoanm.github.io/landing dev    # or: pnpm dev
+pnpm typecheck && pnpm lint && pnpm test && pnpm build
+```
 
-[releases-docs]: https://github.com/hieudoanm/hieudoanm.github.io/releases/tag/app-hybrid-utilities-docs-latest
+Branding is sourced from `assets/branding/svg/` — after editing an SVG run:
+
+```bash
+assets/svg-to-png.sh   # SVG -> PNG renders (needs librsvg)
+assets/sync-assets.sh  # branding -> packages/landing/public (needs magick for favicon.ico)
+```
+
+## Repository layout
+
+```txt
+packages/landing/   # Next.js static-export site -> GitHub Pages
+assets/             # canonical branding SVG/PNG sources + sync scripts
+examples/           # runnable multi-file configs (Docker, CI, nginx)
+.agents/ .skills/   # agent personas, workflows, and stack playbooks
+docs/               # product spec set (00-12)
+```
+
+## License
+
+[MIT](LICENSE)

@@ -2023,12 +2023,12 @@
         "start": {
           "line": 21,
           "column": 9,
-          "byte": 745
+          "byte": 765
         },
         "end": {
           "line": 24,
           "column": 4,
-          "byte": 836
+          "byte": 856
         }
       },
       "language": "tsx",
@@ -2050,7 +2050,7 @@
         "end": {
           "line": 18,
           "column": 2,
-          "byte": 688
+          "byte": 708
         }
       },
       "language": "tsx",
@@ -3847,14 +3847,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 152,
+          "line": 154,
           "column": 9,
-          "byte": 4590
+          "byte": 4639
         },
         "end": {
-          "line": 152,
+          "line": 154,
           "column": 28,
-          "byte": 4609
+          "byte": 4658
         }
       },
       "language": "tsx",
@@ -3869,14 +3869,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 14,
+          "line": 15,
           "column": 14,
-          "byte": 283
+          "byte": 303
         },
         "end": {
-          "line": 19,
+          "line": 21,
           "column": 2,
-          "byte": 453
+          "byte": 502
         }
       },
       "language": "tsx",
@@ -3891,14 +3891,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 96,
+          "line": 98,
           "column": 9,
-          "byte": 2749
+          "byte": 2798
         },
         "end": {
-          "line": 96,
+          "line": 98,
           "column": 28,
-          "byte": 2768
+          "byte": 2817
         }
       },
       "language": "tsx",
@@ -3913,14 +3913,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 33,
+          "line": 35,
           "column": 7,
-          "byte": 972
+          "byte": 1021
         },
         "end": {
-          "line": 34,
+          "line": 36,
           "column": 189,
-          "byte": 1172
+          "byte": 1221
         }
       },
       "language": "tsx",
@@ -4047,12 +4047,12 @@
         "start": {
           "line": 141,
           "column": 17,
-          "byte": 4545
+          "byte": 4555
         },
         "end": {
           "line": 141,
           "column": 67,
-          "byte": 4595
+          "byte": 4605
         }
       },
       "language": "tsx",
@@ -4289,12 +4289,12 @@
         "start": {
           "line": 58,
           "column": 14,
-          "byte": 929
+          "byte": 941
         },
         "end": {
           "line": 92,
           "column": 2,
-          "byte": 1912
+          "byte": 1924
         }
       },
       "language": "typescript",
@@ -4311,12 +4311,12 @@
         "start": {
           "line": 94,
           "column": 14,
-          "byte": 1928
+          "byte": 1940
         },
         "end": {
-          "line": 99,
+          "line": 100,
           "column": 2,
-          "byte": 2038
+          "byte": 2063
         }
       },
       "language": "typescript",
@@ -75974,12 +75974,12 @@
         "start": {
           "line": 28,
           "column": 7,
-          "byte": 913
+          "byte": 933
         },
         "end": {
           "line": 28,
           "column": 73,
-          "byte": 979
+          "byte": 999
         }
       },
       "language": "tsx",
@@ -75996,12 +75996,12 @@
         "start": {
           "line": 20,
           "column": 7,
-          "byte": 697
+          "byte": 717
         },
         "end": {
           "line": 26,
           "column": 2,
-          "byte": 904
+          "byte": 924
         }
       },
       "language": "tsx",
@@ -77094,14 +77094,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 36,
+          "line": 38,
           "column": 7,
-          "byte": 1181
+          "byte": 1230
         },
         "end": {
-          "line": 69,
+          "line": 71,
           "column": 2,
-          "byte": 2084
+          "byte": 2133
         }
       },
       "language": "tsx",
@@ -77116,14 +77116,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 105,
+          "line": 107,
           "column": 14,
-          "byte": 2966
+          "byte": 3015
         },
         "end": {
-          "line": 125,
+          "line": 127,
           "column": 2,
-          "byte": 3674
+          "byte": 3723
         }
       },
       "language": "tsx",
@@ -77138,14 +77138,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 71,
+          "line": 73,
           "column": 7,
-          "byte": 2093
+          "byte": 2142
         },
         "end": {
-          "line": 90,
+          "line": 92,
           "column": 2,
-          "byte": 2638
+          "byte": 2687
         }
       },
       "language": "tsx",
@@ -77160,14 +77160,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 127,
+          "line": 129,
           "column": 14,
-          "byte": 3690
+          "byte": 3739
         },
         "end": {
-          "line": 149,
+          "line": 151,
           "column": 2,
-          "byte": 4500
+          "byte": 4549
         }
       },
       "language": "tsx",
@@ -77182,14 +77182,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 151,
+          "line": 153,
           "column": 14,
-          "byte": 4516
+          "byte": 4565
         },
         "end": {
-          "line": 171,
+          "line": 173,
           "column": 2,
-          "byte": 5141
+          "byte": 5190
         }
       },
       "language": "tsx",
@@ -77204,14 +77204,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 173,
+          "line": 175,
           "column": 14,
-          "byte": 5157
+          "byte": 5206
         },
         "end": {
-          "line": 189,
+          "line": 191,
           "column": 2,
-          "byte": 5665
+          "byte": 5714
         }
       },
       "language": "tsx",
@@ -77226,14 +77226,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 92,
+          "line": 94,
           "column": 7,
-          "byte": 2647
+          "byte": 2696
         },
         "end": {
-          "line": 103,
+          "line": 105,
           "column": 2,
-          "byte": 2950
+          "byte": 2999
         }
       },
       "language": "tsx",
@@ -77248,14 +77248,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 24,
+          "line": 26,
           "column": 7,
-          "byte": 551
+          "byte": 600
         },
         "end": {
-          "line": 25,
+          "line": 27,
           "column": 123,
-          "byte": 709
+          "byte": 758
         }
       },
       "language": "tsx",
@@ -77270,14 +77270,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 27,
+          "line": 29,
           "column": 7,
-          "byte": 718
+          "byte": 767
         },
         "end": {
-          "line": 28,
+          "line": 30,
           "column": 81,
-          "byte": 833
+          "byte": 882
         }
       },
       "language": "tsx",
@@ -77292,14 +77292,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 30,
+          "line": 32,
           "column": 7,
-          "byte": 842
+          "byte": 891
         },
         "end": {
-          "line": 31,
+          "line": 33,
           "column": 81,
-          "byte": 963
+          "byte": 1012
         }
       },
       "language": "tsx",
@@ -77314,14 +77314,14 @@
       "file": "packages/landing/src/components/routes/projects/ProjectCard.tsx",
       "range": {
         "start": {
-          "line": 21,
+          "line": 23,
           "column": 7,
-          "byte": 462
+          "byte": 511
         },
         "end": {
-          "line": 22,
+          "line": 24,
           "column": 45,
-          "byte": 542
+          "byte": 591
         }
       },
       "language": "tsx",
@@ -77343,7 +77343,7 @@
         "end": {
           "line": 175,
           "column": 2,
-          "byte": 5758
+          "byte": 5768
         }
       },
       "language": "tsx",
@@ -164304,12 +164304,12 @@
         "start": {
           "line": 39,
           "column": 8,
-          "byte": 614
+          "byte": 626
         },
         "end": {
           "line": 47,
           "column": 2,
-          "byte": 767
+          "byte": 779
         }
       },
       "language": "typescript",
@@ -164326,12 +164326,12 @@
         "start": {
           "line": 49,
           "column": 8,
-          "byte": 776
+          "byte": 788
         },
         "end": {
           "line": 56,
           "column": 2,
-          "byte": 914
+          "byte": 926
         }
       },
       "language": "typescript",
@@ -215778,12 +215778,12 @@
         "start": {
           "line": 43,
           "column": 3,
-          "byte": 687
+          "byte": 699
         },
         "end": {
           "line": 43,
           "column": 22,
-          "byte": 706
+          "byte": 718
         }
       },
       "language": "typescript",
@@ -215800,12 +215800,12 @@
         "start": {
           "line": 42,
           "column": 3,
-          "byte": 669
+          "byte": 681
         },
         "end": {
           "line": 42,
           "column": 17,
-          "byte": 683
+          "byte": 695
         }
       },
       "language": "typescript",
@@ -215822,12 +215822,12 @@
         "start": {
           "line": 45,
           "column": 3,
-          "byte": 725
+          "byte": 737
         },
         "end": {
           "line": 45,
           "column": 15,
-          "byte": 737
+          "byte": 749
         }
       },
       "language": "typescript",
@@ -215844,12 +215844,12 @@
         "start": {
           "line": 46,
           "column": 3,
-          "byte": 741
+          "byte": 753
         },
         "end": {
           "line": 46,
           "column": 26,
-          "byte": 764
+          "byte": 776
         }
       },
       "language": "typescript",
@@ -215866,12 +215866,12 @@
         "start": {
           "line": 40,
           "column": 3,
-          "byte": 636
+          "byte": 648
         },
         "end": {
           "line": 40,
           "column": 15,
-          "byte": 648
+          "byte": 660
         }
       },
       "language": "typescript",
@@ -215888,12 +215888,12 @@
         "start": {
           "line": 41,
           "column": 3,
-          "byte": 652
+          "byte": 664
         },
         "end": {
           "line": 41,
           "column": 16,
-          "byte": 665
+          "byte": 677
         }
       },
       "language": "typescript",
@@ -215910,12 +215910,12 @@
         "start": {
           "line": 44,
           "column": 3,
-          "byte": 710
+          "byte": 722
         },
         "end": {
           "line": 44,
           "column": 14,
-          "byte": 721
+          "byte": 733
         }
       },
       "language": "typescript",
@@ -215932,12 +215932,12 @@
         "start": {
           "line": 52,
           "column": 3,
-          "byte": 834
+          "byte": 846
         },
         "end": {
           "line": 52,
           "column": 22,
-          "byte": 853
+          "byte": 865
         }
       },
       "language": "typescript",
@@ -215954,12 +215954,12 @@
         "start": {
           "line": 54,
           "column": 3,
-          "byte": 872
+          "byte": 884
         },
         "end": {
           "line": 54,
           "column": 15,
-          "byte": 884
+          "byte": 896
         }
       },
       "language": "typescript",
@@ -215976,12 +215976,12 @@
         "start": {
           "line": 55,
           "column": 3,
-          "byte": 888
+          "byte": 900
         },
         "end": {
           "line": 55,
           "column": 26,
-          "byte": 911
+          "byte": 923
         }
       },
       "language": "typescript",
@@ -215998,12 +215998,12 @@
         "start": {
           "line": 50,
           "column": 3,
-          "byte": 801
+          "byte": 813
         },
         "end": {
           "line": 50,
           "column": 15,
-          "byte": 813
+          "byte": 825
         }
       },
       "language": "typescript",
@@ -216020,12 +216020,12 @@
         "start": {
           "line": 51,
           "column": 3,
-          "byte": 817
+          "byte": 829
         },
         "end": {
           "line": 51,
           "column": 16,
-          "byte": 830
+          "byte": 842
         }
       },
       "language": "typescript",
@@ -216042,12 +216042,12 @@
         "start": {
           "line": 53,
           "column": 3,
-          "byte": 857
+          "byte": 869
         },
         "end": {
           "line": 53,
           "column": 14,
-          "byte": 868
+          "byte": 880
         }
       },
       "language": "typescript",
@@ -225203,8 +225203,8 @@
         },
         "end": {
           "line": 37,
-          "column": 67,
-          "byte": 605
+          "column": 79,
+          "byte": 617
         }
       },
       "language": "typescript",
@@ -622207,9 +622207,9 @@
             "byte": 78
           },
           "end": {
-            "line": 11,
+            "line": 12,
             "column": 25,
-            "byte": 213
+            "byte": 233
           }
         }
       ]
@@ -622223,14 +622223,14 @@
       "sites": [
         {
           "start": {
-            "line": 12,
+            "line": 13,
             "column": 1,
-            "byte": 214
+            "byte": 234
           },
           "end": {
-            "line": 12,
+            "line": 13,
             "column": 55,
-            "byte": 268
+            "byte": 288
           }
         }
       ]
@@ -755711,12 +755711,12 @@
           "start": {
             "line": 28,
             "column": 52,
-            "byte": 958
+            "byte": 978
           },
           "end": {
             "line": 28,
             "column": 69,
-            "byte": 975
+            "byte": 995
           }
         }
       ]
@@ -755732,12 +755732,12 @@
           "start": {
             "line": 25,
             "column": 10,
-            "byte": 847
+            "byte": 867
           },
           "end": {
             "line": 25,
             "column": 48,
-            "byte": 885
+            "byte": 905
           }
         }
       ]
@@ -755753,12 +755753,12 @@
           "start": {
             "line": 21,
             "column": 16,
-            "byte": 752
+            "byte": 772
           },
           "end": {
             "line": 24,
             "column": 4,
-            "byte": 836
+            "byte": 856
           }
         }
       ]
@@ -755774,12 +755774,12 @@
           "start": {
             "line": 22,
             "column": 5,
-            "byte": 767
+            "byte": 787
           },
           "end": {
             "line": 22,
             "column": 18,
-            "byte": 780
+            "byte": 800
           }
         }
       ]
@@ -755795,12 +755795,12 @@
           "start": {
             "line": 25,
             "column": 21,
-            "byte": 858
+            "byte": 878
           },
           "end": {
             "line": 25,
             "column": 47,
-            "byte": 884
+            "byte": 904
           }
         }
       ]
@@ -760116,14 +760116,14 @@
       "sites": [
         {
           "start": {
-            "line": 45,
+            "line": 47,
             "column": 14,
-            "byte": 1529
+            "byte": 1578
           },
           "end": {
-            "line": 45,
+            "line": 47,
             "column": 35,
-            "byte": 1550
+            "byte": 1599
           }
         }
       ]
@@ -760137,14 +760137,14 @@
       "sites": [
         {
           "start": {
-            "line": 39,
+            "line": 41,
             "column": 13,
-            "byte": 1314
+            "byte": 1363
           },
           "end": {
-            "line": 39,
+            "line": 41,
             "column": 33,
-            "byte": 1334
+            "byte": 1383
           }
         }
       ]
@@ -760158,14 +760158,14 @@
       "sites": [
         {
           "start": {
-            "line": 60,
+            "line": 62,
             "column": 14,
-            "byte": 1912
+            "byte": 1961
           },
           "end": {
-            "line": 60,
+            "line": 62,
             "column": 40,
-            "byte": 1938
+            "byte": 1987
           }
         }
       ]
@@ -760179,14 +760179,14 @@
       "sites": [
         {
           "start": {
-            "line": 25,
+            "line": 27,
             "column": 35,
-            "byte": 621
+            "byte": 670
           },
           "end": {
-            "line": 25,
+            "line": 27,
             "column": 49,
-            "byte": 635
+            "byte": 684
           }
         }
       ]
@@ -760200,14 +760200,14 @@
       "sites": [
         {
           "start": {
-            "line": 28,
+            "line": 30,
             "column": 35,
-            "byte": 787
+            "byte": 836
           },
           "end": {
-            "line": 28,
+            "line": 30,
             "column": 49,
-            "byte": 801
+            "byte": 850
           }
         }
       ]
@@ -760221,14 +760221,14 @@
       "sites": [
         {
           "start": {
-            "line": 31,
+            "line": 33,
             "column": 54,
-            "byte": 936
+            "byte": 985
           },
           "end": {
-            "line": 31,
+            "line": 33,
             "column": 68,
-            "byte": 950
+            "byte": 999
           }
         }
       ]
@@ -760242,14 +760242,14 @@
       "sites": [
         {
           "start": {
-            "line": 22,
+            "line": 24,
             "column": 3,
-            "byte": 500
+            "byte": 549
           },
           "end": {
-            "line": 22,
+            "line": 24,
             "column": 33,
-            "byte": 530
+            "byte": 579
           }
         }
       ]
@@ -760263,14 +760263,14 @@
       "sites": [
         {
           "start": {
-            "line": 22,
+            "line": 24,
             "column": 3,
-            "byte": 500
+            "byte": 549
           },
           "end": {
-            "line": 22,
+            "line": 24,
             "column": 39,
-            "byte": 536
+            "byte": 585
           }
         }
       ]
@@ -760284,14 +760284,14 @@
       "sites": [
         {
           "start": {
-            "line": 22,
+            "line": 24,
             "column": 3,
-            "byte": 500
+            "byte": 549
           },
           "end": {
-            "line": 22,
+            "line": 24,
             "column": 17,
-            "byte": 514
+            "byte": 563
           }
         }
       ]
@@ -760307,12 +760307,12 @@
           "start": {
             "line": 120,
             "column": 32,
-            "byte": 3855
+            "byte": 3865
           },
           "end": {
             "line": 120,
             "column": 56,
-            "byte": 3879
+            "byte": 3889
           }
         }
       ]
@@ -760385,12 +760385,12 @@
           "start": {
             "line": 141,
             "column": 28,
-            "byte": 4556
+            "byte": 4566
           },
           "end": {
             "line": 141,
             "column": 67,
-            "byte": 4595
+            "byte": 4605
           }
         }
       ]
@@ -760430,48 +760430,48 @@
           "start": {
             "line": 140,
             "column": 9,
-            "byte": 4500
+            "byte": 4510
           },
           "end": {
             "line": 171,
             "column": 11,
-            "byte": 5731
+            "byte": 5741
           }
         },
         {
           "start": {
             "line": 152,
             "column": 20,
-            "byte": 5021
+            "byte": 5031
           },
           "end": {
             "line": 154,
             "column": 21,
-            "byte": 5142
+            "byte": 5152
           }
         },
         {
           "start": {
             "line": 158,
             "column": 20,
-            "byte": 5278
+            "byte": 5288
           },
           "end": {
             "line": 160,
             "column": 21,
-            "byte": 5403
+            "byte": 5413
           }
         },
         {
           "start": {
             "line": 164,
             "column": 20,
-            "byte": 5515
+            "byte": 5525
           },
           "end": {
             "line": 166,
             "column": 21,
-            "byte": 5643
+            "byte": 5653
           }
         }
       ]
@@ -1001858,12 +1001858,12 @@
           "start": {
             "line": 42,
             "column": 9,
-            "byte": 675
+            "byte": 687
           },
           "end": {
             "line": 42,
             "column": 17,
-            "byte": 683
+            "byte": 695
           }
         }
       ]
@@ -1001879,12 +1001879,12 @@
           "start": {
             "line": 46,
             "column": 12,
-            "byte": 750
+            "byte": 762
           },
           "end": {
             "line": 46,
             "column": 26,
-            "byte": 764
+            "byte": 776
           }
         }
       ]
@@ -1001900,12 +1001900,12 @@
           "start": {
             "line": 55,
             "column": 12,
-            "byte": 897
+            "byte": 909
           },
           "end": {
             "line": 55,
             "column": 26,
-            "byte": 911
+            "byte": 923
           }
         }
       ]
@@ -1051905,12 +1051905,12 @@
           "start": {
             "line": 28,
             "column": 21,
-            "byte": 927
+            "byte": 947
           },
           "end": {
             "line": 28,
             "column": 23,
-            "byte": 929
+            "byte": 949
           }
         }
       ]
@@ -1054467,14 +1054467,14 @@
       "sites": [
         {
           "start": {
-            "line": 14,
+            "line": 15,
             "column": 29,
-            "byte": 298
+            "byte": 318
           },
           "end": {
-            "line": 14,
+            "line": 15,
             "column": 35,
-            "byte": 304
+            "byte": 324
           }
         }
       ]
@@ -1054488,26 +1054488,26 @@
       "sites": [
         {
           "start": {
-            "line": 14,
+            "line": 15,
             "column": 52,
-            "byte": 321
+            "byte": 341
           },
           "end": {
-            "line": 14,
+            "line": 15,
             "column": 60,
-            "byte": 329
+            "byte": 349
           }
         },
         {
           "start": {
-            "line": 176,
+            "line": 178,
             "column": 10,
-            "byte": 5221
+            "byte": 5270
           },
           "end": {
-            "line": 176,
+            "line": 178,
             "column": 18,
-            "byte": 5229
+            "byte": 5278
           }
         }
       ]
@@ -1054521,86 +1054521,86 @@
       "sites": [
         {
           "start": {
-            "line": 36,
+            "line": 38,
             "column": 19,
-            "byte": 1193
+            "byte": 1242
           },
           "end": {
-            "line": 36,
+            "line": 38,
             "column": 21,
-            "byte": 1195
+            "byte": 1244
           }
         },
         {
           "start": {
-            "line": 71,
+            "line": 73,
             "column": 21,
-            "byte": 2107
+            "byte": 2156
           },
           "end": {
-            "line": 71,
+            "line": 73,
             "column": 23,
-            "byte": 2109
+            "byte": 2158
           }
         },
         {
           "start": {
-            "line": 92,
+            "line": 94,
             "column": 14,
-            "byte": 2654
+            "byte": 2703
           },
           "end": {
-            "line": 92,
+            "line": 94,
             "column": 16,
-            "byte": 2656
+            "byte": 2705
           }
         },
         {
           "start": {
-            "line": 105,
+            "line": 107,
             "column": 27,
-            "byte": 2979
+            "byte": 3028
           },
           "end": {
-            "line": 105,
+            "line": 107,
             "column": 29,
-            "byte": 2981
+            "byte": 3030
           }
         },
         {
           "start": {
-            "line": 127,
+            "line": 129,
             "column": 31,
-            "byte": 3707
+            "byte": 3756
           },
           "end": {
-            "line": 127,
+            "line": 129,
             "column": 33,
-            "byte": 3709
+            "byte": 3758
           }
         },
         {
           "start": {
-            "line": 151,
+            "line": 153,
             "column": 34,
-            "byte": 4536
+            "byte": 4585
           },
           "end": {
-            "line": 151,
+            "line": 153,
             "column": 36,
-            "byte": 4538
+            "byte": 4587
           }
         },
         {
           "start": {
-            "line": 173,
+            "line": 175,
             "column": 30,
-            "byte": 5173
+            "byte": 5222
           },
           "end": {
-            "line": 173,
+            "line": 175,
             "column": 32,
-            "byte": 5175
+            "byte": 5224
           }
         }
       ]
@@ -1054614,74 +1054614,74 @@
       "sites": [
         {
           "start": {
-            "line": 36,
+            "line": 38,
             "column": 33,
-            "byte": 1207
+            "byte": 1256
           },
           "end": {
-            "line": 36,
+            "line": 38,
             "column": 40,
-            "byte": 1214
+            "byte": 1263
           }
         },
         {
           "start": {
-            "line": 71,
+            "line": 73,
             "column": 35,
-            "byte": 2121
+            "byte": 2170
           },
           "end": {
-            "line": 71,
+            "line": 73,
             "column": 42,
-            "byte": 2128
+            "byte": 2177
           }
         },
         {
           "start": {
-            "line": 92,
+            "line": 94,
             "column": 28,
-            "byte": 2668
+            "byte": 2717
           },
           "end": {
-            "line": 92,
+            "line": 94,
             "column": 35,
-            "byte": 2675
+            "byte": 2724
           }
         },
         {
           "start": {
-            "line": 105,
+            "line": 107,
             "column": 41,
-            "byte": 2993
+            "byte": 3042
           },
           "end": {
-            "line": 105,
+            "line": 107,
             "column": 48,
-            "byte": 3000
+            "byte": 3049
           }
         },
         {
           "start": {
-            "line": 127,
+            "line": 129,
             "column": 45,
-            "byte": 3721
+            "byte": 3770
           },
           "end": {
-            "line": 127,
+            "line": 129,
             "column": 52,
-            "byte": 3728
+            "byte": 3777
           }
         },
         {
           "start": {
-            "line": 151,
+            "line": 153,
             "column": 48,
-            "byte": 4550
+            "byte": 4599
           },
           "end": {
-            "line": 151,
+            "line": 153,
             "column": 55,
-            "byte": 4557
+            "byte": 4606
           }
         }
       ]
@@ -1054695,14 +1054695,14 @@
       "sites": [
         {
           "start": {
-            "line": 14,
+            "line": 15,
             "column": 36,
-            "byte": 305
+            "byte": 325
           },
           "end": {
-            "line": 14,
+            "line": 15,
             "column": 50,
-            "byte": 319
+            "byte": 339
           }
         }
       ]
@@ -1055040,12 +1055040,12 @@
           "start": {
             "line": 58,
             "column": 29,
-            "byte": 944
+            "byte": 956
           },
           "end": {
             "line": 58,
             "column": 35,
-            "byte": 950
+            "byte": 962
           }
         }
       ]
@@ -1055061,12 +1055061,12 @@
           "start": {
             "line": 58,
             "column": 44,
-            "byte": 959
+            "byte": 971
           },
           "end": {
             "line": 58,
             "column": 52,
-            "byte": 967
+            "byte": 979
           }
         }
       ]
@@ -1055082,12 +1055082,12 @@
           "start": {
             "line": 94,
             "column": 32,
-            "byte": 1946
+            "byte": 1958
           },
           "end": {
             "line": 94,
             "column": 46,
-            "byte": 1960
+            "byte": 1972
           }
         }
       ]
@@ -1220057,6 +1220057,25 @@
     {
       "severity": "warning",
       "kind": "unresolved_import",
+      "message": "cannot resolve import `./LICENSE`",
+      "file": "README.md",
+      "range": {
+        "start": {
+          "line": 1,
+          "column": 1,
+          "byte": 1965
+        },
+        "end": {
+          "line": 1,
+          "column": 2,
+          "byte": 1966
+        }
+      },
+      "language": "markdown"
+    },
+    {
+      "severity": "warning",
+      "kind": "unresolved_import",
       "message": "cannot resolve import `../LICENSE`",
       "file": "docs/README.md",
       "range": {
@@ -1222589,7 +1222608,7 @@
     "edges": 62655,
     "symbols": 10593,
     "unresolvedEdges": 2854,
-    "diagnostics": 471,
+    "diagnostics": 472,
     "byNodeKind": {
       "class": 35,
       "constant": 1449,
