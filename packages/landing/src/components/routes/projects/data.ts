@@ -34,7 +34,7 @@ import {
 } from 'react-icons/pi';
 
 export type ProjectSection =
-  'Data Science' | 'Applications' | 'Showcase' | 'Companion Apps';
+  'Companion' | 'Data Science' | 'Developer Tools' | 'Showcase' | 'Utilities';
 
 export interface Project {
   slug: string;
@@ -92,8 +92,9 @@ export const PROJECT_ICONS: Record<string, IconType> = {
 };
 
 export const PROJECT_SECTIONS: ProjectSection[] = [
+  'Companion',
   'Data Science',
-  'Applications',
+  'Developer Tools',
   'Showcase',
-  'Companion Apps',
+  'Utilities',
 ];

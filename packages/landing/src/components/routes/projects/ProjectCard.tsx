@@ -8,14 +8,16 @@ import {
   PiGlobe,
   PiPuzzlePiece,
   PiSparkle,
+  PiTerminalWindow,
 } from 'react-icons/pi';
 import type { Project, ProjectSection } from './data';
 
 export const SECTION_ICONS: Record<ProjectSection, IconType> = {
+  'Developer Tools': PiTerminalWindow,
   'Data Science': PiChartBar,
-  Applications: PiAppWindow,
+  Utilities: PiAppWindow,
   Showcase: PiSparkle,
-  'Companion Apps': PiPuzzlePiece,
+  Companion: PiPuzzlePiece,
 };
 
 const repoName = (url: string): string =>

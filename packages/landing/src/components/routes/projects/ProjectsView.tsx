@@ -97,8 +97,8 @@ export const ProjectsView: FC<{ rows: ProjectRow[] }> = ({ rows }) => {
         <span className="badge badge-primary mb-6 rounded-full">Portfolio</span>
         <h1 className="mb-4 text-4xl md:text-5xl">Projects</h1>
         <p className="text-base-content/80 max-w-2xl text-sm leading-relaxed">
-          {projects.length} public projects — data science, applications,
-          showcase pieces, and companion apps. Source on{' '}
+          {projects.length} public projects — companions, data science,
+          developer tools, showcase pieces, and utilities. Source on{' '}
           <a
             href="https://github.com/hieudoanm?tab=repositories"
             target="_blank"

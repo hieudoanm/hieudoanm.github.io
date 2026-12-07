@@ -2,17 +2,6 @@ import type { ResumeProject } from './types';
 
 export const RESUME_PROJECTS: ResumeProject[] = [
   {
-    name: 'Mars',
-    description:
-      'Interactive computing platform — notebook and machine-learning studio in Rust with a Tauri desktop app.',
-    highlights: [
-      'Combines a notebook and machine-learning studio in a single desktop app',
-      'Rust core packaged through Tauri for native performance',
-      'TypeScript frontend for interactive data exploration',
-    ],
-    url: 'https://github.com/hieudoanm/mars',
-  },
-  {
     name: 'Backers',
     description:
       'Back-end as a Service in a single Rust binary — auth, document DB on SQLite, realtime, webhooks, cron, secrets and an MCP server.',
@@ -22,6 +11,28 @@ export const RESUME_PROJECTS: ResumeProject[] = [
       'Self-contained deployment with no external services required',
     ],
     url: 'https://github.com/hieudoanm/backers',
+  },
+  {
+    name: 'Linguae',
+    description:
+      'Language detection with a local character-level model — CLI and desktop app, no cloud, no pretrained weights.',
+    highlights: [
+      'Character-level language detection model running fully on-device',
+      'Ships as both a CLI and a Tauri desktop app',
+      'No cloud calls and no pretrained weights',
+    ],
+    url: 'https://github.com/hieudoanm/linguae',
+  },
+  {
+    name: 'Mars',
+    description:
+      'Interactive computing platform — notebook and machine-learning studio in Rust with a Tauri desktop app.',
+    highlights: [
+      'Combines a notebook and machine-learning studio in a single desktop app',
+      'Rust core packaged through Tauri for native performance',
+      'TypeScript frontend for interactive data exploration',
+    ],
+    url: 'https://github.com/hieudoanm/mars',
   },
   {
     name: 'Neuro Imagers',
@@ -44,17 +55,6 @@ export const RESUME_PROJECTS: ResumeProject[] = [
       'Rust implementation built for CI-time budgets',
     ],
     url: 'https://github.com/hieudoanm/tracers',
-  },
-  {
-    name: 'Linguae',
-    description:
-      'Language detection with a local character-level model — CLI and desktop app, no cloud, no pretrained weights.',
-    highlights: [
-      'Character-level language detection model running fully on-device',
-      'Ships as both a CLI and a Tauri desktop app',
-      'No cloud calls and no pretrained weights',
-    ],
-    url: 'https://github.com/hieudoanm/linguae',
   },
   {
     name: 'Vectors',
