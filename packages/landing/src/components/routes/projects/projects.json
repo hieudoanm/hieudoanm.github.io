@@ -104,6 +104,14 @@
     "section": "Data Science"
   },
   {
+    "slug": "ploras",
+    "title": "Ploras",
+    "description": "Prognosis and recovery-prediction research platform for stroke \u2014 publication corpus, citation graph, and model pipelines inspired by the UCL PLORAS project.",
+    "url": "https://hieudoanm.github.io/ploras/",
+    "repo": "https://github.com/hieudoanm/ploras",
+    "section": "Data Science"
+  },
+  {
     "slug": "soccers",
     "title": "Soccers",
     "description": "Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts.",

@@ -56,6 +56,7 @@ export interface ProjectRow {
 }
 
 export const PROJECT_ICONS: Record<string, IconType> = {
+  ploras: PiBrain,
   'awesome-neuroscience': PiBrain,
   linguae: PiTranslate,
   mars: PiPlanet,
