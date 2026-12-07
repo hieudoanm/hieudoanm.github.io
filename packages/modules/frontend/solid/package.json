@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@lodashx/ts": "workspace:*",
-    "@ton/crypto": "3.3.0",
+    "@ton/crypto": "4.0.0",
     "@ton/ton": "16.3.0",
     "buffer": "6.0.3",
     "solid-js": "2.0.5"
