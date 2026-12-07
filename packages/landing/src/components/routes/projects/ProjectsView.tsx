@@ -2,8 +2,9 @@
 
 import type { FC } from 'react';
 import { useMemo, useState, useSyncExternalStore } from 'react';
-import { PiMagnifyingGlass } from 'react-icons/pi';
-import { PROJECTS, PROJECT_SECTIONS } from './data';
+import { PiBooks, PiMagnifyingGlass } from 'react-icons/pi';
+import { PROJECT_ICONS, PROJECT_SECTIONS } from './data';
+import type { Project, ProjectRow } from './data';
 import { ProjectHexGrid } from './HexGrid';
 import {
   FilterTabs,
@@ -45,7 +46,12 @@ const getViewServerSnapshot = (): ViewMode => 'minimal';
 const matchesQuery = (title: string, description: string, q: string): boolean =>
   !q || `${title} ${description}`.toLowerCase().includes(q.toLowerCase());
 
-export const ProjectsView: FC = () => {
+export const ProjectsView: FC<{ rows: ProjectRow[] }> = ({ rows }) => {
+  const projects = useMemo<Project[]>(
+    () =>
+      rows.map((row) => ({ ...row, icon: PROJECT_ICONS[row.slug] ?? PiBooks })),
+    [rows]
+  );
   const [query, setQuery] = useState('');
   const [section, setSection] = useState<SectionFilter>('All');
   const view = useSyncExternalStore(
@@ -61,16 +67,16 @@ export const ProjectsView: FC = () => {
 
   const filtered = useMemo(
     () =>
-      PROJECTS.filter(
+      projects.filter(
         (p) =>
           (section === 'All' || p.section === section) &&
           matchesQuery(p.title, p.description, query)
       ),
-    [query, section]
+    [projects, query, section]
   );
 
   const counts = useMemo(() => {
-    const matching = PROJECTS.filter((p) =>
+    const matching = projects.filter((p) =>
       matchesQuery(p.title, p.description, query)
     );
     const base = {
@@ -79,7 +85,7 @@ export const ProjectsView: FC = () => {
     } as Record<SectionFilter, number>;
     for (const p of matching) base[p.section] += 1;
     return base;
-  }, [query]);
+  }, [projects, query]);
 
   const visibleSections = PROJECT_SECTIONS.filter(
     (s) => section === 'All' || section === s
@@ -91,7 +97,7 @@ export const ProjectsView: FC = () => {
         <span className="badge badge-primary mb-6 rounded-full">Portfolio</span>
         <h1 className="mb-4 text-4xl md:text-5xl">Projects</h1>
         <p className="text-base-content/80 max-w-2xl text-sm leading-relaxed">
-          {PROJECTS.length} public projects — data science, applications,
+          {projects.length} public projects — data science, applications,
           showcase pieces, and companion apps. Source on{' '}
           <a
             href="https://github.com/hieudoanm?tab=repositories"

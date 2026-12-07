@@ -14,6 +14,7 @@ Usage:
 """
 
 import argparse
+import csv
 import json
 import os
 import re
@@ -25,35 +26,19 @@ from urllib.parse import quote
 
 import requests
 
-APPS = [
-    "api",
-    "backers",
-    "browsers",
-    "chess",
-    "companion.chess.com",
-    "companion.claude.ai",
-    "companion.github.com",
-    "companion.garmin.com",
-    "companion.grab.food",
-    "companion.hacker.news",
-    "companion.instagram.com",
-    "companion.spotify.com",
-    "companion.youtube.com",
-    "colors",
-    "disco",
-    "linguae",
-    "mars",
-    "markers",
-    "neuro.imagers",
-    "omni",
-    "open.deck",
-    "resume",
-    "svg.maps",
-    "tracers",
-    "transcribers",
-    "vectors",
-]
+PROJECTS_CSV = (
+    Path(__file__).resolve().parents[1] / "public/projects/projects.csv"
+)
 MAX_WORKERS = 8
+
+
+def load_apps() -> list[str]:
+    """Repo names from projects.csv, in file order."""
+    with PROJECTS_CSV.open(newline="") as f:
+        return [
+            row["repo"].rstrip("/").rsplit("/", 1)[-1]
+            for row in csv.DictReader(f)
+        ]
 API = "https://api.github.com/repos/hieudoanm"
 
 
@@ -155,10 +140,11 @@ def main() -> None:
 
     all_links: list[dict] = []
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
-        for links in ex.map(fetch_app, APPS):
+        apps = load_apps()
+        for links in ex.map(fetch_app, apps):
             all_links.extend(links)
 
-    order = {a: i for i, a in enumerate(APPS)}
+    order = {a: i for i, a in enumerate(load_apps())}
     all_links.sort(key=lambda l: (order.get(l["app"], 99), l["url"]))
 
     out = out_dir / "downloads.json"

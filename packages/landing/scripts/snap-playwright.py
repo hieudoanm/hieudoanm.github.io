@@ -16,10 +16,10 @@ from __future__ import annotations
 
 import argparse
 import atexit
+import csv
 import base64
 import json
 import os
-import re
 import shutil
 import subprocess
 import sys
@@ -30,7 +30,7 @@ import urllib.request
 from pathlib import Path
 
 PACKAGE_DIR = Path(__file__).resolve().parent.parent
-PROJECTS_DATA = PACKAGE_DIR / "src/components/routes/projects/data.ts"
+PROJECTS_CSV = PACKAGE_DIR / "public/projects/projects.csv"
 PROJECTS_OUT = PACKAGE_DIR / "public/projects"
 SNAP_PLAYWRIGHT = Path(__file__).resolve().parent / "snap-playwright.mjs"
 
@@ -239,9 +239,9 @@ def capture(session: Session, output: Path, width: int, height: int,
 
 
 def parse_projects() -> list[tuple[str, str]]:
-    """Extract (slug, url) pairs from the projects data file, sorted alphabetically by slug."""
-    text = PROJECTS_DATA.read_text()
-    pairs = re.findall(r"slug: '([^']+)'[\s\S]*?url: '([^']+)'", text)
+    """Extract (slug, url) pairs from projects.csv, sorted alphabetically by slug."""
+    with PROJECTS_CSV.open(newline="") as f:
+        pairs = [(row["slug"], row["url"]) for row in csv.DictReader(f)]
     return sorted(pairs, key=lambda item: item[0])
 
 
