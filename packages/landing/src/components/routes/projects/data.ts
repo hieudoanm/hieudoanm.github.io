@@ -72,7 +72,6 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   'open.deck': PiDevices,
   resume: PiFileText,
   tracers: PiMagnifyingGlass,
-  transcribers: PiMicrophone,
   vectors: PiImage,
   tablebase: PiTable,
   docslite: PiBooks,

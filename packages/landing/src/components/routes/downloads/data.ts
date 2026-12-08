@@ -32,7 +32,6 @@ export const APP_NAMES: Record<string, string> = {
   'open.deck': 'OpenDeck',
   resume: 'Resume',
   tracers: 'Tracers',
-  transcribers: 'Transcribers',
   vectors: 'Vectors',
 };
 
