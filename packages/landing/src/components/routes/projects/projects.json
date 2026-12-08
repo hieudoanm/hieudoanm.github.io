@@ -208,11 +208,11 @@
     "section": "Utilities"
   },
   {
-    "slug": "chess",
-    "title": "Chess",
-    "description": "A UCI-compatible chess engine in Rust \u2014 alpha-beta search, incremental NNUE evaluation, and an MCP server for AI agents.",
-    "url": "https://hieudoanm.github.io/chess/",
-    "repo": "https://github.com/hieudoanm/chess",
+    "slug": "open.swiss.manager",
+    "title": "OpenSwissManager",
+    "description": "Swiss-system chess tournament manager \u2014 Dutch pairing, Buchholz/Sonneborn-Berger tiebreaks \u2014 as a Rust CLI, Tauri desktop app, and WASM core.",
+    "url": "https://hieudoanm.github.io/open.swiss.manager/",
+    "repo": "https://github.com/hieudoanm/open.swiss.manager",
     "section": "Utilities"
   },
   {

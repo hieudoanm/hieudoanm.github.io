@@ -65,7 +65,7 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   api: PiPlugs,
   backers: PiDatabase,
   browsers: PiBrowser,
-  chess: PiCrown,
+  'open.swiss.manager': PiCrown,
   colors: PiPalette,
   markers: PiTag,
   omni: PiToolbox,
