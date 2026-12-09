@@ -644,46 +644,46 @@
     "url": "https://github.com/hieudoanm/companion.youtube.com/releases/latest/download/youtube-companion-v3.zip"
   },
   {
-    "app": "linguae",
+    "app": "open.voice",
     "platform": "macOS",
     "label": "cli-linguae-aarch64-apple-darwin",
     "size": 20509264,
-    "url": "https://github.com/hieudoanm/linguae/releases/latest/download/cli-linguae-aarch64-apple-darwin"
+    "url": "https://github.com/hieudoanm/open.voice/releases/latest/download/cli-linguae-aarch64-apple-darwin"
   },
   {
-    "app": "linguae",
+    "app": "open.voice",
     "platform": "Windows",
     "label": "cli-linguae-aarch64-pc-windows-msvc.exe",
     "size": 17241600,
-    "url": "https://github.com/hieudoanm/linguae/releases/latest/download/cli-linguae-aarch64-pc-windows-msvc.exe"
+    "url": "https://github.com/hieudoanm/open.voice/releases/latest/download/cli-linguae-aarch64-pc-windows-msvc.exe"
   },
   {
-    "app": "linguae",
+    "app": "open.voice",
     "platform": "Linux",
     "label": "cli-linguae-aarch64-unknown-linux-gnu",
     "size": 22517496,
-    "url": "https://github.com/hieudoanm/linguae/releases/latest/download/cli-linguae-aarch64-unknown-linux-gnu"
+    "url": "https://github.com/hieudoanm/open.voice/releases/latest/download/cli-linguae-aarch64-unknown-linux-gnu"
   },
   {
-    "app": "linguae",
+    "app": "open.voice",
     "platform": "macOS",
     "label": "cli-linguae-x86_64-apple-darwin",
     "size": 22583296,
-    "url": "https://github.com/hieudoanm/linguae/releases/latest/download/cli-linguae-x86_64-apple-darwin"
+    "url": "https://github.com/hieudoanm/open.voice/releases/latest/download/cli-linguae-x86_64-apple-darwin"
   },
   {
-    "app": "linguae",
+    "app": "open.voice",
     "platform": "Windows",
     "label": "cli-linguae-x86_64-pc-windows-msvc.exe",
     "size": 21114368,
-    "url": "https://github.com/hieudoanm/linguae/releases/latest/download/cli-linguae-x86_64-pc-windows-msvc.exe"
+    "url": "https://github.com/hieudoanm/open.voice/releases/latest/download/cli-linguae-x86_64-pc-windows-msvc.exe"
   },
   {
-    "app": "linguae",
+    "app": "open.voice",
     "platform": "Linux",
     "label": "cli-linguae-x86_64-unknown-linux-gnu",
     "size": 25014984,
-    "url": "https://github.com/hieudoanm/linguae/releases/latest/download/cli-linguae-x86_64-unknown-linux-gnu"
+    "url": "https://github.com/hieudoanm/open.voice/releases/latest/download/cli-linguae-x86_64-unknown-linux-gnu"
   },
   {
     "app": "mars",

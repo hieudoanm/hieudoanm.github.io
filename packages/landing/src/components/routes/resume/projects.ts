@@ -13,15 +13,17 @@ export const RESUME_PROJECTS: ResumeProject[] = [
     url: 'https://github.com/hieudoanm/backers',
   },
   {
-    name: 'Linguae',
+    name: 'OpenVoice',
     description:
-      'Language detection with a local character-level model — CLI and desktop app, no cloud, no pretrained weights.',
+      'Local-first voice toolkit — language detection, dictation, and speech synthesis. CLI and TUI, no cloud, no pretrained weights.',
     highlights: [
       'Character-level language detection model running fully on-device',
-      'Ships as both a CLI and a Tauri desktop app',
+      'Microphone dictation with local Whisper transcription and SQLite history',
+      'Speech synthesis pipelines (baseline TTS + XTTS-v2 voice cloning)',
+      'Terminal UI for dictation, history, dictionary, and settings',
       'No cloud calls and no pretrained weights',
     ],
-    url: 'https://github.com/hieudoanm/linguae',
+    url: 'https://github.com/hieudoanm/open.voice',
   },
   {
     name: 'Mars',

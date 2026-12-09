@@ -28,7 +28,6 @@ import {
   PiTable,
   PiTag,
   PiToolbox,
-  PiTranslate,
   PiWatch,
   PiYoutubeLogo,
 } from 'react-icons/pi';
@@ -58,7 +57,7 @@ export interface ProjectRow {
 export const PROJECT_ICONS: Record<string, IconType> = {
   ploras: PiBrain,
   'awesome-neuroscience': PiBrain,
-  linguae: PiTranslate,
+  'open.voice': PiMicrophone,
   mars: PiPlanet,
   'neuro.imagers': PiBrain,
   soccers: PiSoccerBall,

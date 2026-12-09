@@ -24,7 +24,7 @@ export const APP_NAMES: Record<string, string> = {
   'companion.youtube.com': 'YouTube Companion',
   colors: 'Colors',
   disco: 'Disco',
-  linguae: 'Linguae',
+  'open.voice': 'OpenVoice',
   mars: 'Mars',
   markers: 'Markers',
   'neuro.imagers': 'Neuro Imagers',

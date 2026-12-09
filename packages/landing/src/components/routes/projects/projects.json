@@ -80,11 +80,11 @@
     "section": "Data Science"
   },
   {
-    "slug": "linguae",
-    "title": "Linguae",
-    "description": "Detect the language of text with a local character-level model \u2014 no cloud, no pretrained weights, no network calls.",
-    "url": "https://hieudoanm.github.io/linguae/",
-    "repo": "https://github.com/hieudoanm/linguae",
+    "slug": "open.voice",
+    "title": "OpenVoice",
+    "description": "Local-first voice toolkit \u2014 language detection, dictation, and speech synthesis. No cloud, no pretrained weights, no network calls.",
+    "url": "https://hieudoanm.github.io/open.voice/",
+    "repo": "https://github.com/hieudoanm/open.voice",
     "section": "Data Science"
   },
   {
