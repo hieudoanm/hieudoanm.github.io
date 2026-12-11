@@ -40,7 +40,7 @@
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@types/jest": "30.0.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/web-bluetooth": "0.0.22",
     "eslint": "10.16.0",
     "globals": "17.15.0",
