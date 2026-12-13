@@ -128,11 +128,11 @@
     "section": "Developer Tools"
   },
   {
-    "slug": "backers",
-    "title": "Backers",
+    "slug": "open.base",
+    "title": "OpenBase",
     "description": "Back-end as a Service: auth, database, files, realtime, webhooks, cron, secrets and MCP in one Rust binary on SQLite.",
-    "url": "https://hieudoanm.github.io/backers/",
-    "repo": "https://github.com/hieudoanm/backers",
+    "url": "https://hieudoanm.github.io/open.base/",
+    "repo": "https://github.com/hieudoanm/open.base",
     "section": "Developer Tools"
   },
   {
@@ -144,11 +144,11 @@
     "section": "Developer Tools"
   },
   {
-    "slug": "tablebase",
-    "title": "Tablebase",
+    "slug": "open.csv",
+    "title": "OpenCSV",
     "description": "High-performance CSV and TSV viewer/editor CLI and workspace tool in Rust with SQLite backend integration.",
-    "url": "https://hieudoanm.github.io/tablebase/",
-    "repo": "https://github.com/hieudoanm/tablebase",
+    "url": "https://hieudoanm.github.io/open.csv/",
+    "repo": "https://github.com/hieudoanm/open.csv",
     "section": "Developer Tools"
   },
   {
@@ -224,11 +224,11 @@
     "section": "Utilities"
   },
   {
-    "slug": "markers",
-    "title": "Markers",
+    "slug": "open.md",
+    "title": "OpenMD",
     "description": "Markdown \u2192 static site generator plus a GROBID PDF\u2192Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app \u2014 all in Rust.",
-    "url": "https://hieudoanm.github.io/markers/",
-    "repo": "https://github.com/hieudoanm/markers",
+    "url": "https://hieudoanm.github.io/open.md/",
+    "repo": "https://github.com/hieudoanm/open.md",
     "section": "Utilities"
   },
   {

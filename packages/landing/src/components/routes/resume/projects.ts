@@ -2,7 +2,7 @@ import type { ResumeProject } from './types';
 
 export const RESUME_PROJECTS: ResumeProject[] = [
   {
-    name: 'Backers',
+    name: 'OpenBase',
     description:
       'Back-end as a Service in a single Rust binary — auth, document DB on SQLite, realtime, webhooks, cron, secrets and an MCP server.',
     highlights: [
@@ -10,7 +10,7 @@ export const RESUME_PROJECTS: ResumeProject[] = [
       'MCP server exposes the platform to LLM tooling',
       'Self-contained deployment with no external services required',
     ],
-    url: 'https://github.com/hieudoanm/backers',
+    url: 'https://github.com/hieudoanm/open.base',
   },
   {
     name: 'OpenVoice',

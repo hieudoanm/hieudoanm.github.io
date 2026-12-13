@@ -10,7 +10,7 @@ export const APPS_BASE = 'https://hieudoanm.github.io';
 
 export const APP_NAMES: Record<string, string> = {
   api: 'API',
-  backers: 'Backers',
+  'open.base': 'OpenBase',
   browsers: 'Browsers',
   chess: 'Chess',
   'companion.chess.com': 'Chess.com Companion',
@@ -26,10 +26,11 @@ export const APP_NAMES: Record<string, string> = {
   disco: 'Disco',
   'open.voice': 'OpenVoice',
   mars: 'Mars',
-  markers: 'Markers',
+  'open.md': 'OpenMD',
   'neuro.imagers': 'Neuro Imagers',
   omni: 'Omni',
   'open.deck': 'OpenDeck',
+  'open.csv': 'OpenCSV',
   resume: 'Resume',
   tracers: 'Tracers',
   vectors: 'Vectors',
