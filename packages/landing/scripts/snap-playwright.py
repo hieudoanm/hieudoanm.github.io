@@ -115,7 +115,7 @@ class Session:
     def create(cls, geckodriver: str, width: int, height: int,
                firefox_binary: str | None) -> "Session":
         options: dict = {
-            "args": ["-headless", f"-width={width}", f"-height={height}"],
+            "args": ["-headless", "-private", f"-width={width}", f"-height={height}"],
         }
         if firefox_binary:
             options["binary"] = firefox_binary
@@ -216,6 +216,9 @@ def navigate(session: Session, url: str, timeout: float, settle_ms: int) -> None
     print(f"  -> {url}", flush=True)
     session.navigate(url)
     wait_ready(session, timeout)
+    # Force the light theme so captures are consistent regardless of any
+    # persisted user theme preference.
+    session.execute("document.documentElement.dataset.theme = 'hieudoanm';")
     if settle_ms:
         time.sleep(settle_ms / 1000)
 

@@ -21,16 +21,25 @@ const spec = JSON.parse(await readStdin());
 const browser = await chromium.launch();
 let failures = 0;
 
+// Force the light theme on every capture so screenshots are consistent
+// regardless of any persisted user theme preference.
+const SET_LIGHT_THEME = () => {
+  document.documentElement.dataset.theme = 'hieudoanm';
+};
+
 for (const [label, [width, height]] of Object.entries(spec.viewports)) {
-  const context = await browser.newContext({
-    viewport: { width, height },
-    deviceScaleFactor: 2,
-  });
   for (const job of spec.jobs) {
     if (job.viewports && !job.viewports.includes(label)) continue;
     const outDir = join(spec.outDir, job.slug);
     mkdirSync(outDir, { recursive: true });
     const file = join(outDir, job.file ?? `${label}.png`);
+
+    // Fresh context per job clears cache/cookies/storage between captures.
+    const context = await browser.newContext({
+      viewport: { width, height },
+      deviceScaleFactor: 2,
+      storageState: { cookies: [], origins: [] },
+    });
     const page = await context.newPage();
     try {
       const resp = await page.goto(job.url, {
@@ -39,11 +48,13 @@ for (const [label, [width, height]] of Object.entries(spec.viewports)) {
       });
       if (resp && resp.status() >= 400) {
         console.log(`  skip ${job.url} (HTTP ${resp.status()})`);
+        await context.close();
         continue;
       }
       await page
         .waitForLoadState('networkidle', { timeout: 5000 })
         .catch(() => {});
+      await page.evaluate(SET_LIGHT_THEME).catch(() => {});
       if (spec.settle) await page.waitForTimeout(spec.settle);
       await page.screenshot({ path: file, type: job.type });
       console.log(`  ok ${file}`);
@@ -52,9 +63,9 @@ for (const [label, [width, height]] of Object.entries(spec.viewports)) {
       console.log(`  FAIL ${job.url}: ${err.message.split('\n')[0]}`);
     } finally {
       await page.close();
+      await context.close();
     }
   }
-  await context.close();
 }
 
 await browser.close();
