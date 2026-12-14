@@ -37,7 +37,8 @@
     "prebuild": "rimraf .next out",
     "build": "next build",
     "prestart": "kill-port 3000",
-    "start": "next start"
+    "start": "next start",
+    "e2e:screenshots": "node e2e/screenshots.mjs"
   },
   "dependencies": {
     "next": "16.5.1",
