@@ -28,6 +28,7 @@ export const APP_NAMES: Record<string, string> = {
   mars: 'Mars',
   'open.md': 'OpenMD',
   'neuro.imagers': 'Neuro Imagers',
+  obrian: 'Obrian',
   omni: 'Omni',
   'open.deck': 'OpenDeck',
   'open.csv': 'OpenCSV',

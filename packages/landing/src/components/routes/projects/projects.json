@@ -120,6 +120,14 @@
     "section": "Data Science"
   },
   {
+    "slug": "obrian",
+    "title": "Obrian",
+    "description": "Run multiple brain foundation models \u2014 the Ollama experience for EEG, MEG, iEEG, fMRI and fNIRS. One CLI, Python SDK and local REST API.",
+    "url": "https://hieudoanm.github.io/obrian/",
+    "repo": "https://github.com/hieudoanm/obrian",
+    "section": "Data Science"
+  },
+  {
     "slug": "api",
     "title": "API",
     "description": "Convert OpenAPI 3.x specs into ready-to-import collections for Postman, Bruno, Insomnia, and 7 more clients \u2014 one Rust CLI, MCP server, and in-browser WASM.",

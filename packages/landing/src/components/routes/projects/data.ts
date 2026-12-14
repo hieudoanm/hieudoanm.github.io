@@ -60,6 +60,7 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   'open.voice': PiMicrophone,
   mars: PiPlanet,
   'neuro.imagers': PiBrain,
+  obrian: PiBrain,
   soccers: PiSoccerBall,
   api: PiPlugs,
   'open.base': PiDatabase,

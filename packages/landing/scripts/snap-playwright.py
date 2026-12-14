@@ -10,6 +10,7 @@ Usage:
                                                           #   public/projects/{slug}/{desktop,mobile}.png
     python3 scripts/snap-playwright.py --downloads         # each project's /downloads page ->
                                                           #   public/projects/{slug}/downloads.jpg
+    python3 scripts/snap-playwright.py --projects --slug obrian   # one project only
 """
 
 from __future__ import annotations
@@ -381,6 +382,9 @@ def main() -> int:
                         help="Capture the full scrollable page height")
     parser.add_argument("--projects", action="store_true",
                         help="Capture every portfolio project site into public/projects/")
+    parser.add_argument("--slug", action="append", default=[], metavar="SLUG",
+                        help="With --projects/--downloads, capture only this project slug "
+                             "(repeatable)")
     parser.add_argument("--downloads", action="store_true",
                         help="Also capture each project's /downloads page as "
                              "public/projects/{slug}/downloads.jpg (jpeg via playwright, "
@@ -414,9 +418,11 @@ def main() -> int:
 
     if batch and use_playwright:
         jobs = project_jobs(args.projects, args.downloads)
+        if args.slug:
+            wanted = set(args.slug)
+            jobs = [j for j in jobs if j["slug"] in wanted]
         PROJECTS_OUT.mkdir(parents=True, exist_ok=True)
-        n_projects = len(parse_projects())
-        print(f"capturing {n_projects} projects"
+        print(f"capturing {len({j['slug'] for j in jobs})} projects"
               f"{' + /downloads' if args.downloads else ''} -> {PROJECTS_OUT} "
               "(playwright)", flush=True)
         failures = run_playwright(jobs, PROJECTS_OUT, args.settle, args.timeout)
@@ -444,13 +450,14 @@ def main() -> int:
 
     if batch:
         PROJECTS_OUT.mkdir(parents=True, exist_ok=True)
+        wanted = set(args.slug) if args.slug else None
         if args.projects:
-            targets = parse_projects()
+            targets = [t for t in parse_projects() if not wanted or t[0] in wanted]
             print(f"capturing {len(targets)} projects -> {PROJECTS_OUT} "
                   "(geckodriver)", flush=True)
             failures += capture_gecko(targets, PROJECTS_OUT, args, binary)
         if args.downloads:
-            targets = download_targets()
+            targets = [t for t in download_targets() if not wanted or t[0] in wanted]
             print(f"capturing {len(targets)} project /downloads pages -> "
                   f"{PROJECTS_OUT} (geckodriver, downloads.png)", flush=True)
             failures += capture_gecko_downloads(targets, args, binary)
