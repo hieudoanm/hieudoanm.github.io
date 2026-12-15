@@ -29,6 +29,7 @@ import {
   PiTag,
   PiToolbox,
   PiWatch,
+  PiWaveSine,
   PiYoutubeLogo,
 } from 'react-icons/pi';
 
@@ -59,7 +60,8 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   'awesome-neuroscience': PiBrain,
   'open.voice': PiMicrophone,
   mars: PiPlanet,
-  'neuro.imagers': PiBrain,
+  'stroke.model': PiBrain,
+  'opm.meg.model': PiWaveSine,
   obrian: PiBrain,
   soccers: PiSoccerBall,
   api: PiPlugs,

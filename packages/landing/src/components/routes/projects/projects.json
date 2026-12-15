@@ -96,14 +96,6 @@
     "section": "Data Science"
   },
   {
-    "slug": "neuro.imagers",
-    "title": "NeuroImager",
-    "description": "Local-first desktop workspace for EEG, MEG, and MRI research data \u2014 Tauri + React frontend over Rust crates.",
-    "url": "https://hieudoanm.github.io/neuro.imagers/",
-    "repo": "https://github.com/hieudoanm/neuro.imagers",
-    "section": "Data Science"
-  },
-  {
     "slug": "ploras",
     "title": "Ploras",
     "description": "Prognosis and recovery-prediction research platform for stroke \u2014 publication corpus, citation graph, and model pipelines inspired by the UCL PLORAS project.",
@@ -125,6 +117,22 @@
     "description": "Run multiple brain foundation models \u2014 the Ollama experience for EEG, MEG, iEEG, fMRI and fNIRS. One CLI, Python SDK and local REST API.",
     "url": "https://hieudoanm.github.io/obrian/",
     "repo": "https://github.com/hieudoanm/obrian",
+    "section": "Data Science"
+  },
+  {
+    "slug": "stroke.model",
+    "title": "stroke.model",
+    "description": "Masked spatiotemporal transformer for stroke-aware fMRI representation learning \u2014 five model presets, NPZ window datasets, and synthetic smoke training, informed by Meta's Universal Brain.",
+    "url": "https://hieudoanm.github.io/stroke.model/",
+    "repo": "https://github.com/hieudoanm/stroke.model",
+    "section": "Data Science"
+  },
+  {
+    "slug": "opm.meg.model",
+    "title": "opm.meg.model",
+    "description": "Standalone inference package for the OPM-MEG foundation model \u2014 load checkpoints, encode preprocessed OPM-MEG recordings, and extract embeddings on CPU or GPU.",
+    "url": "https://hieudoanm.github.io/opm.meg.model/",
+    "repo": "https://github.com/hieudoanm/opm.meg.model",
     "section": "Data Science"
   },
   {

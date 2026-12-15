@@ -37,15 +37,15 @@ export const RESUME_PROJECTS: ResumeProject[] = [
     url: 'https://github.com/hieudoanm/mars',
   },
   {
-    name: 'Neuro Imagers',
+    name: 'stroke.model',
     description:
-      'Local-first desktop workspace for EEG, MEG and MRI research data — deterministic parsing, provenance and checksums.',
+      'Masked spatiotemporal transformer for stroke-aware fMRI representation learning — five model presets from xtiny to large, NPZ window datasets, and synthetic smoke training.',
     highlights: [
-      'Local-first desktop workspace for EEG, MEG and MRI research data',
-      'Deterministic parsing with full provenance tracking',
-      'Checksums guarantee data integrity across sessions',
+      'Five verified model presets (xtiny, tiny, small, base, large) with monotonic parameter scaling',
+      'Masked autoencoder over fsLR grayordinate space-time tokens',
+      "Informed by Meta's Universal Brain fMRI design; independent implementation",
     ],
-    url: 'https://github.com/hieudoanm/neuro.imagers',
+    url: 'https://github.com/hieudoanm/stroke.model',
   },
   {
     name: 'Tracers',
