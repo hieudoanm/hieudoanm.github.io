@@ -121,7 +121,7 @@
   },
   {
     "slug": "stroke.model",
-    "title": "stroke.model",
+    "title": "Stroke Model",
     "description": "Masked spatiotemporal transformer for stroke-aware fMRI representation learning \u2014 five model presets, NPZ window datasets, and synthetic smoke training, informed by Meta's Universal Brain.",
     "url": "https://hieudoanm.github.io/stroke.model/",
     "repo": "https://github.com/hieudoanm/stroke.model",

@@ -37,7 +37,7 @@ export const RESUME_PROJECTS: ResumeProject[] = [
     url: 'https://github.com/hieudoanm/mars',
   },
   {
-    name: 'stroke.model',
+    name: 'Stroke Model',
     description:
       'Masked spatiotemporal transformer for stroke-aware fMRI representation learning — five model presets from xtiny to large, NPZ window datasets, and synthetic smoke training.',
     highlights: [
