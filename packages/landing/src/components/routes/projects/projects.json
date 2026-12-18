@@ -168,11 +168,11 @@
     "section": "Developer Tools"
   },
   {
-    "slug": "open.asean.championship",
-    "title": "Open ASEAN Championship",
-    "description": "Deterministic ASEAN football championship simulator \u2014 six tournament formats (all-league, Elite/Challenger tiers, top-8, single/double-elimination and league-phase cups) in a framework-free TypeScript engine with a Next.js static site.",
-    "url": "https://hieudoanm.github.io/open.asean.championship/",
-    "repo": "https://github.com/hieudoanm/open.asean.championship",
+    "slug": "open.asian.championship",
+    "title": "Open Asian Championship",
+    "description": "Deterministic Asian football championship simulator \u2014 16 tournament formats across ASEAN, East Asia and AFC conference systems (leagues, cups and seeded divisions) in a framework-free TypeScript engine with a Next.js static site.",
+    "url": "https://hieudoanm.github.io/open.asian.championship/",
+    "repo": "https://github.com/hieudoanm/open.asian.championship",
     "section": "Football"
   },
   {

@@ -84,7 +84,7 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   'brain.three.js': PiBrain,
   'design.system.design': PiPuzzlePiece,
   disco: PiMusicNotes,
-  'open.asean.championship': PiSoccerBall,
+  'open.asian.championship': PiSoccerBall,
   'open.champions.league': PiCrown,
   'open.fifa.world.cup': PiSoccerBall,
   'open.bank': PiBank,
