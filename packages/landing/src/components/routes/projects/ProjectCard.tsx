@@ -7,6 +7,7 @@ import {
   PiGithubLogo,
   PiGlobe,
   PiPuzzlePiece,
+  PiSoccerBall,
   PiSparkle,
   PiTerminalWindow,
 } from 'react-icons/pi';
@@ -14,6 +15,7 @@ import type { Project, ProjectSection } from './data';
 
 export const SECTION_ICONS: Record<ProjectSection, IconType> = {
   'Developer Tools': PiTerminalWindow,
+  Football: PiSoccerBall,
   'Data Science': PiChartBar,
   Utilities: PiAppWindow,
   Showcase: PiSparkle,

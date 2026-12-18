@@ -15,7 +15,6 @@ import {
   PiImage,
   PiInstagramLogo,
   PiMagnifyingGlass,
-  PiMapTrifold,
   PiMicrophone,
   PiMusicNotes,
   PiNewspaper,
@@ -34,7 +33,12 @@ import {
 } from 'react-icons/pi';
 
 export type ProjectSection =
-  'Companion' | 'Data Science' | 'Developer Tools' | 'Showcase' | 'Utilities';
+  | 'Companion'
+  | 'Data Science'
+  | 'Developer Tools'
+  | 'Football'
+  | 'Showcase'
+  | 'Utilities';
 
 export interface Project {
   slug: string;
@@ -80,6 +84,8 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   'brain.three.js': PiBrain,
   'design.system.design': PiPuzzlePiece,
   disco: PiMusicNotes,
+  'open.asean.championship': PiSoccerBall,
+  'open.champions.league': PiCrown,
   'open.fifa.world.cup': PiSoccerBall,
   'open.bank': PiBank,
   'companion.grab.food': PiBowlFood,
@@ -97,6 +103,7 @@ export const PROJECT_SECTIONS: ProjectSection[] = [
   'Companion',
   'Data Science',
   'Developer Tools',
+  'Football',
   'Showcase',
   'Utilities',
 ];

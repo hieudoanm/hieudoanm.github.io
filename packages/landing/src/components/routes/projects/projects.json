@@ -104,14 +104,6 @@
     "section": "Data Science"
   },
   {
-    "slug": "soccers",
-    "title": "Soccers",
-    "description": "Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts.",
-    "url": "https://hieudoanm.github.io/soccers/",
-    "repo": "https://github.com/hieudoanm/soccers",
-    "section": "Data Science"
-  },
-  {
     "slug": "obrian",
     "title": "Obrian",
     "description": "Run multiple brain foundation models \u2014 the Ollama experience for EEG, MEG, iEEG, fMRI and fNIRS. One CLI, Python SDK and local REST API.",
@@ -176,6 +168,38 @@
     "section": "Developer Tools"
   },
   {
+    "slug": "open.asean.championship",
+    "title": "Open ASEAN Championship",
+    "description": "Deterministic ASEAN football championship simulator \u2014 six tournament formats (all-league, Elite/Challenger tiers, top-8, single/double-elimination and league-phase cups) in a framework-free TypeScript engine with a Next.js static site.",
+    "url": "https://hieudoanm.github.io/open.asean.championship/",
+    "repo": "https://github.com/hieudoanm/open.asean.championship",
+    "section": "Football"
+  },
+  {
+    "slug": "open.champions.league",
+    "title": "Open Champions League",
+    "description": "UEFA Champions League simulation on a pure Swiss system \u2014 15 rounds, 240 matches, 1\u20130.5\u20130 scoring \u2014 as a Rust engine, CLI, and WASM core behind a Next.js static site.",
+    "url": "https://hieudoanm.github.io/open.champions.league/",
+    "repo": "https://github.com/hieudoanm/open.champions.league",
+    "section": "Football"
+  },
+  {
+    "slug": "open.fifa.world.cup",
+    "title": "Open FIFA World Cup",
+    "description": "Simulate a full FIFA World Cup with all 211 member associations \u2014 deterministic seeded engine, regional preliminaries, a 128-team bracket, and Monte Carlo championship odds, playable in your browser.",
+    "url": "https://hieudoanm.github.io/open.fifa.world.cup/",
+    "repo": "https://github.com/hieudoanm/open.fifa.world.cup",
+    "section": "Football"
+  },
+  {
+    "slug": "soccers",
+    "title": "Soccers",
+    "description": "Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts.",
+    "url": "https://hieudoanm.github.io/soccers/",
+    "repo": "https://github.com/hieudoanm/soccers",
+    "section": "Football"
+  },
+  {
     "slug": "brain.three.js",
     "title": "Brain in Three.js",
     "description": "Interactive 3D brain visualizations \u2014 a GLB mesh exploded into ~10k GPU-instanced particles with custom GLSL shaders.",
@@ -205,14 +229,6 @@
     "description": "A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend \u2014 with a static landing page on GitHub Pages.",
     "url": "https://hieudoanm.github.io/open.bank/",
     "repo": "https://github.com/hieudoanm/open.bank",
-    "section": "Showcase"
-  },
-  {
-    "slug": "open.fifa.world.cup",
-    "title": "Open FIFA World Cup",
-    "description": "Simulate a full FIFA World Cup with all 211 member associations \u2014 deterministic seeded engine, regional preliminaries, a 128-team bracket, and Monte Carlo championship odds, playable in your browser.",
-    "url": "https://hieudoanm.github.io/open.fifa.world.cup/",
-    "repo": "https://github.com/hieudoanm/open.fifa.world.cup",
     "section": "Showcase"
   },
   {
