@@ -176,6 +176,14 @@
     "section": "Football"
   },
   {
+    "slug": "open.american.championship",
+    "title": "Open American Championship",
+    "description": "Deterministic American football championship simulator \u2014 divisional leagues and a 51-team knockout cup across CONCACAF and CONMEBOL in a framework-free TypeScript engine with a Next.js static site.",
+    "url": "https://hieudoanm.github.io/open.american.championship/",
+    "repo": "https://github.com/hieudoanm/open.american.championship",
+    "section": "Football"
+  },
+  {
     "slug": "open.champions.league",
     "title": "Open Champions League",
     "description": "UEFA Champions League simulation on a pure Swiss system \u2014 15 rounds, 240 matches, 1\u20130.5\u20130 scoring \u2014 as a Rust engine, CLI, and WASM core behind a Next.js static site.",
