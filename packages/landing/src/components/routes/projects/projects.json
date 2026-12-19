@@ -1,5 +1,13 @@
 [
   {
+    "slug": "companion.aldi.co.uk",
+    "title": "Aldi UK Companion",
+    "description": "Aldi UK catalogue companion: a Python + uv SQLite pipeline and monochrome static explorer for 4,000+ products, prices, and strict sub-\u00a32 meal-deal baskets.",
+    "url": "https://hieudoanm.github.io/companion.aldi.co.uk/",
+    "repo": "https://github.com/hieudoanm/companion.aldi.co.uk",
+    "section": "Companion"
+  },
+  {
     "slug": "companion.chess.com",
     "title": "Chess.com Companion",
     "description": "Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked \u2014 a browser extension that unlocks Chess.com premium features via Lichess.",
@@ -29,6 +37,14 @@
     "description": "Browser extension that opens GitHub links in a new tab automatically \u2014 MV2 + MV3 builds.",
     "url": "https://hieudoanm.github.io/companion.github.com/",
     "repo": "https://github.com/hieudoanm/companion.github.com",
+    "section": "Companion"
+  },
+  {
+    "slug": "companion.google.docs",
+    "title": "Google Docs Companion",
+    "description": "Browser extension that fills the Google Docs citations tool from a DOI using Crossref metadata \u2014 insert formatted references without leaving the editor.",
+    "url": "https://hieudoanm.github.io/companion.google.docs/",
+    "repo": "https://github.com/hieudoanm/companion.google.docs",
     "section": "Companion"
   },
   {
@@ -128,6 +144,14 @@
     "section": "Data Science"
   },
   {
+    "slug": "pokers",
+    "title": "Pokers",
+    "description": "Poker hand evaluation and Monte Carlo equity simulation \u2014 Rust core compiled to WebAssembly, a CLI, and a static site that runs fully offline in the browser.",
+    "url": "https://hieudoanm.github.io/pokers/",
+    "repo": "https://github.com/hieudoanm/pokers",
+    "section": "Data Science"
+  },
+  {
     "slug": "api",
     "title": "API",
     "description": "Convert OpenAPI 3.x specs into ready-to-import collections for Postman, Bruno, Insomnia, and 7 more clients \u2014 one Rust CLI, MCP server, and in-browser WASM.",
@@ -157,6 +181,14 @@
     "description": "High-performance CSV and TSV viewer/editor CLI and workspace tool in Rust with SQLite backend integration.",
     "url": "https://hieudoanm.github.io/open.csv/",
     "repo": "https://github.com/hieudoanm/open.csv",
+    "section": "Developer Tools"
+  },
+  {
+    "slug": "open.pm",
+    "title": "OpenPM",
+    "description": "Open-source, self-hosted project and product management \u2014 projects, kanban boards, sprints, roadmaps, workload and audit history in one Rust binary on SQLite.",
+    "url": "https://hieudoanm.github.io/open.pm/",
+    "repo": "https://github.com/hieudoanm/open.pm",
     "section": "Developer Tools"
   },
   {
@@ -301,6 +333,22 @@
     "description": "Turn PNG and JPEG images into clean SVG paths \u2014 and rasterize SVG back to PNG at any size \u2014 entirely offline.",
     "url": "https://hieudoanm.github.io/vectors/",
     "repo": "https://github.com/hieudoanm/vectors",
+    "section": "Utilities"
+  },
+  {
+    "slug": "open.slides",
+    "title": "Open Slides",
+    "description": "Presentation template gallery for PowerPoint and Google Slides \u2014 browse, customize and export editable .pptx decks locally in the browser.",
+    "url": "https://hieudoanm.github.io/open.slides/",
+    "repo": "https://github.com/hieudoanm/open.slides",
+    "section": "Utilities"
+  },
+  {
+    "slug": "open.tear.off.calendar",
+    "title": "Tear-off Calendar",
+    "description": "Offline-first vertical tear-off calendar for retired phones and tablets \u2014 a static app that runs without a network.",
+    "url": "https://hieudoanm.github.io/open.tear.off.calendar/",
+    "repo": "https://github.com/hieudoanm/open.tear.off.calendar",
     "section": "Utilities"
   }
 ]
