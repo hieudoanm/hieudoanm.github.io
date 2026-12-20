@@ -16,6 +16,14 @@
     "section": "Companion"
   },
   {
+    "slug": "companion.duolingo.com",
+    "title": "Duolingo Companion",
+    "description": "Duolingo-style learning games for every subject \u2014 vocabulary flashcards, dictionary, sign-language recognition, music, and per-subject theory and game pages. Next.js static export + Tauri desktop shell.",
+    "url": "https://hieudoanm.github.io/companion.duolingo.com/",
+    "repo": "https://github.com/hieudoanm/companion.duolingo.com",
+    "section": "Companion"
+  },
+  {
     "slug": "companion.claude.ai",
     "title": "Claude Companion",
     "description": "Claude usage tracker plus claude-companion CLI: a browser extension showing 5-hour session and weekly plan limits on claude.ai, and a local proxy that puts free-tier LLM providers behind Claude Code and OpenCode.",
@@ -149,6 +157,14 @@
     "description": "OpenNeuro OPM-MEG catalog and GitHub Actions pipeline for signals.zarr preprocessing and foundation-model training, plus the opm_meg_model inference package.",
     "url": "https://hieudoanm.github.io/opm.meg.fm/",
     "repo": "https://github.com/hieudoanm/opm.meg.fm",
+    "section": "Data Science"
+  },
+  {
+    "slug": "opm.meg.toolkit",
+    "title": "OPM-MEG Toolkit",
+    "description": "OPM-MEG sensor array simulation: a Python forward/inverse modelling toolkit (faithful MATLAB port) with a QtQuick/QML desktop app and a Next.js docs site.",
+    "url": "https://hieudoanm.github.io/opm.meg.toolkit/",
+    "repo": "https://github.com/hieudoanm/opm.meg.toolkit",
     "section": "Data Science"
   },
   {
@@ -309,14 +325,6 @@
     "description": "A design system monorepo for building consistent, accessible UI components and documentation.",
     "url": "https://hieudoanm.github.io/design.system.design/",
     "repo": "https://github.com/hieudoanm/design.system.design",
-    "section": "Showcase"
-  },
-  {
-    "slug": "disco",
-    "title": "Disco",
-    "description": "Duolingo-style language learning: vocabulary, dictionary, sign-language recognition, and an ear-training music game \u2014 Next.js + Tauri.",
-    "url": "https://hieudoanm.github.io/disco/",
-    "repo": "https://github.com/hieudoanm/disco",
     "section": "Showcase"
   },
   {
