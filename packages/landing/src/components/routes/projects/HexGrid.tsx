@@ -29,7 +29,13 @@ const NAV_DIRS: Record<string, Axial> = {
   ArrowDown: { q: 0, r: 1 },
 };
 
-const RINGS = 3; // center + 6 + 12 + 18 = 37 cells
+// A hex grid of `rings` rings holds 3·rings·(rings+1)+1 cells; grow the grid
+// until every project fits.
+const ringsFor = (count: number): number => {
+  let rings = 1;
+  while (3 * rings * (rings + 1) + 1 < count) rings += 1;
+  return rings;
+};
 
 const hexDistance = (q: number, r: number): number =>
   (Math.abs(q) + Math.abs(r) + Math.abs(q + r)) / 2;
@@ -40,11 +46,12 @@ const toPixel = (q: number, r: number): { x: number; y: number } => ({
 });
 
 const buildCells = (projects: Project[]): HexCell[] => {
+  const rings = ringsFor(projects.length);
   const cells: HexCell[] = [];
-  for (let q = -RINGS; q <= RINGS; q++) {
-    for (let r = -RINGS; r <= RINGS; r++) {
+  for (let q = -rings; q <= rings; q++) {
+    for (let r = -rings; r <= rings; r++) {
       const dist = hexDistance(q, r);
-      if (dist > RINGS) continue;
+      if (dist > rings) continue;
       const { x, y } = toPixel(q, r);
       cells.push({ q, r, dist, angle: Math.atan2(y, x) });
     }

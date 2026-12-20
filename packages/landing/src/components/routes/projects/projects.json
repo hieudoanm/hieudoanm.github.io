@@ -1,5 +1,45 @@
 [
   {
+    "slug": "open.base",
+    "title": "OpenBase",
+    "description": "Back-end as a Service: auth, database, files, realtime, webhooks, cron, secrets and MCP in one Rust binary on SQLite.",
+    "url": "https://hieudoanm.github.io/open.base/",
+    "repo": "https://github.com/hieudoanm/open.base",
+    "section": "Self-Host"
+  },
+  {
+    "slug": "open.pm",
+    "title": "OpenPM",
+    "description": "Open-source, self-hosted project and product management \u2014 projects, kanban boards, sprints, roadmaps, workload and audit history in one Rust binary on SQLite.",
+    "url": "https://hieudoanm.github.io/open.pm/",
+    "repo": "https://github.com/hieudoanm/open.pm",
+    "section": "Self-Host"
+  },
+  {
+    "slug": "open.bank",
+    "title": "Open Bank",
+    "description": "A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend \u2014 with a static landing page on GitHub Pages.",
+    "url": "https://hieudoanm.github.io/open.bank/",
+    "repo": "https://github.com/hieudoanm/open.bank",
+    "section": "Self-Host"
+  },
+  {
+    "slug": "open.deck",
+    "title": "OpenDeck",
+    "description": "Turn an old phone into a Steam Deck-style remote desktop companion \u2014 Rust screen-capture server, Android/iOS clients, native desktop companions.",
+    "url": "https://hieudoanm.github.io/open.deck/",
+    "repo": "https://github.com/hieudoanm/open.deck",
+    "section": "Self-Host"
+  },
+  {
+    "slug": "open.chat",
+    "title": "Open Chat",
+    "description": "Clean-room, self-hostable team chat \u2014 Rust backend (axum + SQLite + WebRTC call signaling), Slack-style Next.js frontend, and Tauri desktop/mobile apps.",
+    "url": "https://hieudoanm.github.io/open.chat/",
+    "repo": "https://github.com/hieudoanm/open.chat",
+    "section": "Self-Host"
+  },
+  {
     "slug": "companion.aldi.co.uk",
     "title": "Aldi UK Companion",
     "description": "Aldi UK catalogue companion: a Python + uv SQLite pipeline and monochrome static explorer for 4,000+ products, prices, and strict sub-\u00a32 meal-deal baskets.",
@@ -160,14 +200,6 @@
     "section": "Developer Tools"
   },
   {
-    "slug": "open.base",
-    "title": "OpenBase",
-    "description": "Back-end as a Service: auth, database, files, realtime, webhooks, cron, secrets and MCP in one Rust binary on SQLite.",
-    "url": "https://hieudoanm.github.io/open.base/",
-    "repo": "https://github.com/hieudoanm/open.base",
-    "section": "Developer Tools"
-  },
-  {
     "slug": "docslite",
     "title": "Docslite",
     "description": "Embedded document database in a single file \u2014 Mongo-ish queries, a CLI, a local studio UI, and a WASM SDK. Rust + redb.",
@@ -181,14 +213,6 @@
     "description": "High-performance CSV and TSV viewer/editor CLI and workspace tool in Rust with SQLite backend integration.",
     "url": "https://hieudoanm.github.io/open.csv/",
     "repo": "https://github.com/hieudoanm/open.csv",
-    "section": "Developer Tools"
-  },
-  {
-    "slug": "open.pm",
-    "title": "OpenPM",
-    "description": "Open-source, self-hosted project and product management \u2014 projects, kanban boards, sprints, roadmaps, workload and audit history in one Rust binary on SQLite.",
-    "url": "https://hieudoanm.github.io/open.pm/",
-    "repo": "https://github.com/hieudoanm/open.pm",
     "section": "Developer Tools"
   },
   {
@@ -264,14 +288,6 @@
     "section": "Showcase"
   },
   {
-    "slug": "open.bank",
-    "title": "Open Bank",
-    "description": "A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend \u2014 with a static landing page on GitHub Pages.",
-    "url": "https://hieudoanm.github.io/open.bank/",
-    "repo": "https://github.com/hieudoanm/open.bank",
-    "section": "Showcase"
-  },
-  {
     "slug": "browsers",
     "title": "Browsers",
     "description": "A Servo-powered browser runtime as a library, CLI, and HTTP server \u2014 headless screenshots, scraping, and MCP tools from one Rust binary.",
@@ -312,14 +328,6 @@
     "section": "Utilities"
   },
   {
-    "slug": "open.deck",
-    "title": "OpenDeck",
-    "description": "Turn an old phone into a Steam Deck-style remote desktop companion \u2014 Rust screen-capture server, Android/iOS clients, native desktop companions.",
-    "url": "https://hieudoanm.github.io/open.deck/",
-    "repo": "https://github.com/hieudoanm/open.deck",
-    "section": "Utilities"
-  },
-  {
     "slug": "resume",
     "title": "Resume",
     "description": "Rust CLI that renders YAML resumes to Markdown, HTML, and PDF \u2014 plus a browser resume editor on GitHub Pages.",
@@ -349,14 +357,6 @@
     "description": "Offline-first vertical tear-off calendar for retired phones and tablets \u2014 a static app that runs without a network.",
     "url": "https://hieudoanm.github.io/open.tear.off.calendar/",
     "repo": "https://github.com/hieudoanm/open.tear.off.calendar",
-    "section": "Utilities"
-  },
-  {
-    "slug": "open.chat",
-    "title": "Open Chat",
-    "description": "Clean-room, self-hostable team chat \u2014 Rust backend (axum + SQLite + WebRTC call signaling), Slack-style Next.js frontend, and Tauri desktop/mobile apps.",
-    "url": "https://hieudoanm.github.io/open.chat/",
-    "repo": "https://github.com/hieudoanm/open.chat",
     "section": "Utilities"
   }
 ]

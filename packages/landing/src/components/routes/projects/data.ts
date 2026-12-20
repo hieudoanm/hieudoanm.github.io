@@ -41,6 +41,7 @@ import {
 } from 'react-icons/pi';
 
 export type ProjectSection =
+  | 'Self-Host'
   | 'Companion'
   | 'Data Science'
   | 'Developer Tools'
@@ -116,6 +117,7 @@ export const PROJECT_ICONS: Record<string, IconType> = {
 };
 
 export const PROJECT_SECTIONS: ProjectSection[] = [
+  'Self-Host',
   'Companion',
   'Data Science',
   'Developer Tools',
