@@ -7,6 +7,7 @@ import {
   PiGithubLogo,
   PiGlobe,
   PiPuzzlePiece,
+  PiBriefcase,
   PiHardDrives,
   PiSoccerBall,
   PiSparkle,
@@ -16,6 +17,7 @@ import type { Project, ProjectSection } from './data';
 
 export const SECTION_ICONS: Record<ProjectSection, IconType> = {
   'Self-Host': PiHardDrives,
+  Office: PiBriefcase,
   'Developer Tools': PiTerminalWindow,
   Football: PiSoccerBall,
   'Data Science': PiChartBar,

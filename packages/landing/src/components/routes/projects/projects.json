@@ -40,6 +40,38 @@
     "section": "Self-Host"
   },
   {
+    "slug": "open.csv",
+    "title": "OpenCSV",
+    "description": "High-performance CSV and TSV viewer/editor CLI and workspace tool in Rust with SQLite backend integration.",
+    "url": "https://hieudoanm.github.io/open.csv/",
+    "repo": "https://github.com/hieudoanm/open.csv",
+    "section": "Office"
+  },
+  {
+    "slug": "open.md",
+    "title": "OpenMD",
+    "description": "Markdown \u2192 static site generator plus a GROBID PDF\u2192Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app \u2014 all in Rust.",
+    "url": "https://hieudoanm.github.io/open.md/",
+    "repo": "https://github.com/hieudoanm/open.md",
+    "section": "Office"
+  },
+  {
+    "slug": "open.slides",
+    "title": "Open Slides",
+    "description": "Presentation template gallery for PowerPoint and Google Slides \u2014 browse, customize and export editable .pptx decks locally in the browser.",
+    "url": "https://hieudoanm.github.io/open.slides/",
+    "repo": "https://github.com/hieudoanm/open.slides",
+    "section": "Office"
+  },
+  {
+    "slug": "open.tear.off.calendar",
+    "title": "Tear-off Calendar",
+    "description": "Offline-first vertical tear-off calendar for retired phones and tablets \u2014 a static app that runs without a network.",
+    "url": "https://hieudoanm.github.io/open.tear.off.calendar/",
+    "repo": "https://github.com/hieudoanm/open.tear.off.calendar",
+    "section": "Office"
+  },
+  {
     "slug": "companion.aldi.co.uk",
     "title": "Aldi UK Companion",
     "description": "Aldi UK catalogue companion: a Python + uv SQLite pipeline and monochrome static explorer for 4,000+ products, prices, and strict sub-\u00a32 meal-deal baskets.",
@@ -208,14 +240,6 @@
     "section": "Developer Tools"
   },
   {
-    "slug": "open.csv",
-    "title": "OpenCSV",
-    "description": "High-performance CSV and TSV viewer/editor CLI and workspace tool in Rust with SQLite backend integration.",
-    "url": "https://hieudoanm.github.io/open.csv/",
-    "repo": "https://github.com/hieudoanm/open.csv",
-    "section": "Developer Tools"
-  },
-  {
     "slug": "tracers",
     "title": "Tracers",
     "description": "A high-performance, multi-language code intelligence and graph analysis tool.",
@@ -312,14 +336,6 @@
     "section": "Utilities"
   },
   {
-    "slug": "open.md",
-    "title": "OpenMD",
-    "description": "Markdown \u2192 static site generator plus a GROBID PDF\u2192Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app \u2014 all in Rust.",
-    "url": "https://hieudoanm.github.io/open.md/",
-    "repo": "https://github.com/hieudoanm/open.md",
-    "section": "Utilities"
-  },
-  {
     "slug": "omni",
     "title": "Omni",
     "description": "Personal toolbox monorepo: a mini-apps store on the web, the omni CLI, and the hieudoanm agent harness \u2014 one Rust workspace, one pnpm workspace.",
@@ -341,22 +357,6 @@
     "description": "Turn PNG and JPEG images into clean SVG paths \u2014 and rasterize SVG back to PNG at any size \u2014 entirely offline.",
     "url": "https://hieudoanm.github.io/vectors/",
     "repo": "https://github.com/hieudoanm/vectors",
-    "section": "Utilities"
-  },
-  {
-    "slug": "open.slides",
-    "title": "Open Slides",
-    "description": "Presentation template gallery for PowerPoint and Google Slides \u2014 browse, customize and export editable .pptx decks locally in the browser.",
-    "url": "https://hieudoanm.github.io/open.slides/",
-    "repo": "https://github.com/hieudoanm/open.slides",
-    "section": "Utilities"
-  },
-  {
-    "slug": "open.tear.off.calendar",
-    "title": "Tear-off Calendar",
-    "description": "Offline-first vertical tear-off calendar for retired phones and tablets \u2014 a static app that runs without a network.",
-    "url": "https://hieudoanm.github.io/open.tear.off.calendar/",
-    "repo": "https://github.com/hieudoanm/open.tear.off.calendar",
     "section": "Utilities"
   }
 ]

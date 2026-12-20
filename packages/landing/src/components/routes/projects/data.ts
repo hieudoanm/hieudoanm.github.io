@@ -42,6 +42,7 @@ import {
 
 export type ProjectSection =
   | 'Self-Host'
+  | 'Office'
   | 'Companion'
   | 'Data Science'
   | 'Developer Tools'
@@ -118,6 +119,7 @@ export const PROJECT_ICONS: Record<string, IconType> = {
 
 export const PROJECT_SECTIONS: ProjectSection[] = [
   'Self-Host',
+  'Office',
   'Companion',
   'Data Science',
   'Developer Tools',
