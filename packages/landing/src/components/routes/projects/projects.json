@@ -88,6 +88,14 @@
     "section": "Companion"
   },
   {
+    "slug": "open.snap",
+    "title": "Open Snap",
+    "description": "Chromium MV3 extension for visible and full-page screenshots plus visible-tab and full-page scan video capture \u2014 TypeScript, webpack, Vitest, and a static landing site.",
+    "url": "https://hieudoanm.github.io/open.snap/",
+    "repo": "https://github.com/hieudoanm/open.snap",
+    "section": "Companion"
+  },
+  {
     "slug": "awesome-neuroscience",
     "title": "Awesome Neuroscience",
     "description": "Curated directory of the neuroscience ecosystem \u2014 companies, software, datasets, research and education resources \u2014 as structured data plus a searchable static site.",
@@ -344,11 +352,11 @@
     "section": "Utilities"
   },
   {
-    "slug": "resume",
-    "title": "Resume",
-    "description": "Rust CLI that renders YAML resumes to Markdown, HTML, and PDF \u2014 plus a browser resume editor on GitHub Pages.",
-    "url": "https://hieudoanm.github.io/resume/",
-    "repo": "https://github.com/hieudoanm/resume",
+    "slug": "open.cv",
+    "title": "OpenCV",
+    "description": "Rust CLI and core that renders YAML/JSON resumes to Markdown, HTML, and PDF \u2014 with a WASM-powered browser editor, MCP support, and a local server on GitHub Pages.",
+    "url": "https://hieudoanm.github.io/open.cv/",
+    "repo": "https://github.com/hieudoanm/open.cv",
     "section": "Utilities"
   },
   {
