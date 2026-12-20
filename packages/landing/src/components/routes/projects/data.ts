@@ -41,12 +41,12 @@ import {
 } from 'react-icons/pi';
 
 export type ProjectSection =
-  | 'Self-Host'
-  | 'Office'
   | 'Companion'
   | 'Data Science'
   | 'Developer Tools'
   | 'Football'
+  | 'Office'
+  | 'Self-Host'
   | 'Showcase'
   | 'Utilities';
 
@@ -118,12 +118,12 @@ export const PROJECT_ICONS: Record<string, IconType> = {
 };
 
 export const PROJECT_SECTIONS: ProjectSection[] = [
-  'Self-Host',
-  'Office',
   'Companion',
   'Data Science',
   'Developer Tools',
   'Football',
+  'Office',
+  'Self-Host',
   'Showcase',
   'Utilities',
 ];
