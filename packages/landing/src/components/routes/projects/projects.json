@@ -232,11 +232,11 @@
     "section": "Football"
   },
   {
-    "slug": "soccers",
-    "title": "Soccers",
-    "description": "Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts.",
-    "url": "https://hieudoanm.github.io/soccers/",
-    "repo": "https://github.com/hieudoanm/soccers",
+    "slug": "open.bets",
+    "title": "Open Bets",
+    "description": "Open-source bet365-style football sportsbook interface \u2014 historical Premier League odds, results, xG, league table and a paper bet-slip demo. No account, no payments, no real-money wagering.",
+    "url": "https://hieudoanm.github.io/open.bets/",
+    "repo": "https://github.com/hieudoanm/open.bets",
     "section": "Football"
   },
   {
@@ -349,6 +349,14 @@
     "description": "Offline-first vertical tear-off calendar for retired phones and tablets \u2014 a static app that runs without a network.",
     "url": "https://hieudoanm.github.io/open.tear.off.calendar/",
     "repo": "https://github.com/hieudoanm/open.tear.off.calendar",
+    "section": "Utilities"
+  },
+  {
+    "slug": "open.chat",
+    "title": "Open Chat",
+    "description": "Clean-room, self-hostable team chat \u2014 Rust backend (axum + SQLite + WebRTC call signaling), Slack-style Next.js frontend, and Tauri desktop/mobile apps.",
+    "url": "https://hieudoanm.github.io/open.chat/",
+    "repo": "https://github.com/hieudoanm/open.chat",
     "section": "Utilities"
   }
 ]
