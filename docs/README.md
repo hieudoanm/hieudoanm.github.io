@@ -42,7 +42,7 @@ org's repos.
 | Persona   | Primary need                       | Desired outcome                |
 | --------- | ---------------------------------- | ------------------------------ |
 | Visitor   | View the resume/portfolio          | `hieudoanm.github.io/` landing |
-| Developer | Reuse modules / follow conventions | `packages/modules`, `.skills/` |
+| Developer | Reuse modules / follow conventions | `packages/libs`, `.skills/` |
 | Agent     | Work consistently across the org   | Personas, workflows, skills    |
 
 ## 3. Scope and priorities
@@ -70,7 +70,7 @@ See [`01-requirements.md`](01-requirements.md).
 | Surface               | Purpose                                        |
 | --------------------- | ---------------------------------------------- |
 | `packages/landing`    | Personal site (resume) → Pages at `/`          |
-| `packages/modules`    | Shared libraries (`css`, `frontend`, `lodash`) |
+| `packages/libs`    | Shared libraries (`css`, `frontend`, `lodash`) |
 | `examples/`           | Runnable Docker/CI/nginx configs               |
 | `.agents/` `.skills/` | Agent personas, workflows, tech playbooks      |
 

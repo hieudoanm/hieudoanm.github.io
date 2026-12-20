@@ -3,7 +3,7 @@
 Delivered phases:
 
 1. **Workspace** — pnpm + turbo skeleton, `packages/landing` +
-   `packages/modules`.
+   `packages/libs`.
 2. **Site** — resume/portfolio landing app; `/open` + `/app/[slug]`
    store deleted and the package consolidated into `packages/landing`.
 3. **Projects catalog** — `/projects` route listing all public repos

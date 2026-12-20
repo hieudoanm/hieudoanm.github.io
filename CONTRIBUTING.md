@@ -11,7 +11,7 @@ A pnpm workspace (`packages/**`) driven by Turborepo:
   variants.
 - `packages/cli` — command-line tooling (`jack`), with a `bash` variant.
 - `packages/data` — data projects.
-- `packages/modules` — shared libraries.
+- `packages/libs` — shared libraries.
 - `packages/watch` — device integrations.
 - `examples/` — runnable multi-file configs (Docker, CI, nginx).
 

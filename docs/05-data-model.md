@@ -13,7 +13,7 @@
     `emoji`, `description`, `url`, `repo`, `section` (Data Science /
     Applications / Showcase / Companion Apps).
   - Assets — `public/projects/<slug>.png` screenshots (1280×640).
-- **Modules** — `packages/modules/*` publish workspace libraries
+- **Modules** — `packages/libs/*` publish workspace libraries
   (`@hieudoanm.github.io/<name>`-style); consumed via `workspace:*`.
 - **Examples** — path-shaped runnable artifacts (`examples/docker/
 compose/<db>/`, `examples/ci/<lang>/`) linked from skills.

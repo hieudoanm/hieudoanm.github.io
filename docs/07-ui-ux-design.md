@@ -3,7 +3,7 @@
 - **Landing site** — `packages/landing` uses Tailwind CSS 4 + DaisyUI 5
   with the single `hieudoanm` light theme on `<html>`
   (`data-theme="hieudoanm"` in `app/layout.tsx`); teal brand; no CSS
-  modules; shared UI lives in `packages/modules` (`frontend`, `css`);
+  modules; shared UI lives in `packages/libs` (`frontend`, `css`);
   design conventions live in `.skills/` per stack.
 - **Layout** — resume view centers a `max-w-4xl` column; section headings
   use an eyebrow label + icon tile pattern (`SectionHeading`); projects

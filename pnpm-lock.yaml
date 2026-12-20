@@ -295,7 +295,7 @@ importers:
         specifier: 5.1.2
         version: 5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@2.5.0))(vite@8.4.1(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
 
-  packages/modules/frontend/native:
+  packages/libs/frontend/native:
     devDependencies:
       '@eslint/js':
         specifier: 10.0.1
@@ -340,7 +340,7 @@ importers:
         specifier: 8.76.0
         version: 8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
 
-  packages/modules/frontend/react:
+  packages/libs/frontend/react:
     dependencies:
       '@lodashx/ts':
         specifier: workspace:*
@@ -407,7 +407,7 @@ importers:
         specifier: 8.76.0
         version: 8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
 
-  packages/modules/frontend/solid:
+  packages/libs/frontend/solid:
     dependencies:
       '@lodashx/ts':
         specifier: workspace:*
@@ -462,7 +462,7 @@ importers:
         specifier: 8.76.0
         version: 8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
 
-  packages/modules/lodash/core/typescript:
+  packages/libs/lodash/core/typescript:
     devDependencies:
       '@eslint/js':
         specifier: 10.0.1
@@ -504,7 +504,7 @@ importers:
         specifier: 8.76.0
         version: 8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
 
-  packages/modules/lodash/extensions/typescript:
+  packages/libs/lodash/extensions/typescript:
     dependencies:
       yaml:
         specifier: 2.9.1

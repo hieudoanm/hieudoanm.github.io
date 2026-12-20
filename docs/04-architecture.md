@@ -4,7 +4,7 @@
   out `dev/build/test/lint/typecheck/format`; `test` is serialised.
 - **`packages/landing`** — the personal site (resume + `/projects`); static
   export deployed to GitHub Pages at `/`.
-- **`packages/modules`** — shared libraries (`css`, `frontend`, `lodash`)
+- **`packages/libs`** — shared libraries (`css`, `frontend`, `lodash`)
   consumed via `workspace:*`.
 - **`examples/`** — standalone runnable configs referenced by skills.
 - **`.agents/` + `.skills/`** — the agent operating system: persona →
@@ -60,7 +60,7 @@ legacy releases → tagged artifacts (app-<platform>-<category>-<name>-latest)
 - **Landing-first site:** `packages/landing` is a single Next.js static
   export served at the user-site root; no per-app `/open/<app>/` routes.
 - **Modules over duplication:** shared UI/css/lodash live in
-  `packages/modules` consumed via `workspace:*`.
+  `packages/libs` consumed via `workspace:*`.
 - **Agent OS as code:** personas/workflows/skills are files with
   frontmatter, validated by `validate.py` — conventions are executable,
   not tribal.

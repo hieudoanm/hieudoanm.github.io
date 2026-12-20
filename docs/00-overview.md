@@ -12,6 +12,6 @@ Product vision and scope for `hieudoanm.github.io`.
   landing package is the single canonical web presence for the profile
   (replacing the removed per-app `/open/<app>/` store).
 - **Surfaces:** `packages/landing` (Next.js static export → GitHub Pages
-  at `/`), `packages/modules`, `examples/`.
+  at `/`), `packages/libs`, `examples/`.
 - **Scope boundary:** `/docs/` at repo root holds the tracked product
   spec in markdown (see `.gitignore` exceptions for stray output).
