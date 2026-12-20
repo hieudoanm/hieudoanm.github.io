@@ -59,7 +59,7 @@ export const RESUME_PROJECTS: ResumeProject[] = [
     url: 'https://github.com/hieudoanm/tracers',
   },
   {
-    name: 'Vectors',
+    name: 'Open Vectors',
     description:
       'Raster ↔ vector conversion in Rust — PNG/JPEG to clean SVG paths and back, with editor and browser extensions.',
     highlights: [
@@ -67,6 +67,6 @@ export const RESUME_PROJECTS: ResumeProject[] = [
       'Round-trip vector-to-raster conversion',
       'Ships with editor and browser extensions',
     ],
-    url: 'https://github.com/hieudoanm/vectors',
+    url: 'https://github.com/hieudoanm/open.vectors',
   },
 ];

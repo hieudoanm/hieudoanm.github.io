@@ -92,7 +92,7 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   'open.cv': PiFileText,
   'open.snap': PiCamera,
   tracers: PiMagnifyingGlass,
-  vectors: PiImage,
+  'open.vectors': PiImage,
   'open.slides': PiPresentationChart,
   'open.tear.off.calendar': PiCalendarBlank,
   'open.chat': PiChats,
