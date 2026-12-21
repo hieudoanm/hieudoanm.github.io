@@ -374,5 +374,13 @@
     "url": "https://hieudoanm.github.io/open.snap/",
     "repo": "https://github.com/hieudoanm/open.snap",
     "section": "Utilities"
+  },
+  {
+    "slug": "open.pad",
+    "title": "OpenPad",
+    "description": "MacBook trackpad edges as volume and brightness dials \u2014 slide the side edges vertically for volume, the top and bottom horizontally for brightness, with a live bezel HUD. Rust, Rune UI, per-channel volume with headphones.",
+    "url": "https://hieudoanm.github.io/open.pad/",
+    "repo": "https://github.com/hieudoanm/open.pad",
+    "section": "Utilities"
   }
 ]
