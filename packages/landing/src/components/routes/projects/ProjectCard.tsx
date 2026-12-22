@@ -11,6 +11,7 @@ import {
   PiHardDrives,
   PiSoccerBall,
   PiSparkle,
+  PiStrategy,
   PiTerminalWindow,
 } from 'react-icons/pi';
 import type { Project, ProjectSection } from './data';
@@ -20,6 +21,7 @@ export const SECTION_ICONS: Record<ProjectSection, IconType> = {
   Office: PiBriefcase,
   'Developer Tools': PiTerminalWindow,
   Football: PiSoccerBall,
+  Chess: PiStrategy,
   'Data Science': PiChartBar,
   Utilities: PiAppWindow,
   Showcase: PiSparkle,

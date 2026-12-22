@@ -11,6 +11,7 @@ import {
   PiChartLineUp,
   PiCrown,
   PiDatabase,
+  PiDesktop,
   PiChats,
   PiDevices,
   PiFileDoc,
@@ -34,6 +35,7 @@ import {
   PiPuzzlePiece,
   PiRobot,
   PiSoccerBall,
+  PiStrategy,
   PiTable,
   PiTag,
   PiToolbox,
@@ -43,6 +45,7 @@ import {
 } from 'react-icons/pi';
 
 export type ProjectSection =
+  | 'Chess'
   | 'Companion'
   | 'Data Science'
   | 'Developer Tools'
@@ -86,7 +89,7 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   'open.base': PiDatabase,
   browsers: PiBrowser,
   'open.swiss.manager': PiCrown,
-  colors: PiPalette,
+  'open.colors': PiPalette,
   'open.md': PiTag,
   omni: PiToolbox,
   'open.deck': PiDevices,
@@ -108,6 +111,8 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   'open.american.championship': PiGlobeHemisphereWest,
   'open.champions.league': PiCrown,
   'open.fifa.world.cup': PiSoccerBall,
+  'open.chess.championship': PiStrategy,
+  'open.desktop': PiDesktop,
   'open.bank': PiBank,
   'companion.aldi.co.uk': PiBarcode,
   'companion.grab.food': PiBowlFood,
@@ -123,6 +128,7 @@ export const PROJECT_ICONS: Record<string, IconType> = {
 };
 
 export const PROJECT_SECTIONS: ProjectSection[] = [
+  'Chess',
   'Companion',
   'Data Science',
   'Developer Tools',

@@ -13,7 +13,7 @@
     "description": "Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked \u2014 a browser extension that unlocks Chess.com premium features via Lichess.",
     "url": "https://hieudoanm.github.io/companion.chess.com/",
     "repo": "https://github.com/hieudoanm/companion.chess.com",
-    "section": "Companion"
+    "section": "Chess"
   },
   {
     "slug": "companion.duolingo.com",
@@ -333,14 +333,14 @@
     "description": "Swiss-system chess tournament manager \u2014 Dutch pairing, Buchholz/Sonneborn-Berger tiebreaks \u2014 as a Rust CLI, Tauri desktop app, and WASM core.",
     "url": "https://hieudoanm.github.io/open.swiss.manager/",
     "repo": "https://github.com/hieudoanm/open.swiss.manager",
-    "section": "Utilities"
+    "section": "Chess"
   },
   {
-    "slug": "colors",
-    "title": "Colors",
-    "description": "Colour toolkit in Rust \u2014 convert any notation, generate palettes and schemes, check contrast \u2014 CLI plus 17 WASM-powered tools in the browser.",
-    "url": "https://hieudoanm.github.io/colors/",
-    "repo": "https://github.com/hieudoanm/colors",
+    "slug": "open.colors",
+    "title": "Open Colors",
+    "description": "Colour toolkit in Rust \u2014 convert any notation, generate palettes and schemes, check contrast \u2014 CLI, WASM-powered browser tools, and VS Code/Zed/JetBrains extensions.",
+    "url": "https://hieudoanm.github.io/open.colors/",
+    "repo": "https://github.com/hieudoanm/open.colors",
     "section": "Utilities"
   },
   {
@@ -381,6 +381,22 @@
     "description": "MacBook trackpad edges as volume and brightness dials \u2014 slide the side edges vertically for volume, the top and bottom horizontally for brightness, with a live bezel HUD. Rust, Rune UI, per-channel volume with headphones.",
     "url": "https://hieudoanm.github.io/open.pad/",
     "repo": "https://github.com/hieudoanm/open.pad",
+    "section": "Utilities"
+  },
+  {
+    "slug": "open.chess.championship",
+    "title": "Open Chess Championship",
+    "description": "Deterministic chess-season simulator \u2014 parallel FIDE and chess.com circuits racing circuit-specific 128-player fields through majors toward a championship. Rust engine compiled to WASM, Next.js static site.",
+    "url": "https://hieudoanm.github.io/open.chess.championship/",
+    "repo": "https://github.com/hieudoanm/open.chess.championship",
+    "section": "Chess"
+  },
+  {
+    "slug": "open.desktop",
+    "title": "OpenDesktop",
+    "description": "Free, open-source desktop environment for Android \u2014 launcher, taskbar, workspaces, file manager, notification centre and global search. Kotlin + Jetpack Compose, no root; DeX-style external-display shell.",
+    "url": "https://hieudoanm.github.io/open.desktop/",
+    "repo": "https://github.com/hieudoanm/open.desktop",
     "section": "Utilities"
   }
 ]
