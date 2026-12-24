@@ -160,19 +160,19 @@
     "section": "Data Science"
   },
   {
-    "slug": "pokers",
+    "slug": "open.pokers",
     "title": "Pokers",
-    "description": "Poker hand evaluation and Monte Carlo equity simulation \u2014 Rust core compiled to WebAssembly, a CLI, and a static site that runs fully offline in the browser.",
-    "url": "https://hieudoanm.github.io/pokers/",
-    "repo": "https://github.com/hieudoanm/pokers",
+    "description": "Poker hand evaluation and Monte Carlo equity simulation \u2014 Rust engine with a CLI, WASM core, and a Tauri desktop app (equity calculator, hand evaluator, fixed-limit multiplayer playground) plus a static landing site.",
+    "url": "https://hieudoanm.github.io/open.pokers/",
+    "repo": "https://github.com/hieudoanm/open.pokers",
     "section": "Data Science"
   },
   {
-    "slug": "api",
-    "title": "API",
-    "description": "Convert OpenAPI 3.x specs into ready-to-import collections for Postman, Bruno, Insomnia, and 7 more clients \u2014 one Rust CLI, MCP server, and in-browser WASM.",
-    "url": "https://hieudoanm.github.io/api/",
-    "repo": "https://github.com/hieudoanm/api",
+    "slug": "open.api",
+    "title": "OpenAPI",
+    "description": "Convert OpenAPI 3.x specs into ready-to-import collections for Postman, Bruno, Insomnia and 7 more clients \u2014 Rust CLI, MCP server, editor extensions, and WASM-powered web apps.",
+    "url": "https://hieudoanm.github.io/open.api/",
+    "repo": "https://github.com/hieudoanm/open.api",
     "section": "Developer Tools"
   },
   {
@@ -318,6 +318,14 @@
     "url": "https://hieudoanm.github.io/design.system.design/",
     "repo": "https://github.com/hieudoanm/design.system.design",
     "section": "Showcase"
+  },
+  {
+    "slug": "theo.dong.lich.su",
+    "title": "Theo D\u00f2ng L\u1ecbch S\u1eed",
+    "description": "Vietnamese-history timeline game \u2014 place 502 events across 13 eras on a growing river of time; one wrong answer ends the run. Next.js static export fed by a Python/uv YAML-to-JSON pipeline, bilingual vi/en (Through the Years).",
+    "url": "https://hieudoanm.github.io/theo.dong.lich.su/",
+    "repo": "https://github.com/hieudoanm/theo.dong.lich.su",
+    "section": "Games"
   },
   {
     "slug": "browsers",

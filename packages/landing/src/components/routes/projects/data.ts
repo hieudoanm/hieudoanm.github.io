@@ -19,6 +19,7 @@ import {
   PiGithubLogo,
   PiGlobeHemisphereWest,
   PiHandSwipeLeft,
+  PiHourglass,
   PiHeadphones,
   PiImage,
   PiInstagramLogo,
@@ -50,6 +51,7 @@ export type ProjectSection =
   | 'Data Science'
   | 'Developer Tools'
   | 'Football'
+  | 'Games'
   | 'Office'
   | 'Self-Host'
   | 'Showcase'
@@ -82,10 +84,10 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   'stroke.fm': PiBrain,
   'opm.meg.fm': PiWaveSine,
   'opm.meg.toolkit': PiWaveSine,
-  pokers: PiPokerChip,
+  'open.pokers': PiPokerChip,
   obrian: PiBrain,
   'open.bets': PiSoccerBall,
-  api: PiPlugs,
+  'open.api': PiPlugs,
   'open.base': PiDatabase,
   browsers: PiBrowser,
   'open.swiss.manager': PiCrown,
@@ -106,6 +108,7 @@ export const PROJECT_ICONS: Record<string, IconType> = {
   docslite: PiBooks,
   'brain.three.js': PiBrain,
   'design.system.design': PiPuzzlePiece,
+  'theo.dong.lich.su': PiHourglass,
   'companion.duolingo.com': PiMusicNotes,
   'open.asian.championship': PiSoccerBall,
   'open.american.championship': PiGlobeHemisphereWest,
@@ -133,6 +136,7 @@ export const PROJECT_SECTIONS: ProjectSection[] = [
   'Data Science',
   'Developer Tools',
   'Football',
+  'Games',
   'Office',
   'Self-Host',
   'Showcase',
