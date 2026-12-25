@@ -2,6 +2,19 @@ packages:
   - packages/**
   - '!packages/**/.venv'
 
+overrides:
+  '@eslint/config-array>minimatch': 11.0.20
+  '@jest/reporters>glob': 15.0.9
+  '@ton/ton>zod': 4.6.7
+  '@types/jsdom>parse5': 8.1.1
+  eslint>minimatch: 11.0.20
+  glob>minimatch: 11.0.20
+  jest-config>glob: 15.0.9
+  jest-runtime>glob: 15.0.9
+  jsdom>parse5: 8.1.1
+  test-exclude>glob: 15.0.9
+  test-exclude>minimatch: 11.0.20
+
 allowBuilds:
   '@parcel/watcher': true
   '@prisma/engines': true
