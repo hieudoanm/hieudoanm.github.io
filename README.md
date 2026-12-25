@@ -12,9 +12,8 @@ Personal site and project portfolio — resume at `/`, project showcase at
 ## Features
 
 - **Resume home** — profile, experience, and selected projects rendered at `/`.
-- **Projects showcase** — 30+ public projects at `/projects`, grouped into
-  Companion, Data Science, Developer Tools, Showcase, and Utilities sections
-  with card/grid/list views. Source data lives in
+- **Projects showcase** — 50+ public projects at `/projects`, grouped by
+  domain with minimal, list, gallery, and hex views. Source data lives in
   `packages/landing/public/projects/projects.csv`.
 - **PWA** — manifest, service worker, and a full PNG icon set generated from
   the canonical branding in `assets/`.

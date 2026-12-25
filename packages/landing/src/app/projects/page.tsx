@@ -8,11 +8,11 @@ import type { ProjectRow } from '@/components/routes/projects/data';
 export const metadata: Metadata = {
   title: 'Projects — Hieu Doan',
   description:
-    'All public projects by Hieu Doan — companions, data science, developer tools, showcase pieces, and utilities.',
+    'All public projects by Hieu Doan — companions, research, developer tools, simulations, games, self-hosted apps, and utilities.',
   openGraph: {
     title: 'Projects — Hieu Doan',
     description:
-      'All public projects by Hieu Doan — companions, data science, developer tools, showcase pieces, and utilities.',
+      'All public projects by Hieu Doan — companions, research, developer tools, simulations, games, self-hosted apps, and utilities.',
     url: '/projects',
   },
 };

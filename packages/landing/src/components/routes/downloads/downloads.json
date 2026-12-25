@@ -913,211 +913,113 @@
     "app": "opm.meg.fm",
     "platform": "Other",
     "label": "opm_meg_model-0.0.1.tar.gz",
-    "size": 69670,
+    "size": 70702,
     "url": "https://github.com/hieudoanm/opm.meg.fm/releases/latest/download/opm_meg_model-0.0.1.tar.gz"
   },
   {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "artifact.tar",
-    "size": 8079360,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/artifact.tar"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm-meg-gui-aarch64-apple-darwin.dmg",
-    "size": 52178418,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-gui-aarch64-apple-darwin.dmg"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm-meg-gui-x86_64-apple-darwin.dmg",
-    "size": 58849714,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-gui-x86_64-apple-darwin.dmg"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm-meg-gui-x86_64-pc-windows-msvc-setup.exe",
-    "size": 94347272,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-gui-x86_64-pc-windows-msvc-setup.exe"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm-meg-gui-x86_64-pc-windows-msvc.msi",
-    "size": 95215616,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-gui-x86_64-pc-windows-msvc.msi"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm-meg-gui-x86_64-unknown-linux-gnu.AppImage",
-    "size": 174709240,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-gui-x86_64-unknown-linux-gnu.AppImage"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm-meg-gui-x86_64-unknown-linux-gnu.deb",
-    "size": 91320400,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-gui-x86_64-unknown-linux-gnu.deb"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm-meg-gui-x86_64-unknown-linux-gnu.rpm",
-    "size": 91325592,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-gui-x86_64-unknown-linux-gnu.rpm"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "macOS",
-    "label": "opm-meg-worker-aarch64-apple-darwin",
-    "size": 48147808,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-worker-aarch64-apple-darwin"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "macOS",
-    "label": "opm-meg-worker-x86_64-apple-darwin",
-    "size": 54742928,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-worker-x86_64-apple-darwin"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm-meg-worker-x86_64-pc-windows-msvc.exe",
-    "size": 91590112,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-worker-x86_64-pc-windows-msvc.exe"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Linux",
-    "label": "opm-meg-worker-x86_64-unknown-linux-gnu",
-    "size": 87604792,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm-meg-worker-x86_64-unknown-linux-gnu"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm_meg_toolkit-0.1.0-py3-none-any.whl",
-    "size": 108492,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm_meg_toolkit-0.1.0-py3-none-any.whl"
-  },
-  {
-    "app": "opm.meg.toolkit",
-    "platform": "Other",
-    "label": "opm_meg_toolkit-0.1.0.tar.gz",
-    "size": 94902,
-    "url": "https://github.com/hieudoanm/opm.meg.toolkit/releases/latest/download/opm_meg_toolkit-0.1.0.tar.gz"
-  },
-  {
-    "app": "pokers",
+    "app": "open.pokers",
     "platform": "macOS",
     "label": "cli-pokers-aarch64-apple-darwin",
     "size": 1109056,
-    "url": "https://github.com/hieudoanm/pokers/releases/latest/download/cli-pokers-aarch64-apple-darwin"
+    "url": "https://github.com/hieudoanm/open.pokers/releases/latest/download/cli-pokers-aarch64-apple-darwin"
   },
   {
-    "app": "pokers",
+    "app": "open.pokers",
     "platform": "Windows",
     "label": "cli-pokers-aarch64-pc-windows-msvc.exe",
     "size": 678912,
-    "url": "https://github.com/hieudoanm/pokers/releases/latest/download/cli-pokers-aarch64-pc-windows-msvc.exe"
+    "url": "https://github.com/hieudoanm/open.pokers/releases/latest/download/cli-pokers-aarch64-pc-windows-msvc.exe"
   },
   {
-    "app": "pokers",
+    "app": "open.pokers",
     "platform": "Linux",
     "label": "cli-pokers-aarch64-unknown-linux-gnu",
     "size": 1205904,
-    "url": "https://github.com/hieudoanm/pokers/releases/latest/download/cli-pokers-aarch64-unknown-linux-gnu"
+    "url": "https://github.com/hieudoanm/open.pokers/releases/latest/download/cli-pokers-aarch64-unknown-linux-gnu"
   },
   {
-    "app": "pokers",
+    "app": "open.pokers",
     "platform": "macOS",
     "label": "cli-pokers-x86_64-apple-darwin",
     "size": 1108264,
-    "url": "https://github.com/hieudoanm/pokers/releases/latest/download/cli-pokers-x86_64-apple-darwin"
+    "url": "https://github.com/hieudoanm/open.pokers/releases/latest/download/cli-pokers-x86_64-apple-darwin"
   },
   {
-    "app": "pokers",
+    "app": "open.pokers",
     "platform": "Windows",
     "label": "cli-pokers-x86_64-pc-windows-msvc.exe",
     "size": 772608,
-    "url": "https://github.com/hieudoanm/pokers/releases/latest/download/cli-pokers-x86_64-pc-windows-msvc.exe"
+    "url": "https://github.com/hieudoanm/open.pokers/releases/latest/download/cli-pokers-x86_64-pc-windows-msvc.exe"
   },
   {
-    "app": "pokers",
+    "app": "open.pokers",
     "platform": "Linux",
     "label": "cli-pokers-x86_64-unknown-linux-gnu",
     "size": 1235200,
-    "url": "https://github.com/hieudoanm/pokers/releases/latest/download/cli-pokers-x86_64-unknown-linux-gnu"
+    "url": "https://github.com/hieudoanm/open.pokers/releases/latest/download/cli-pokers-x86_64-unknown-linux-gnu"
   },
   {
-    "app": "api",
+    "app": "open.api",
     "platform": "macOS",
     "label": "cli-api-aarch64-apple-darwin",
     "size": 5413504,
-    "url": "https://github.com/hieudoanm/api/releases/latest/download/cli-api-aarch64-apple-darwin"
+    "url": "https://github.com/hieudoanm/open.api/releases/latest/download/cli-api-aarch64-apple-darwin"
   },
   {
-    "app": "api",
+    "app": "open.api",
     "platform": "Windows",
     "label": "cli-api-aarch64-pc-windows-msvc.exe",
     "size": 4815872,
-    "url": "https://github.com/hieudoanm/api/releases/latest/download/cli-api-aarch64-pc-windows-msvc.exe"
+    "url": "https://github.com/hieudoanm/open.api/releases/latest/download/cli-api-aarch64-pc-windows-msvc.exe"
   },
   {
-    "app": "api",
+    "app": "open.api",
     "platform": "Linux",
     "label": "cli-api-aarch64-unknown-linux-gnu",
     "size": 5780296,
-    "url": "https://github.com/hieudoanm/api/releases/latest/download/cli-api-aarch64-unknown-linux-gnu"
+    "url": "https://github.com/hieudoanm/open.api/releases/latest/download/cli-api-aarch64-unknown-linux-gnu"
   },
   {
-    "app": "api",
+    "app": "open.api",
     "platform": "macOS",
     "label": "cli-api-x86_64-apple-darwin",
     "size": 6666392,
-    "url": "https://github.com/hieudoanm/api/releases/latest/download/cli-api-x86_64-apple-darwin"
+    "url": "https://github.com/hieudoanm/open.api/releases/latest/download/cli-api-x86_64-apple-darwin"
   },
   {
-    "app": "api",
+    "app": "open.api",
     "platform": "Windows",
     "label": "cli-api-x86_64-pc-windows-msvc.exe",
     "size": 5435392,
-    "url": "https://github.com/hieudoanm/api/releases/latest/download/cli-api-x86_64-pc-windows-msvc.exe"
+    "url": "https://github.com/hieudoanm/open.api/releases/latest/download/cli-api-x86_64-pc-windows-msvc.exe"
   },
   {
-    "app": "api",
+    "app": "open.api",
     "platform": "Linux",
     "label": "cli-api-x86_64-unknown-linux-gnu",
     "size": 6964472,
-    "url": "https://github.com/hieudoanm/api/releases/latest/download/cli-api-x86_64-unknown-linux-gnu"
+    "url": "https://github.com/hieudoanm/open.api/releases/latest/download/cli-api-x86_64-unknown-linux-gnu"
   },
   {
-    "app": "api",
+    "app": "open.api",
     "platform": "JetBrains",
     "label": "extension-jetbrains-api.zip",
     "size": 24887,
-    "url": "https://github.com/hieudoanm/api/releases/latest/download/extension-jetbrains-api.zip"
+    "url": "https://github.com/hieudoanm/open.api/releases/latest/download/extension-jetbrains-api.zip"
   },
   {
-    "app": "api",
+    "app": "open.api",
     "platform": "VS Code",
     "label": "extension-vscode-api.vsix",
     "size": 462626,
-    "url": "https://github.com/hieudoanm/api/releases/latest/download/extension-vscode-api.vsix"
+    "url": "https://github.com/hieudoanm/open.api/releases/latest/download/extension-vscode-api.vsix"
   },
   {
-    "app": "api",
+    "app": "open.api",
     "platform": "Zed",
     "label": "extension-zed-api.tar.gz",
     "size": 9833,
-    "url": "https://github.com/hieudoanm/api/releases/latest/download/extension-zed-api.tar.gz"
+    "url": "https://github.com/hieudoanm/open.api/releases/latest/download/extension-zed-api.tar.gz"
   },
   {
     "app": "docslite",
@@ -1279,48 +1181,6 @@
     "label": "extension-zed-tracers.tar.gz",
     "size": 17933,
     "url": "https://github.com/hieudoanm/tracers/releases/latest/download/extension-zed-tracers.tar.gz"
-  },
-  {
-    "app": "open.champions.league",
-    "platform": "macOS",
-    "label": "cli-champions-league-aarch64-apple-darwin",
-    "size": 1139152,
-    "url": "https://github.com/hieudoanm/open.champions.league/releases/latest/download/cli-champions-league-aarch64-apple-darwin"
-  },
-  {
-    "app": "open.champions.league",
-    "platform": "Windows",
-    "label": "cli-champions-league-aarch64-pc-windows-msvc.exe",
-    "size": 903168,
-    "url": "https://github.com/hieudoanm/open.champions.league/releases/latest/download/cli-champions-league-aarch64-pc-windows-msvc.exe"
-  },
-  {
-    "app": "open.champions.league",
-    "platform": "Linux",
-    "label": "cli-champions-league-aarch64-unknown-linux-gnu",
-    "size": 1261344,
-    "url": "https://github.com/hieudoanm/open.champions.league/releases/latest/download/cli-champions-league-aarch64-unknown-linux-gnu"
-  },
-  {
-    "app": "open.champions.league",
-    "platform": "macOS",
-    "label": "cli-champions-league-x86_64-apple-darwin",
-    "size": 1184688,
-    "url": "https://github.com/hieudoanm/open.champions.league/releases/latest/download/cli-champions-league-x86_64-apple-darwin"
-  },
-  {
-    "app": "open.champions.league",
-    "platform": "Windows",
-    "label": "cli-champions-league-x86_64-pc-windows-msvc.exe",
-    "size": 1025536,
-    "url": "https://github.com/hieudoanm/open.champions.league/releases/latest/download/cli-champions-league-x86_64-pc-windows-msvc.exe"
-  },
-  {
-    "app": "open.champions.league",
-    "platform": "Linux",
-    "label": "cli-champions-league-x86_64-unknown-linux-gnu",
-    "size": 1251928,
-    "url": "https://github.com/hieudoanm/open.champions.league/releases/latest/download/cli-champions-league-x86_64-unknown-linux-gnu"
   },
   {
     "app": "open.md",
@@ -1617,38 +1477,108 @@
     "url": "https://github.com/hieudoanm/open.deck/releases/latest/download/server-open-deck-x86_64-unknown-linux-gnu"
   },
   {
+    "app": "open.chat",
+    "platform": "Android",
+    "label": "OpenChat-0.0.1-android-universal.aab",
+    "size": 13630621,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-android-universal.aab"
+  },
+  {
+    "app": "open.chat",
+    "platform": "Android",
+    "label": "OpenChat-0.0.1-android-universal.apk",
+    "size": 36777073,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-android-universal.apk"
+  },
+  {
+    "app": "open.chat",
+    "platform": "Other",
+    "label": "OpenChat-0.0.1-darwin-aarch64.dmg",
+    "size": 2967070,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-darwin-aarch64.dmg"
+  },
+  {
+    "app": "open.chat",
+    "platform": "Other",
+    "label": "OpenChat-0.0.1-darwin-x64.dmg",
+    "size": 3169981,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-darwin-x64.dmg"
+  },
+  {
+    "app": "open.chat",
+    "platform": "iOS",
+    "label": "OpenChat-0.0.1-ios-arm64.ipa",
+    "size": 2209312,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-ios-arm64.ipa"
+  },
+  {
+    "app": "open.chat",
+    "platform": "Other",
+    "label": "OpenChat-0.0.1-linux-amd64.AppImage",
+    "size": 81533432,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-linux-amd64.AppImage"
+  },
+  {
+    "app": "open.chat",
+    "platform": "Other",
+    "label": "OpenChat-0.0.1-linux-amd64.deb",
+    "size": 3105036,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-linux-amd64.deb"
+  },
+  {
+    "app": "open.chat",
+    "platform": "Other",
+    "label": "OpenChat-0.0.1-linux-x86_64.rpm",
+    "size": 3113307,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-linux-x86_64.rpm"
+  },
+  {
+    "app": "open.chat",
+    "platform": "Other",
+    "label": "OpenChat-0.0.1-windows-x64-setup.exe",
+    "size": 2099921,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-windows-x64-setup.exe"
+  },
+  {
+    "app": "open.chat",
+    "platform": "Other",
+    "label": "OpenChat-0.0.1-windows-x64.msi",
+    "size": 3080192,
+    "url": "https://github.com/hieudoanm/open.chat/releases/latest/download/OpenChat-0.0.1-windows-x64.msi"
+  },
+  {
     "app": "brain.three.js",
     "platform": "Other",
     "label": "brain.three.js-core-0.0.1.tgz",
-    "size": 23730032,
+    "size": 23729838,
     "url": "https://github.com/hieudoanm/brain.three.js/releases/latest/download/brain.three.js-core-0.0.1.tgz"
   },
   {
     "app": "brain.three.js",
     "platform": "Other",
     "label": "brain.three.js-react-0.0.1.tgz",
-    "size": 8091,
+    "size": 8073,
     "url": "https://github.com/hieudoanm/brain.three.js/releases/latest/download/brain.three.js-react-0.0.1.tgz"
   },
   {
     "app": "brain.three.js",
     "platform": "Other",
     "label": "brain.three.js-solid-0.0.1.tgz",
-    "size": 9759,
+    "size": 9687,
     "url": "https://github.com/hieudoanm/brain.three.js/releases/latest/download/brain.three.js-solid-0.0.1.tgz"
   },
   {
     "app": "brain.three.js",
     "platform": "Other",
     "label": "brain.three.js-svelte-0.0.1.tgz",
-    "size": 11142,
+    "size": 11031,
     "url": "https://github.com/hieudoanm/brain.three.js/releases/latest/download/brain.three.js-svelte-0.0.1.tgz"
   },
   {
     "app": "brain.three.js",
     "platform": "Other",
     "label": "brain.three.js-vue-0.0.1.tgz",
-    "size": 9597,
+    "size": 9559,
     "url": "https://github.com/hieudoanm/brain.three.js/releases/latest/download/brain.three.js-vue-0.0.1.tgz"
   },
   {
@@ -1820,67 +1750,67 @@
     "url": "https://github.com/hieudoanm/open.swiss.manager/releases/latest/download/desktop-swiss-manager-x86_64-unknown-linux-gnu.rpm"
   },
   {
-    "app": "colors",
+    "app": "open.colors",
     "platform": "macOS",
     "label": "cli-colors-aarch64-apple-darwin",
     "size": 1414736,
-    "url": "https://github.com/hieudoanm/colors/releases/latest/download/cli-colors-aarch64-apple-darwin"
+    "url": "https://github.com/hieudoanm/open.colors/releases/latest/download/cli-colors-aarch64-apple-darwin"
   },
   {
-    "app": "colors",
+    "app": "open.colors",
     "platform": "Windows",
     "label": "cli-colors-aarch64-pc-windows-msvc.exe",
     "size": 940544,
-    "url": "https://github.com/hieudoanm/colors/releases/latest/download/cli-colors-aarch64-pc-windows-msvc.exe"
+    "url": "https://github.com/hieudoanm/open.colors/releases/latest/download/cli-colors-aarch64-pc-windows-msvc.exe"
   },
   {
-    "app": "colors",
+    "app": "open.colors",
     "platform": "Linux",
     "label": "cli-colors-aarch64-unknown-linux-gnu",
     "size": 1769616,
-    "url": "https://github.com/hieudoanm/colors/releases/latest/download/cli-colors-aarch64-unknown-linux-gnu"
+    "url": "https://github.com/hieudoanm/open.colors/releases/latest/download/cli-colors-aarch64-unknown-linux-gnu"
   },
   {
-    "app": "colors",
+    "app": "open.colors",
     "platform": "macOS",
     "label": "cli-colors-x86_64-apple-darwin",
     "size": 1461856,
-    "url": "https://github.com/hieudoanm/colors/releases/latest/download/cli-colors-x86_64-apple-darwin"
+    "url": "https://github.com/hieudoanm/open.colors/releases/latest/download/cli-colors-x86_64-apple-darwin"
   },
   {
-    "app": "colors",
+    "app": "open.colors",
     "platform": "Windows",
     "label": "cli-colors-x86_64-pc-windows-msvc.exe",
     "size": 1079808,
-    "url": "https://github.com/hieudoanm/colors/releases/latest/download/cli-colors-x86_64-pc-windows-msvc.exe"
+    "url": "https://github.com/hieudoanm/open.colors/releases/latest/download/cli-colors-x86_64-pc-windows-msvc.exe"
   },
   {
-    "app": "colors",
+    "app": "open.colors",
     "platform": "Linux",
     "label": "cli-colors-x86_64-unknown-linux-gnu",
     "size": 1747272,
-    "url": "https://github.com/hieudoanm/colors/releases/latest/download/cli-colors-x86_64-unknown-linux-gnu"
+    "url": "https://github.com/hieudoanm/open.colors/releases/latest/download/cli-colors-x86_64-unknown-linux-gnu"
   },
   {
-    "app": "colors",
+    "app": "open.colors",
     "platform": "JetBrains",
     "label": "extension-jetbrains-colors.zip",
     "size": 28487,
-    "url": "https://github.com/hieudoanm/colors/releases/latest/download/extension-jetbrains-colors.zip"
+    "url": "https://github.com/hieudoanm/open.colors/releases/latest/download/extension-jetbrains-colors.zip"
   },
   {
-    "app": "colors",
+    "app": "open.colors",
     "platform": "VS Code",
     "label": "extension-vscode-colors.vsix",
     "size": 131868,
-    "url": "https://github.com/hieudoanm/colors/releases/latest/download/extension-vscode-colors.vsix"
+    "url": "https://github.com/hieudoanm/open.colors/releases/latest/download/extension-vscode-colors.vsix"
   },
   {
-    "app": "colors",
+    "app": "open.colors",
     "platform": "Zed",
     "label": "extension-zed-colors.tar.gz",
     "size": 9706,
-    "url": "https://github.com/hieudoanm/colors/releases/latest/download/extension-zed-colors.tar.gz"
+    "url": "https://github.com/hieudoanm/open.colors/releases/latest/download/extension-zed-colors.tar.gz"
   },
   {
     "app": "omni",
@@ -2084,5 +2014,33 @@
     "label": "open-snap-chromium.zip",
     "size": 29133,
     "url": "https://github.com/hieudoanm/open.snap/releases/latest/download/open-snap-chromium.zip"
+  },
+  {
+    "app": "open.pad",
+    "platform": "Other",
+    "label": "openpad-macos-arm64.dmg",
+    "size": 23915464,
+    "url": "https://github.com/hieudoanm/open.pad/releases/latest/download/openpad-macos-arm64.dmg"
+  },
+  {
+    "app": "open.pad",
+    "platform": "Other",
+    "label": "openpad-macos-arm64.dmg.sha256",
+    "size": 90,
+    "url": "https://github.com/hieudoanm/open.pad/releases/latest/download/openpad-macos-arm64.dmg.sha256"
+  },
+  {
+    "app": "open.pad",
+    "platform": "Other",
+    "label": "openpad-macos-x86_64.dmg",
+    "size": 25958523,
+    "url": "https://github.com/hieudoanm/open.pad/releases/latest/download/openpad-macos-x86_64.dmg"
+  },
+  {
+    "app": "open.pad",
+    "platform": "Other",
+    "label": "openpad-macos-x86_64.dmg.sha256",
+    "size": 91,
+    "url": "https://github.com/hieudoanm/open.pad/releases/latest/download/openpad-macos-x86_64.dmg.sha256"
   }
 ]
