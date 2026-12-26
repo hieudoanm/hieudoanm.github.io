@@ -9,6 +9,14 @@ Personal site and project portfolio — resume at `/`, project showcase at
 
 ![hieudoanm.github.io](assets/branding/png/og.png)
 
+## Screenshots
+
+| | |
+| --- | --- |
+| ![Project portfolio — 51 public repositories](packages/landing/screenshots/01-projects.png) | ![Home — interactive resume](packages/landing/screenshots/00-home.png) |
+| ![Downloads — release artifacts across apps](packages/landing/screenshots/02-downloads.png) |  |
+
+
 ## Features
 
 - **Resume home** — profile, experience, and selected projects rendered at `/`.
