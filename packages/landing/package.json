@@ -38,7 +38,8 @@
     "build": "next build",
     "prestart": "kill-port 3000",
     "start": "next start",
-    "e2e:screenshots": "node e2e/screenshots.mjs"
+    "e2e:screenshots": "node e2e/screenshots.mjs",
+    "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
     "next": "16.5.3",
@@ -56,6 +57,7 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
+    "@vitest/coverage-v8": "5.1.2",
     "babel-plugin-react-compiler": "1.0.0",
     "daisyui": "5.8.3",
     "eslint": "10.17.0",
