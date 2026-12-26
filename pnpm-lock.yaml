@@ -186,7 +186,7 @@ overrides:
   '@jest/reporters>glob': 15.0.9
   '@ton/ton>zod': 4.6.7
   '@types/jsdom>parse5': 8.1.1
-  eslint>minimatch: 11.0.20
+  eslint>minimatch: 11.0.27
   glob>minimatch: 11.0.20
   jest-config>glob: 15.0.9
   jest-runtime>glob: 15.0.9
@@ -7041,7 +7041,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.20
+      minimatch: 11.0.27
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
