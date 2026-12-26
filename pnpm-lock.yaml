@@ -189,7 +189,7 @@ overrides:
   eslint>minimatch: 11.0.27
   glob>minimatch: 11.0.20
   jest-config>glob: 15.0.9
-  jest-runtime>glob: 15.0.9
+  jest-runtime>glob: 15.0.15
   jsdom>parse5: 8.1.1
   test-exclude>glob: 15.0.9
   test-exclude>minimatch: 11.0.20
@@ -7805,7 +7805,7 @@ snapshots:
       cjs-module-lexer: 2.3.0
       collect-v8-coverage: 1.0.3
       es-module-lexer: 2.3.2
-      glob: 15.0.9
+      glob: 15.0.15
       graceful-fs: 4.2.11
       jest-haste-map: 30.5.1
       jest-message-util: 30.5.1
