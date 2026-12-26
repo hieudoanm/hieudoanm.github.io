@@ -5,26 +5,26 @@ permissions:
 
 on:
   push:
-    branches: ['master']
+    branches: ["master"]
     paths:
-      - 'packages/landing/**'
-      - '.github/workflows/ci-landing.yaml'
-      - 'pnpm-lock.yaml'
-      - 'pnpm-workspace.yaml'
-      - 'turbo.json'
-      - 'package.json'
-      - 'assets/**'
-      - 'scripts/**'
+      - "packages/landing/**"
+      - ".github/workflows/ci-landing.yaml"
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+      - "turbo.json"
+      - "package.json"
+      - "assets/**"
+      - "scripts/**"
   pull_request:
     paths:
-      - 'packages/landing/**'
-      - '.github/workflows/ci-landing.yaml'
-      - 'pnpm-lock.yaml'
-      - 'pnpm-workspace.yaml'
-      - 'turbo.json'
-      - 'package.json'
-      - 'assets/**'
-      - 'scripts/**'
+      - "packages/landing/**"
+      - ".github/workflows/ci-landing.yaml"
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+      - "turbo.json"
+      - "package.json"
+      - "assets/**"
+      - "scripts/**"
   workflow_dispatch:
 
 concurrency:
