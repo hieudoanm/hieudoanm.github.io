@@ -9,7 +9,7 @@ overrides:
   '@types/jsdom>parse5': 8.1.1
   eslint>minimatch: 11.0.27
   glob>minimatch: 11.0.27
-  jest-config>glob: 15.0.9
+  jest-config>glob: 15.0.15
   jest-runtime>glob: 15.0.15
   jsdom>parse5: 8.1.1
   test-exclude>glob: 15.0.9
