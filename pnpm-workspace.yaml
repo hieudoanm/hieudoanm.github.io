@@ -12,7 +12,7 @@ overrides:
   jest-config>glob: 15.0.9
   jest-runtime>glob: 15.0.15
   jsdom>parse5: 8.1.1
-  test-exclude>glob: 15.0.9
+  test-exclude>glob: 15.0.15
   test-exclude>minimatch: 11.0.20
 
 allowBuilds:

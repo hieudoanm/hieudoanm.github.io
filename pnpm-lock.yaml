@@ -191,7 +191,7 @@ overrides:
   jest-config>glob: 15.0.9
   jest-runtime>glob: 15.0.15
   jsdom>parse5: 8.1.1
-  test-exclude>glob: 15.0.9
+  test-exclude>glob: 15.0.15
   test-exclude>minimatch: 11.0.20
 
 importers:
@@ -8785,7 +8785,7 @@ snapshots:
   test-exclude@7.0.2:
     dependencies:
       '@istanbuljs/schema': 0.1.6
-      glob: 15.0.9
+      glob: 15.0.15
       minimatch: 11.0.20
 
   tinybench@6.2.5: {}
