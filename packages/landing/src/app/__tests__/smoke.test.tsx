@@ -17,33 +17,9 @@ async function renderPage(
   return renderToStaticMarkup(result as ReactElement);
 }
 
-describe('downloads page', () => {
-  it('renders without crashing', async () => {
-    const mod = await import('../downloads/page');
-    const props = {
-      params: Promise.resolve({}),
-      searchParams: Promise.resolve({}),
-    };
-    const html = await renderPage(mod.default, props as never);
-    expect(html.length).toBeGreaterThan(0);
-  });
-});
-
 describe('page.tsx page', () => {
   it('renders without crashing', async () => {
     const mod = await import('../page');
-    const props = {
-      params: Promise.resolve({}),
-      searchParams: Promise.resolve({}),
-    };
-    const html = await renderPage(mod.default, props as never);
-    expect(html.length).toBeGreaterThan(0);
-  });
-});
-
-describe('projects page', () => {
-  it('renders without crashing', async () => {
-    const mod = await import('../projects/page');
     const props = {
       params: Promise.resolve({}),
       searchParams: Promise.resolve({}),

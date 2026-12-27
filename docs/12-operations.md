@@ -43,7 +43,6 @@ pnpm test:e2e                                       # Playwright (needs browsers
 
 - Resume data — `src/components/routes/resume/*` data modules in
   `packages/landing`.
-- Project catalog — `src/components/routes/projects/data.ts`.
 - Screenshots — `public/projects/<slug>.png` (1280×640).
 
 ## Agent system

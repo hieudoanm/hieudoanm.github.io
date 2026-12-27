@@ -37,10 +37,10 @@ src/
 public/
   icons/ og/ fonts/         # Site assets
 scripts/
-  snap-playwright.py          # Website screenshot capture (geckodriver or Playwright):
-                              #   --projects → public/projects/{slug}/{desktop,mobile}.png
-                              #   --downloads → + public/projects/{slug}/downloads.jpg
-  query-downloads.py       # GitHub latest-release assets -> downloads.json
+  snap-playwright.py        # Website screenshot capture (geckodriver or Playwright):
+                            #   --projects → public/projects/{slug}/{desktop,mobile}.png
+                            #   --downloads → + public/projects/{slug}/downloads.jpg
+  clear-cache.py            # CacheStorage/service-worker cleanup across deployed sites
 e2e/home.spec.ts            # Only remaining Playwright spec — covers /
 ```
 

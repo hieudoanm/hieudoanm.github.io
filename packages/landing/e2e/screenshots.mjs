@@ -45,8 +45,6 @@ const BASE_PATH = '';
 
 const PAGES = [
   { path: '/', name: 'home' },
-  { path: '/projects', name: 'projects' },
-  { path: '/downloads', name: 'downloads' },
 ];
 
 const VIEWPORT = { width: 1600, height: 900 }; // 16:9

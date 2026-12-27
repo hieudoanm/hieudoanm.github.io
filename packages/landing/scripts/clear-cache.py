@@ -23,9 +23,9 @@ from __future__ import annotations
 
 import argparse
 import atexit
+import csv
 import json
 import os
-import re
 import shutil
 import subprocess
 import sys
@@ -36,7 +36,7 @@ import urllib.request
 from pathlib import Path
 
 PACKAGE_DIR = Path(__file__).resolve().parent.parent
-PROJECTS_DATA = PACKAGE_DIR / "src/components/routes/projects/data.ts"
+PROJECTS_CSV = PACKAGE_DIR / "public/projects/projects.csv"
 MAIN_SITE = "https://hieudoanm.github.io/"
 
 GECKODRIVER_URL = os.environ.get("GECKODRIVER_URL", "http://127.0.0.1:9515")
@@ -212,9 +212,9 @@ def wait_ready(session: Session, timeout: float) -> None:
 
 
 def parse_projects() -> list[tuple[str, str]]:
-    """Extract (slug, url) pairs from the projects data file."""
-    text = PROJECTS_DATA.read_text()
-    return re.findall(r"slug: '([^']+)'[\s\S]*?url: '([^']+)'", text)
+    """Extract (slug, url) pairs from the projects CSV."""
+    with PROJECTS_CSV.open(newline="") as file:
+        return [(row["slug"], row["url"]) for row in csv.DictReader(file)]
 
 
 def clear_site(session: Session, url: str, storage: bool,

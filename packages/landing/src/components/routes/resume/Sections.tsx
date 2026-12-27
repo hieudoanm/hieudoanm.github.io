@@ -1,6 +1,5 @@
 import type { FC, ReactNode } from 'react';
 import {
-  PiArrowRight,
   PiBookOpen,
   PiBriefcase,
   PiCpu,
@@ -78,12 +77,6 @@ export const ProjectSection: FC<{
         />
       ))}
     </div>
-    <a
-      href="/projects"
-      className="text-primary hover:text-primary/80 mt-6 inline-flex items-center gap-1 text-sm transition-colors">
-      View all projects
-      <PiArrowRight className="h-3.5 w-3.5" />
-    </a>
   </section>
 );
 
