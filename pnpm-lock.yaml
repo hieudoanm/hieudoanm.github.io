@@ -191,7 +191,7 @@ overrides:
   jest-config>glob: 15.0.17
   jest-runtime>glob: 15.0.17
   jsdom>parse5: 8.1.1
-  test-exclude>glob: 15.0.15
+  test-exclude>glob: 15.0.17
   test-exclude>minimatch: 11.0.27
 
 importers:
@@ -2941,10 +2941,6 @@ packages:
   glob-parent@6.0.2:
     resolution: {integrity: sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A==}
     engines: {node: '>=10.13.0'}
-
-  glob@15.0.15:
-    resolution: {integrity: sha512-pCsvw1D5SH+xXpdQlJvTeWpC7KaiRK0B5odOKqhtRa5UgOOWlsfdT62vjwNqALiNhRpsy9EY9WhlkTmdtE2lZg==}
-    engines: {node: 20 || >=22}
 
   glob@15.0.17:
     resolution: {integrity: sha512-ZClFXPgIQl/n2mIs2fLmWdbzqW73zXTxz3woo0+UkRHC+eN3HqP/y52rWgDtjjXdTJr/lG8gbExvZBAQKWvLHw==}
@@ -7245,11 +7241,6 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  glob@15.0.15:
-    dependencies:
-      minimatch: 11.0.28
-      path-scurry: 4.1.6
-
   glob@15.0.17:
     dependencies:
       minimatch: 11.0.28
@@ -8787,7 +8778,7 @@ snapshots:
   test-exclude@7.0.2:
     dependencies:
       '@istanbuljs/schema': 0.1.6
-      glob: 15.0.15
+      glob: 15.0.17
       minimatch: 11.0.27
 
   tinybench@6.2.6: {}
