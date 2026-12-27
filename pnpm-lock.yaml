@@ -187,7 +187,7 @@ overrides:
   '@ton/ton>zod': 4.6.7
   '@types/jsdom>parse5': 8.1.1
   eslint>minimatch: 11.0.28
-  glob>minimatch: 11.0.27
+  glob>minimatch: 11.0.28
   jest-config>glob: 15.0.15
   jest-runtime>glob: 15.0.15
   jsdom>parse5: 8.1.1
@@ -7326,17 +7326,17 @@ snapshots:
 
   glob@15.0.15:
     dependencies:
-      minimatch: 11.0.27
+      minimatch: 11.0.28
       path-scurry: 4.1.6
 
   glob@15.0.16:
     dependencies:
-      minimatch: 11.0.27
+      minimatch: 11.0.28
       path-scurry: 4.1.6
 
   glob@15.0.9:
     dependencies:
-      minimatch: 11.0.27
+      minimatch: 11.0.28
       path-scurry: 4.1.4
 
   global-directory@5.0.0:
