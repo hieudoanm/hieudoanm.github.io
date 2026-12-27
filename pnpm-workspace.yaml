@@ -4,7 +4,7 @@ packages:
 
 overrides:
   '@eslint/config-array>minimatch': 11.0.28
-  '@jest/reporters>glob': 15.0.16
+  '@jest/reporters>glob': 15.0.17
   '@ton/ton>zod': 4.6.7
   '@types/jsdom>parse5': 8.1.1
   eslint>minimatch: 11.0.28
