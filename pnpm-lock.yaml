@@ -183,7 +183,7 @@ settings:
 
 overrides:
   '@eslint/config-array>minimatch': 11.0.27
-  '@jest/reporters>glob': 15.0.15
+  '@jest/reporters>glob': 15.0.16
   '@ton/ton>zod': 4.6.7
   '@types/jsdom>parse5': 8.1.1
   eslint>minimatch: 11.0.27
@@ -2977,6 +2977,10 @@ packages:
     resolution: {integrity: sha512-pCsvw1D5SH+xXpdQlJvTeWpC7KaiRK0B5odOKqhtRa5UgOOWlsfdT62vjwNqALiNhRpsy9EY9WhlkTmdtE2lZg==}
     engines: {node: 20 || >=22}
 
+  glob@15.0.16:
+    resolution: {integrity: sha512-+3WQYWXYbqfr0veqoOS5ll0bdV6FFGNG+b6uIyhQJvgt4h2z0bhuvwtO3G5TwlmTdNN2whINgJEr2cgqFkSSYw==}
+    engines: {node: 20 || >=22}
+
   glob@15.0.9:
     resolution: {integrity: sha512-EhPyXcDQZ2vj4bNPJp4+W69z70+i0WgA5CwgQhvGfJ7liP7r2hFHBC3n9W6eS/dxWqOgvWLHDw26W/PO7LVsAA==}
     engines: {node: 20 || >=22}
@@ -5456,7 +5460,7 @@ snapshots:
       chalk: 4.1.2
       collect-v8-coverage: 1.0.3
       exit-x: 0.2.2
-      glob: 15.0.15
+      glob: 15.0.16
       graceful-fs: 4.2.11
       istanbul-lib-coverage: 3.2.2
       istanbul-lib-instrument: 6.0.3(supports-color@8.1.1)
@@ -7317,6 +7321,11 @@ snapshots:
       is-glob: 4.0.3
 
   glob@15.0.15:
+    dependencies:
+      minimatch: 11.0.27
+      path-scurry: 4.1.6
+
+  glob@15.0.16:
     dependencies:
       minimatch: 11.0.27
       path-scurry: 4.1.6
