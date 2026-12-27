@@ -10,7 +10,7 @@ overrides:
   eslint>minimatch: 11.0.28
   glob>minimatch: 11.0.28
   jest-config>glob: 15.0.17
-  jest-runtime>glob: 15.0.15
+  jest-runtime>glob: 15.0.17
   jsdom>parse5: 8.1.1
   test-exclude>glob: 15.0.15
   test-exclude>minimatch: 11.0.27
