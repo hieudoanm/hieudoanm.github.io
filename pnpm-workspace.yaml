@@ -3,7 +3,7 @@ packages:
   - '!packages/**/.venv'
 
 overrides:
-  '@eslint/config-array>minimatch': 11.0.27
+  '@eslint/config-array>minimatch': 11.0.28
   '@jest/reporters>glob': 15.0.16
   '@ton/ton>zod': 4.6.7
   '@types/jsdom>parse5': 8.1.1
