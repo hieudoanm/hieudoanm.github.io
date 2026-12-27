@@ -188,7 +188,7 @@ overrides:
   '@types/jsdom>parse5': 8.1.1
   eslint>minimatch: 11.0.28
   glob>minimatch: 11.0.28
-  jest-config>glob: 15.0.15
+  jest-config>glob: 15.0.17
   jest-runtime>glob: 15.0.15
   jsdom>parse5: 8.1.1
   test-exclude>glob: 15.0.15
@@ -2979,6 +2979,10 @@ packages:
 
   glob@15.0.16:
     resolution: {integrity: sha512-+3WQYWXYbqfr0veqoOS5ll0bdV6FFGNG+b6uIyhQJvgt4h2z0bhuvwtO3G5TwlmTdNN2whINgJEr2cgqFkSSYw==}
+    engines: {node: 20 || >=22}
+
+  glob@15.0.17:
+    resolution: {integrity: sha512-ZClFXPgIQl/n2mIs2fLmWdbzqW73zXTxz3woo0+UkRHC+eN3HqP/y52rWgDtjjXdTJr/lG8gbExvZBAQKWvLHw==}
     engines: {node: 20 || >=22}
 
   glob@15.0.9:
@@ -7334,6 +7338,11 @@ snapshots:
       minimatch: 11.0.28
       path-scurry: 4.1.6
 
+  glob@15.0.17:
+    dependencies:
+      minimatch: 11.0.28
+      path-scurry: 4.1.6
+
   glob@15.0.9:
     dependencies:
       minimatch: 11.0.28
@@ -7713,7 +7722,7 @@ snapshots:
       chalk: 4.1.2
       ci-info: 4.4.0
       deepmerge: 4.3.1
-      glob: 15.0.15
+      glob: 15.0.17
       graceful-fs: 4.2.11
       jest-circus: 30.5.2(supports-color@8.1.1)
       jest-docblock: 30.5.0
