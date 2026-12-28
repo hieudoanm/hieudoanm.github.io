@@ -13,7 +13,7 @@ overrides:
   jest-runtime>glob: 15.0.17
   jsdom>parse5: 8.1.1
   test-exclude>glob: 15.0.17
-  test-exclude>minimatch: 11.0.27
+  test-exclude>minimatch: 11.0.28
 
 allowBuilds:
   '@parcel/watcher': true

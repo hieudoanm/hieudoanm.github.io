@@ -192,7 +192,7 @@ overrides:
   jest-runtime>glob: 15.0.17
   jsdom>parse5: 8.1.1
   test-exclude>glob: 15.0.17
-  test-exclude>minimatch: 11.0.27
+  test-exclude>minimatch: 11.0.28
 
 importers:
 
@@ -3635,10 +3635,6 @@ packages:
   min-indent@1.0.1:
     resolution: {integrity: sha512-I9jwMn07Sy/IwOj3zVkVik2JTvgpaykDZEigL6Rx6N9LbMywwUSMtxET+7lVoDLLd3O3IXwJwvuuns8UB/HeAg==}
     engines: {node: '>=4'}
-
-  minimatch@11.0.27:
-    resolution: {integrity: sha512-HQaSFmoT5Cy7s1cXEk2XeYHHywac41rzs7TKboATQgUyaXmgEt+V+MEBknUdMkDTSaEdjUm4UPmOCrWUafR9/Q==}
-    engines: {node: 20 || >=22}
 
   minimatch@11.0.28:
     resolution: {integrity: sha512-jtXG/cRrI1RoEbBqbbMYLA/+rXk52vFbsbo5wW4+YnBnUwhQHbVT0/mPgdfwTlKq2m2MGRrWKELY/UomAaL0VQ==}
@@ -8115,11 +8111,6 @@ snapshots:
 
   min-indent@1.0.1: {}
 
-  minimatch@11.0.27:
-    dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.13
-      brace-expansion: 5.1.6
-
   minimatch@11.0.28:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.13
@@ -8779,7 +8770,7 @@ snapshots:
     dependencies:
       '@istanbuljs/schema': 0.1.6
       glob: 15.0.17
-      minimatch: 11.0.27
+      minimatch: 11.0.28
 
   tinybench@6.2.6: {}
 
