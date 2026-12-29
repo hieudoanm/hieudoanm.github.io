@@ -1,0 +1,149 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://hieudoanm.github.io/manifest/extensions/v2/schema.json",
+  "title": "Browser Extension Manifest V2 (legacy)",
+  "type": "object",
+  "required": ["manifest_version", "name", "version"],
+  "properties": {
+    "manifest_version": { "const": 2 },
+    "name": { "type": "string" },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+(\\.\\d+){0,3}$"
+    },
+    "description": { "type": "string" },
+    "short_name": { "type": "string", "maxLength": 12 },
+    "default_locale": { "type": "string" },
+    "minimum_chrome_version": { "type": "string" },
+    "icons": { "$ref": "#/definitions/iconMap" },
+    "browser_action": {
+      "type": "object",
+      "properties": {
+        "default_title": { "type": "string" },
+        "default_popup": { "type": "string" },
+        "default_icon": { "$ref": "#/definitions/iconMap" }
+      },
+      "additionalProperties": false
+    },
+    "page_action": {
+      "type": "object",
+      "properties": {
+        "default_title": { "type": "string" },
+        "default_popup": { "type": "string" },
+        "default_icon": { "$ref": "#/definitions/iconMap" }
+      },
+      "additionalProperties": false
+    },
+    "background": {
+      "type": "object",
+      "properties": {
+        "scripts": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "MV2 uses script arrays; MV3 uses a single service worker"
+        },
+        "page": { "type": "string" },
+        "persistent": { "type": "boolean", "description": "false = event page" }
+      },
+      "additionalProperties": false
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "description": "API permission name or host match pattern — mixed in MV2"
+      },
+      "uniqueItems": true
+    },
+    "optional_permissions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "content_scripts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["matches"],
+        "properties": {
+          "matches": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "exclude_matches": { "type": "array", "items": { "type": "string" } },
+          "css": { "type": "array", "items": { "type": "string" } },
+          "js": { "type": "array", "items": { "type": "string" } },
+          "run_at": { "type": "string", "enum": ["document_start", "document_end", "document_idle"] },
+          "all_frames": { "type": "boolean" },
+          "match_about_blank": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "web_accessible_resources": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Flat path list in MV2; MV3 uses objects with matches"
+    },
+    "commands": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "suggested_key": {
+            "type": "object",
+            "properties": {
+              "default": { "type": "string" },
+              "mac": { "type": "string" },
+              "windows": { "type": "string" },
+              "chromeos": { "type": "string" },
+              "linux": { "type": "string" }
+            },
+            "additionalProperties": false
+          },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "options_ui": {
+      "type": "object",
+      "required": ["page"],
+      "properties": {
+        "page": { "type": "string" },
+        "open_in_tab": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "devtools_page": { "type": "string" },
+    "chrome_url_overrides": {
+      "type": "object",
+      "properties": {
+        "newtab": { "type": "string" },
+        "bookmarks": { "type": "string" },
+        "history": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "omnibox": {
+      "type": "object",
+      "required": ["keyword"],
+      "properties": {
+        "keyword": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "content_security_policy": {
+      "type": "string",
+      "description": "Plain CSP string in MV2; MV3 uses an object"
+    },
+    "incognito": { "type": "string", "enum": ["spanning", "split", "not_allowed"] },
+    "offline_enabled": { "type": "boolean" },
+    "update_url": { "type": "string", "format": "uri" },
+    "homepage_url": { "type": "string", "format": "uri" }
+  },
+  "definitions": {
+    "iconMap": {
+      "type": "object",
+      "propertyNames": { "pattern": "^(16|24|32|48|64|96|128|256|512)$" },
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

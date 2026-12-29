@@ -1,0 +1,69 @@
+{
+  "manifest_version": 2,
+  "name": "Hacker News Companion",
+  "version": "1.4.2",
+  "description": "A fast reader for Hacker News — top stories, comments and offline caching in a popup.",
+  "short_name": "hn",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "browser_action": {
+    "default_title": "Hacker News",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "https://hacker-news.firebaseio.com/*",
+    "https://news.ycombinator.com/*"
+  ],
+  "optional_permissions": ["tabs", "bookmarks"],
+  "content_scripts": [
+    {
+      "matches": ["https://news.ycombinator.com/*"],
+      "exclude_matches": ["https://news.ycombinator.com/logout*"],
+      "css": ["content/inject.css"],
+      "js": ["content/inject.js"],
+      "run_at": "document_idle",
+      "all_frames": false,
+      "match_about_blank": false
+    }
+  ],
+  "web_accessible_resources": ["icons/*", "content/inject.css"],
+  "commands": {
+    "open-popup": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+H",
+        "mac": "Command+Shift+H"
+      },
+      "description": "Open the Hacker News popup"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "omnibox": {
+    "keyword": "hn"
+  },
+  "content_security_policy": "script-src 'self'; object-src 'self'",
+  "incognito": "spanning",
+  "offline_enabled": true,
+  "homepage_url": "https://github.com/hieudoanm/companion.hacker.news"
+}

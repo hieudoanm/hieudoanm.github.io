@@ -1,0 +1,104 @@
+{
+  "name": "Awesome Pokédex",
+  "short_name": "Pokédex",
+  "description": "A machine-readable Pokédex — species data ingested from PokéAPI, rendered as a fast installable static site.",
+  "id": "/awesome-pokedex/",
+  "start_url": "/awesome-pokedex/",
+  "scope": "/awesome-pokedex/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0a0a0a",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["games", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/home-wide.png",
+      "sizes": "1600x900",
+      "type": "image/png",
+      "label": "Browse all 1,351 pocket monsters",
+      "form_factor": "wide",
+      "platform": "windows"
+    },
+    {
+      "src": "screenshots/home-narrow.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "label": "Search monsters on the go",
+      "form_factor": "narrow",
+      "platform": "ios"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Browse Monsters",
+      "short_name": "Monsters",
+      "description": "Jump straight to the monster grid",
+      "url": "/awesome-pokedex/monsters",
+      "icons": [
+        {
+          "src": "icons/shortcut-monsters.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "scope_extensions": [
+    {
+      "type": "origin",
+      "origin": "https://hieudoanm.github.io"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.example.pokedex",
+      "id": "com.example.pokedex"
+    }
+  ],
+  "prefer_related_applications": false,
+  "protocol_handlers": [
+    {
+      "protocol": "web+pokedex",
+      "url": "/awesome-pokedex/monsters?q=%s"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "/awesome-pokedex/monsters",
+      "accept": {
+        "application/json": [".json"]
+      }
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "note_taking": {
+    "new_note_url": "/awesome-pokedex/notes/new"
+  },
+  "iarc_rating_id": "e84b4d2e-aaaa-bbbb-cccc-0123456789ab"
+}

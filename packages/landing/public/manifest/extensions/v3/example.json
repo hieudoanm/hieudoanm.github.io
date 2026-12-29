@@ -1,0 +1,90 @@
+{
+  "manifest_version": 3,
+  "name": "Hacker News Companion",
+  "version": "1.4.2",
+  "description": "A fast reader for Hacker News — top stories, comments and offline caching in a side panel.",
+  "short_name": "hn",
+  "default_locale": "en",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Hacker News",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "alarms", "notifications", "sidePanel"],
+  "host_permissions": [
+    "https://hacker-news.firebaseio.com/*",
+    "https://news.ycombinator.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://news.ycombinator.com/*"],
+      "exclude_matches": ["https://news.ycombinator.com/logout*"],
+      "css": ["content/inject.css"],
+      "js": ["content/inject.js"],
+      "run_at": "document_idle",
+      "all_frames": false,
+      "match_about_blank": false,
+      "match_origin_as_fallback": false,
+      "world": "ISOLATED"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*", "content/inject.css"],
+      "matches": ["https://news.ycombinator.com/*"],
+      "extension_ids": [],
+      "use_dynamic_url": false
+    }
+  ],
+  "commands": {
+    "open-side-panel": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+H",
+        "mac": "Command+Shift+H",
+        "windows": "Ctrl+Shift+H",
+        "chromeos": "Ctrl+Shift+H",
+        "linux": "Ctrl+Shift+H"
+      },
+      "description": "Open the Hacker News side panel"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "omnibox": {
+    "keyword": "hn"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "block-trackers",
+        "enabled": true,
+        "path": "rules/block-trackers.json"
+      }
+    ]
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'",
+    "sandbox": "sandbox allow-scripts; script-src 'self'"
+  },
+  "incognito": "spanning",
+  "homepage_url": "https://github.com/hieudoanm/companion.hacker.news"
+}

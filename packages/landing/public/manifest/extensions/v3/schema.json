@@ -1,0 +1,189 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://hieudoanm.github.io/manifest/extensions/v3/schema.json",
+  "title": "Browser Extension Manifest V3",
+  "type": "object",
+  "required": ["manifest_version", "name", "version"],
+  "properties": {
+    "manifest_version": { "const": 3 },
+    "name": { "type": "string" },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+(\\.\\d+){0,3}$",
+      "description": "One to four dot-separated integers"
+    },
+    "description": { "type": "string" },
+    "short_name": { "type": "string", "maxLength": 12 },
+    "default_locale": { "type": "string", "description": "Required when _locales is used" },
+    "minimum_chrome_version": { "type": "string" },
+    "icons": { "$ref": "#/definitions/iconMap" },
+    "action": {
+      "type": "object",
+      "properties": {
+        "default_title": { "type": "string" },
+        "default_popup": { "type": "string" },
+        "default_icon": { "$ref": "#/definitions/iconMap" }
+      },
+      "additionalProperties": false
+    },
+    "background": {
+      "type": "object",
+      "required": ["service_worker"],
+      "properties": {
+        "service_worker": { "type": "string" },
+        "type": { "type": "string", "enum": ["module", "classic"], "default": "classic" }
+      },
+      "additionalProperties": false
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "activeTab", "alarms", "bookmarks", "browsingData", "clipboardRead",
+          "clipboardWrite", "contentSettings", "contextMenus", "cookies", "debugger",
+          "declarativeNetRequest", "declarativeNetRequestWithHostAccess", "downloads",
+          "downloads.open", "history", "identity", "idle", "management",
+          "nativeMessaging", "notifications", "offscreen", "pageCapture", "power",
+          "printerProvider", "privacy", "scripting", "search", "sessions",
+          "sidePanel", "storage", "system.cpu", "system.display", "system.memory",
+          "system.storage", "tabGroups", "tabs", "topSites", "tts", "ttsEngine",
+          "unlimitedStorage", "webNavigation", "webRequest", "webRequestBlocking"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "host_permissions": {
+      "type": "array",
+      "items": { "type": "string", "description": "Match pattern, e.g. https://*.example.com/*" },
+      "uniqueItems": true
+    },
+    "content_scripts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["matches"],
+        "properties": {
+          "matches": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "exclude_matches": { "type": "array", "items": { "type": "string" } },
+          "css": { "type": "array", "items": { "type": "string" } },
+          "js": { "type": "array", "items": { "type": "string" } },
+          "run_at": { "type": "string", "enum": ["document_start", "document_end", "document_idle"] },
+          "all_frames": { "type": "boolean" },
+          "match_about_blank": { "type": "boolean" },
+          "match_origin_as_fallback": { "type": "boolean" },
+          "world": { "type": "string", "enum": ["ISOLATED", "MAIN"] }
+        },
+        "additionalProperties": false
+      }
+    },
+    "web_accessible_resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["resources"],
+        "properties": {
+          "resources": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "matches": { "type": "array", "items": { "type": "string" } },
+          "extension_ids": { "type": "array", "items": { "type": "string" } },
+          "use_dynamic_url": { "type": "boolean" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "commands": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "suggested_key": {
+            "type": "object",
+            "properties": {
+              "default": { "type": "string" },
+              "mac": { "type": "string" },
+              "windows": { "type": "string" },
+              "chromeos": { "type": "string" },
+              "linux": { "type": "string" }
+            },
+            "additionalProperties": false
+          },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "options_ui": {
+      "type": "object",
+      "required": ["page"],
+      "properties": {
+        "page": { "type": "string" },
+        "open_in_tab": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "devtools_page": { "type": "string" },
+    "chrome_url_overrides": {
+      "type": "object",
+      "properties": {
+        "newtab": { "type": "string" },
+        "bookmarks": { "type": "string" },
+        "history": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "omnibox": {
+      "type": "object",
+      "required": ["keyword"],
+      "properties": {
+        "keyword": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "side_panel": {
+      "type": "object",
+      "required": ["default_path"],
+      "properties": {
+        "default_path": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "declarative_net_request": {
+      "type": "object",
+      "required": ["rule_resources"],
+      "properties": {
+        "rule_resources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "enabled", "path"],
+            "properties": {
+              "id": { "type": "string" },
+              "enabled": { "type": "boolean" },
+              "path": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "content_security_policy": {
+      "type": "object",
+      "properties": {
+        "extension_pages": { "type": "string" },
+        "sandbox": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "incognito": { "type": "string", "enum": ["spanning", "split", "not_allowed"] },
+    "update_url": { "type": "string", "format": "uri" },
+    "homepage_url": { "type": "string", "format": "uri" }
+  },
+  "definitions": {
+    "iconMap": {
+      "type": "object",
+      "propertyNames": { "pattern": "^(16|24|32|48|64|96|128|256|512)$" },
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

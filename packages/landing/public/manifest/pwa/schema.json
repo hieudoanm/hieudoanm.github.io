@@ -1,0 +1,188 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://hieudoanm.github.io/manifest/pwa/schema.json",
+  "title": "Web App Manifest (PWA)",
+  "description": "W3C Web App Manifest with Chromium install-criteria extensions",
+  "type": "object",
+  "required": ["name", "short_name", "start_url", "display"],
+  "properties": {
+    "name": { "type": "string", "description": "Full application name" },
+    "short_name": { "type": "string", "description": "Name shown under the installed icon" },
+    "start_url": { "type": "string", "description": "URL loaded at launch, relative to scope" },
+    "display": {
+      "type": "string",
+      "enum": ["fullscreen", "standalone", "minimal-ui", "browser"]
+    },
+    "id": { "type": "string", "description": "Stable identity used to deduplicate installs" },
+    "description": { "type": "string" },
+    "categories": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Store categories, e.g. games, utilities"
+    },
+    "lang": { "type": "string", "description": "BCP-47 language tag, e.g. en" },
+    "dir": { "type": "string", "enum": ["ltr", "rtl", "auto"] },
+    "background_color": { "type": "string", "description": "Splash screen background, CSS color" },
+    "theme_color": { "type": "string", "description": "OS chrome tint, CSS color" },
+    "orientation": {
+      "type": "string",
+      "enum": [
+        "any",
+        "natural",
+        "portrait",
+        "portrait-primary",
+        "portrait-secondary",
+        "landscape",
+        "landscape-primary",
+        "landscape-secondary"
+      ]
+    },
+    "scope": { "type": "string", "description": "Navigation scope boundary" },
+    "scope_extensions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "origin"],
+        "properties": {
+          "type": { "type": "string" },
+          "origin": { "type": "string", "format": "uri" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "icons": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/imageResource" }
+    },
+    "screenshots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["src", "sizes", "type"],
+        "properties": {
+          "src": { "type": "string" },
+          "sizes": { "type": "string", "pattern": "^[0-9]+x[0-9]+$" },
+          "type": { "type": "string" },
+          "label": { "type": "string" },
+          "form_factor": { "type": "string", "enum": ["wide", "narrow"] },
+          "platform": {
+            "type": "string",
+            "enum": [
+              "android",
+              "chromeos",
+              "ios",
+              "ipados",
+              "kaios",
+              "macos",
+              "windows",
+              "xbox",
+              "chrome_web_store",
+              "itunes",
+              "microsoft-inbox",
+              "microsoft-store",
+              "play"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "shortcuts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "url"],
+        "properties": {
+          "name": { "type": "string" },
+          "short_name": { "type": "string" },
+          "description": { "type": "string" },
+          "url": { "type": "string" },
+          "icons": {
+            "type": "array",
+            "items": { "$ref": "#/definitions/imageResource" }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "related_applications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["platform", "url"],
+        "properties": {
+          "platform": { "type": "string", "description": "play, itunes, windows, …" },
+          "url": { "type": "string", "format": "uri" },
+          "id": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "prefer_related_applications": { "type": "boolean" },
+    "file_handlers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action", "accept"],
+        "properties": {
+          "action": { "type": "string" },
+          "accept": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "protocol_handlers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["protocol", "url"],
+        "properties": {
+          "protocol": { "type": "string" },
+          "url": { "type": "string", "description": "Launch URL, %s is the substituted payload" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "launch_handler": {
+      "type": "object",
+      "required": ["client_mode"],
+      "properties": {
+        "client_mode": {
+          "type": "string",
+          "enum": ["auto", "focus-existing", "navigate-existing", "navigate-new"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "note_taking": {
+      "type": "object",
+      "properties": {
+        "new_note_url": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "iarc_rating_id": { "type": "string", "description": "IARC content rating id (Chrome)" }
+  },
+  "definitions": {
+    "imageResource": {
+      "type": "object",
+      "required": ["src", "sizes", "type"],
+      "properties": {
+        "src": { "type": "string" },
+        "sizes": { "type": "string", "pattern": "^([0-9]+x[0-9]+ ?)+$" },
+        "type": { "type": "string", "description": "MIME type, e.g. image/png" },
+        "purpose": {
+          "type": "string",
+          "description": "Space-separated subset of: any maskable monochrome"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
