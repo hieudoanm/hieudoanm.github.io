@@ -183,7 +183,7 @@ settings:
 
 overrides:
   '@eslint/config-array>minimatch': 11.0.30
-  '@jest/reporters>glob': 15.0.17
+  '@jest/reporters>glob': 15.0.19
   '@ton/ton>zod': 4.6.7
   '@types/jsdom>parse5': 8.1.1
   eslint>minimatch: 11.0.30
@@ -2949,6 +2949,10 @@ packages:
     resolution: {integrity: sha512-ZClFXPgIQl/n2mIs2fLmWdbzqW73zXTxz3woo0+UkRHC+eN3HqP/y52rWgDtjjXdTJr/lG8gbExvZBAQKWvLHw==}
     engines: {node: 20 || >=22}
 
+  glob@15.0.19:
+    resolution: {integrity: sha512-klfcn3NaIa3/5dgz/1N6tNPZM9MmJEM0i/zTgX1LELogMMDRN8vbWdeuJ8Z6kg2wrQHZ93nTOwvkTqciLPfuPw==}
+    engines: {node: 20 || >=22}
+
   global-directory@5.0.0:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
     engines: {node: '>=20'}
@@ -3851,6 +3855,10 @@ packages:
 
   path-scurry@4.1.6:
     resolution: {integrity: sha512-s/ShmLvkGuw2IJ86bTLN+/CdttmMGWtmRjpgeaWCgisossA+iAxvIGuwaQvmTjNap7GXDgoN6Dan+X9G7z8I1g==}
+    engines: {node: 20 || >=22}
+
+  path-scurry@4.1.8:
+    resolution: {integrity: sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==}
     engines: {node: 20 || >=22}
 
   picocolors@1.1.1:
@@ -5409,7 +5417,7 @@ snapshots:
       chalk: 4.1.2
       collect-v8-coverage: 1.0.4
       exit-x: 0.2.2
-      glob: 15.0.17
+      glob: 15.0.19
       graceful-fs: 4.2.12
       istanbul-lib-coverage: 3.2.2
       istanbul-lib-instrument: 6.0.3(supports-color@8.1.1)
@@ -7251,6 +7259,11 @@ snapshots:
       minimatch: 11.0.28
       path-scurry: 4.1.6
 
+  glob@15.0.19:
+    dependencies:
+      minimatch: 11.0.28
+      path-scurry: 4.1.8
+
   global-directory@5.0.0:
     dependencies:
       ini: 6.0.0
@@ -8326,6 +8339,8 @@ snapshots:
   path-parse@1.0.7: {}
 
   path-scurry@4.1.6: {}
+
+  path-scurry@4.1.8: {}
 
   picocolors@1.1.1: {}
 
