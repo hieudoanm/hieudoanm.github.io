@@ -188,7 +188,7 @@ overrides:
   '@types/jsdom>parse5': 8.1.1
   eslint>minimatch: 11.0.30
   glob>minimatch: 11.0.28
-  jest-config>glob: 15.0.17
+  jest-config>glob: 15.0.19
   jest-runtime>glob: 15.0.17
   jsdom>parse5: 8.1.1
   test-exclude>glob: 15.0.17
@@ -7642,7 +7642,7 @@ snapshots:
       chalk: 4.1.2
       ci-info: 4.5.0
       deepmerge: 4.3.1
-      glob: 15.0.17
+      glob: 15.0.19
       graceful-fs: 4.2.12
       jest-circus: 30.5.2(supports-color@8.1.1)
       jest-docblock: 30.5.0
