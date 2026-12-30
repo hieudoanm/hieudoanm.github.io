@@ -16,7 +16,6 @@ Personal site and project portfolio — resume at `/`, project showcase at
 | ![Project portfolio — 51 public repositories](packages/landing/screenshots/01-projects.png) | ![Home — interactive resume](packages/landing/screenshots/00-home.png) |
 | ![Downloads — release artifacts across apps](packages/landing/screenshots/02-downloads.png) |  |
 
-
 ## Features
 
 - **Resume home** — profile, experience, and selected projects rendered at `/`.
@@ -41,16 +40,6 @@ Branding is sourced from `assets/branding/svg/` — after editing an SVG run:
 ```bash
 assets/svg-to-png.sh   # SVG -> PNG renders (needs librsvg)
 assets/sync-assets.sh  # branding -> packages/landing/public (needs magick for favicon.ico)
-```
-
-## Repository layout
-
-```txt
-packages/landing/   # Next.js static-export site -> GitHub Pages
-assets/             # canonical branding SVG/PNG sources + sync scripts
-examples/           # runnable multi-file configs (Docker, CI, nginx)
-.agents/ .skills/   # agent personas, workflows, and stack playbooks
-docs/               # product spec set (00-12)
 ```
 
 ## License
