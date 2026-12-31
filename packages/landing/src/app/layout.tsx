@@ -10,10 +10,32 @@ const beVietnamPro = Be_Vietnam_Pro({
   variable: '--font-be-vietnam-pro',
 });
 
+const JSON_LD = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'Hieu Doan',
+      url: 'https://hieudoanm.github.io/',
+      description: 'Hieu Doan — resume and portfolio',
+    },
+    {
+      '@type': 'SoftwareApplication',
+      name: 'Hieu Doan',
+      applicationCategory: 'DeveloperApplication',
+      operatingSystem: 'Any',
+      description: 'Hieu Doan — resume and portfolio',
+      url: 'https://hieudoanm.github.io/',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    },
+  ],
+};
+
 export const metadata: Metadata = {
   title: 'Hieu Doan',
   description: 'Hieu Doan — resume and portfolio',
   metadataBase: new URL('https://hieudoanm.github.io/'),
+  keywords: ['github-pages', 'organization', 'portfolio', 'monorepo', 'profile-readme', 'hieudoanm', 'open-source'],
   openGraph: {
     type: 'website',
     siteName: 'Hieu Doan',
@@ -54,6 +76,10 @@ const RootLayout: FC<{ children: ReactNode }> = ({ children }) => {
             <div className="flex-1">{children}</div>
           </div>
         </RootLayoutClient>
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
+            />
       </body>
     </html>
   );

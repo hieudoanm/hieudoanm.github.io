@@ -1,0 +1,9 @@
+/* TEAM */
+Project: Hieu Doan
+Site: https://hieudoanm.github.io/
+Source: https://github.com/hieudoanm/hieudoanm.github.io
+
+/* SITE */
+Last update: 2026/02/24
+Language: English
+Doctype: HTML5
