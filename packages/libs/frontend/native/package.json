@@ -1,5 +1,5 @@
 {
-  "name": "@hieudoanm.github.io/native",
+  "name": "@frontend/native",
   "version": "0.0.1",
   "description": "Front-end",
   "main": "dist/index.js",

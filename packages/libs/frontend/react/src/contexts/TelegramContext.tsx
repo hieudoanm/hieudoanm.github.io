@@ -1,4 +1,4 @@
-import { tryCatch } from '@hieudoanm.github.io/libs-lodash-extensions-typescript';
+import { tryCatch } from '@lodashx/ts';
 import {
   createContext,
   ReactNode,

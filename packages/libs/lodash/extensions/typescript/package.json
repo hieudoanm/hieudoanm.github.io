@@ -1,5 +1,5 @@
 {
-  "name": "@hieudoanm.github.io/libs-lodash-extensions-typescript",
+  "name": "@lodashx/ts",
   "version": "0.0.1",
   "description": "Lodash Extensions",
   "main": "dist/index.js",

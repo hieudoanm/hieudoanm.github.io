@@ -1,5 +1,5 @@
 {
-  "name": "@hieudoanm.github.io/libs-lodash-core-typescript",
+  "name": "@lodash/ts",
   "version": "0.0.1",
   "description": "Typescript",
   "main": "dist/index.js",
