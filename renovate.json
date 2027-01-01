@@ -6,9 +6,6 @@
     "schedule:weekly",
     ":automergePatch"
   ],
-  "automerge": true,
-  "branchConcurrentLimit": 5,
-  "prConcurrentLimit": 5,
   "rangeStrategy": "pin",
-  "rebaseWhen": "conflicted"
+  "minimumReleaseAge": "7 days"
 }
