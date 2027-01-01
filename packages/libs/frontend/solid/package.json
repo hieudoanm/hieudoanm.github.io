@@ -1,5 +1,5 @@
 {
-  "name": "@frontend/solid",
+  "name": "@hieudoanm.github.io/solid",
   "version": "0.0.1",
   "description": "Frontend Solid hooks and contexts",
   "main": "dist/index.js",
