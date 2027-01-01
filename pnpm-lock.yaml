@@ -358,7 +358,7 @@ importers:
 
   packages/libs/frontend/react:
     dependencies:
-      '@lodashx/ts':
+      '@hieudoanm.github.io/libs-lodash-extensions-typescript':
         specifier: workspace:*
         version: link:../../lodash/extensions/typescript
       '@ton/crypto':
@@ -425,7 +425,7 @@ importers:
 
   packages/libs/frontend/solid:
     dependencies:
-      '@lodashx/ts':
+      '@hieudoanm.github.io/libs-lodash-extensions-typescript':
         specifier: workspace:*
         version: link:../../lodash/extensions/typescript
       '@ton/crypto':
